@@ -51,4 +51,6 @@ Repère transversal des gammes chimiques et de leur statut réglementaire
 
 - [Page hygiène Dürr Dental France](https://www.duerrdental.com/fr/produits/hygiene/)
 - Fiches de données de sécurité (FDS) publiques par produit (à indexer)
+- Référentiels professionnels de prévention des infections associées aux soins
+  (grilles d'évaluation du cabinet dentaire) : [publications de l'Association Dentaire Française (ADF)](https://adf.asso.fr/publications/)
 - Index sources complet : [`/sources/`](/durr-dental-knowledge-base/sources/)

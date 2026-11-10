@@ -126,8 +126,9 @@ ULPA U16** atteignent la classe de pureté **[2:4:2]** (ISO 22052:2020 / ISO 857
 | **Huile résiduelle — classe 2** | **≤ 0,1 mg/m³** |
 
 Les compresseurs Dürr Dental sont classés **type 2 (non lubrifiés à l'huile)** selon
-ISO 22052:2020. La factsheet CAD/CAM cite pour sa part la notation **[2:4:0]** (classe
-d'huile 0). Selon la page produit officielle, la gamme **dépasse même les exigences
+ISO 22052:2020. Les **compresseurs CAD/CAM**, déclinaison de la gamme Silver Airline
+(même séchage à membranes, même filtration ULPA U16), relèvent de la **même classe [2:4:2]**.
+Selon la page produit officielle, la gamme **dépasse même les exigences
 d'ISO 22052**.
 
 ## Particularité historique

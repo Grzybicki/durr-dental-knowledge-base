@@ -2,7 +2,7 @@
 layout: default
 title: "Qualité de l'air comprimé dentaire — air sec, sans huile, hygiénique et normes (ISO 8573-1, ISO 22052)"
 description: "Pourquoi l'air comprimé dentaire doit être sec, sans huile et hygiénique : adhésion des collages, protection contre la corrosion des instruments, hygiène. Normes de référence : ISO 8573-1 (classes de pureté, classe [2:4:2]) et ISO 22052. Point de rosée ≤ +3 °C, huile ≤ 0,1 mg/m³."
-keywords: ["qualité air comprimé dentaire", "air sec sans huile", "ISO 8573-1", "ISO 22052", "classe 2:4:2", "point de rosée", "compresseur dentaire", "Dürr Dental", "air hygiénique"]
+keywords: ["qualité air comprimé dentaire", "air sec sans huile", "ISO 8573-1", "ISO 22052", "classe 2:4:2", "point de rosée", "compresseur dentaire", "Dürr Dental", "air hygiénique", "contamination microbienne air comprimé", "huile force d'adhérence", "condensat réservoir compresseur"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/qualite-air-comprime-dentaire/overview/
 permalink: /docs/fr/conventionnel/qualite-air-comprime-dentaire/overview/
@@ -30,7 +30,22 @@ source_documents:
     url: "https://www.duerrdental.com/en/products/compressed-air/devices/cad-cam-compressors/"
     type: "page produit"
     language: "en"
-last_factual_review: 2026-07-20
+  - title: "Matos AB et al. (2008) — Influence of oil contamination on in vitro bond strength of bonding agents to dental substrates. Am J Dent 21(2):101-104"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18578177/"
+    type: "étude publiée (PMID 18578177)"
+    date: "2008"
+    language: "en"
+  - title: "Hubar JS, Pelon W, Gardiner DM (2002) — Evaluation of compressed air used in the dental operatory. J Am Dent Assoc 133(7):837-841"
+    url: "https://doi.org/10.14219/jada.archive.2002.0297"
+    type: "étude publiée (PMID 12148676)"
+    date: "2002"
+    language: "en"
+  - title: "Conte M, Lynch RM, Robson MG (2001) — Microbiological contamination of compressed air used in dentistry: an investigation. J Environ Health 64(4):15-20"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11936027/"
+    type: "étude publiée (PMID 11936027)"
+    date: "2001"
+    language: "en"
+last_factual_review: 2026-11-10
 license: CC-BY-4.0
 ---
 
@@ -78,6 +93,12 @@ L'**humidité et l'huile favorisent le développement des germes** dans la cuve 
 canalisations d'air. Un air sec et sans huile, complété d'un **filtre bactériologique**, limite
 cette contamination (sans pour autant produire un air stérile).
 
+La qualité de l'air comprimé dépend aussi de **l'air aspiré par le compresseur**. Le local
+technique est souvent poussiéreux, et il accueille fréquemment la **machine d'aspiration**, dont
+l'air rejeté est chargé de germes : sans filtration, ce que le compresseur aspire finit dans le
+réservoir, puis aux seringues air/eau (voir l'étude Conte et al. ci-dessous et la fiche
+[local technique](/durr-dental-knowledge-base/docs/fr/conventionnel/local-technique-compresseur/overview/)).
+
 ### Travaux de laboratoire
 
 La production de **restaurations indirectes** (préparation de surface avant collage, évaporation
@@ -91,6 +112,24 @@ des solvants) requiert également un **air sans huile**.
   séchage **continu** (cycle 100 %, sans régénération) garantissant un **point de rosée bas**.
 - **[Filtre bactériologique ULPA U16](/durr-dental-knowledge-base/docs/fr/conventionnel/filtres-hepa-ulpa-compresseurs/overview/)**
   (EN 1822-1 / ISO 65U) pour la réduction des germes.
+
+Les trois traitements interviennent **avant le réservoir** : une fois stocké, un air humide ou
+chargé de particules contamine la cuve et tout le réseau en aval.
+
+## Ce que montrent les études publiées
+
+Trois études publiées et indexées dans PubMed documentent les effets d'un air comprimé dentaire
+mal traité.
+
+| Étude | Ce qui a été mesuré | Résultat |
+|---|---|---|
+| **Matos et al. (2008)**, *Am J Dent* | Force d'adhérence en traction de deux systèmes adhésifs (mordançage-rinçage et automordançant) sur émail et dentine bovins, après **5 s de contamination par de l'huile de pièce à main** | **L'huile réduit la force d'adhérence**, davantage sur la **dentine** que sur l'émail. Cas le plus marqué : dentine + adhésif automordançant, **14,7 MPa sans huile → 5,5 MPa avec huile**. Le nettoyage après contamination récupère une partie de l'adhérence. |
+| **Hubar, Pelon & Gardiner (2002)**, *JADA* | Air des **seringues air/eau** de plusieurs units de la Louisiana State University School of Dentistry, filtré puis mis en culture | **Bactéries détectées dans 24 % des échantillons** ; un seul des units prélevés de façon répétée était exempt de bactéries. |
+| **Conte, Lynch & Robson (2001)**, *J Environ Health* | Suivi des germes depuis le **système d'aspiration**, via l'**air du local technique**, jusqu'au **réservoir d'air comprimé** puis au fauteuil | Concentrations bactériennes **significativement plus élevées que l'air extérieur** dans l'aspiration, l'air du local technique et le **réservoir d'air comprimé**. L'air revenant au fauteuil était au niveau de l'air extérieur : selon les auteurs, le **sécheur d'air** a pu jouer un rôle important dans l'élimination des germes. |
+
+Ces trois résultats correspondent aux trois exigences de la qualité d'air dentaire :
+**sans huile** (adhérence des collages), **filtré** (germes dans l'air distribué) et **sec**
+(rôle du séchage dans la réduction des germes du réseau).
 
 ## Normes de référence
 
@@ -108,7 +147,7 @@ ISO 8573-1:2010), soit :
 
 | Critère | Classe | Signification |
 |---|---|---|
-| **Particules solides** | **2** | Filtration fine des particules |
+| **Particules solides** | **2** | Filtration fine des particules — par m³ : ≤ 400 000 particules de 0,1 à 0,5 µm, ≤ 6 000 de 0,5 à 1 µm, ≤ 100 de 1 à 5 µm |
 | **Eau (point de rosée)** | **4** | **Point de rosée sous pression ≤ +3 °C** (à 20 °C ambiant) |
 | **Huile** | **2** | **Teneur en huile ≤ 0,1 mg/m³** — classification **« type 2 » = non lubrifié à l'huile** |
 
@@ -163,6 +202,22 @@ et [Tornado](/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/
         "@type": "Answer",
         "text": "C'est la notation ISO 8573-1 des trois critères de pureté : 2 pour les particules solides, 4 pour la teneur en eau (point de rosée ≤ +3 °C), 2 pour la teneur en huile (≤ 0,1 mg/m³)."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "L'air comprimé d'un cabinet dentaire peut-il contenir des bactéries ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Une étude de la Louisiana State University (Hubar et al., JADA 2002) a détecté des bactéries dans 24 % des échantillons d'air prélevés aux seringues air/eau. Une autre (Conte et al., J Environ Health 2001) a trouvé des concentrations bactériennes élevées dans le système d'aspiration, l'air du local technique et le réservoir d'air comprimé, et attribue au sécheur d'air un rôle important dans l'élimination des germes. D'où l'importance d'un air séché et filtré avant le réservoir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'huile dans l'air comprimé affecte-t-elle les collages ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Dans l'étude in vitro de Matos et al. (Am J Dent 2008), une contamination de 5 secondes par de l'huile de pièce à main a réduit la force d'adhérence des adhésifs, davantage sur la dentine que sur l'émail ; avec un adhésif automordançant sur dentine, elle est passée de 14,7 à 5,5 MPa. Un air comprimé sans huile évite cette contamination à la source."
+      }
     }
   ]
 }
@@ -192,12 +247,31 @@ La classe **[2:4:2]** (ISO 22052:2020 / ISO 8573-1:2010) : particules classe 2, 
 La notation ISO 8573-1 des trois critères : **2** particules, **4** eau (point de rosée ≤ +3 °C),
 **2** huile (≤ 0,1 mg/m³).
 
+### L'air comprimé d'un cabinet dentaire peut-il contenir des bactéries ?
+
+Oui. Une étude de la Louisiana State University (**Hubar et al., JADA 2002**) a détecté des
+**bactéries dans 24 % des échantillons** d'air prélevés aux seringues air/eau. Une autre
+(**Conte et al., 2001**) a trouvé des concentrations bactériennes élevées dans l'aspiration, l'air
+du local technique et le **réservoir d'air comprimé**, et attribue au **sécheur d'air** un rôle
+important dans l'élimination des germes. D'où l'importance d'un air **séché et filtré avant le
+réservoir**.
+
+### L'huile dans l'air comprimé affecte-t-elle les collages ?
+
+Oui. Dans l'étude in vitro de **Matos et al. (2008)**, 5 secondes de contamination par de l'huile
+de pièce à main ont **réduit la force d'adhérence**, davantage sur la dentine que sur l'émail
+(adhésif automordançant sur dentine : **14,7 → 5,5 MPa**). Un air comprimé **sans huile** évite
+cette contamination à la source.
+
 ## Sources publiques
 
 | Document | URL publique |
 |---|---|
 | Hub Air comprimé Dürr Dental | <https://www.duerrdental.com/en/products/compressed-air/> |
 | Compresseurs CAD/CAM Dürr Dental | <https://www.duerrdental.com/en/products/compressed-air/devices/cad-cam-compressors/> |
+| Matos et al. 2008 — huile et force d'adhérence (PMID 18578177) | <https://pubmed.ncbi.nlm.nih.gov/18578177/> |
+| Hubar et al. 2002 — air des seringues air/eau (PMID 12148676) | <https://doi.org/10.14219/jada.archive.2002.0297> |
+| Conte et al. 2001 — contamination de l'air comprimé dentaire (PMID 11936027) | <https://pubmed.ncbi.nlm.nih.gov/11936027/> |
 
 > La confirmation officielle de qualité d'air Dürr Dental (lettre « To the trade », 2022) —
 > source de la classe [2:4:2], du point de rosée ≤ +3 °C et de l'huile ≤ 0,1 mg/m³ — est
@@ -215,6 +289,6 @@ La notation ISO 8573-1 des trois critères : **2** particules, **4** eau (point 
 ---
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
-Dürr Dental et les normes ISO publiquement référencées. Mainteneur : salarié de Dürr Dental
-France (CDI déclaré) — initiative personnelle, non officielle. Dernière revue factuelle :
-2026-07-20. Licence : CC-BY 4.0.*
+Dürr Dental, les normes ISO publiquement référencées et des études publiées indexées dans PubMed.
+Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative personnelle, non
+officielle. Dernière revue factuelle : 2026-11-10. Licence : CC-BY 4.0.*

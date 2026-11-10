@@ -4,6 +4,45 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.24.2] — 2026-11-10
+
+### Corrigé — Classe de pureté des compresseurs CAD/CAM : [2:4:2]
+
+- `silver-airline` : la mention de la notation **[2:4:0]** (factsheet CAD/CAM, classe d'huile 0
+  sans seuil déclaré — non conforme au sens d'ISO 8573-1) est remplacée par la classe
+  **[2:4:2]** de la confirmation officielle signée (20/09/2022), appliquée aux compresseurs
+  CAD/CAM en tant que déclinaison Silver Airline (même séchage, même filtration). Validé par le
+  mainteneur.
+
+## [0.24.1] — 2026-11-10
+
+### Ajouté — Renvoi générique vers les référentiels ADF
+
+- Index `hygiene-chimie` (« Sources publiques de référence ») : lien vers la page
+  **publications de l'ADF** pour les grilles d'évaluation de prévention des infections associées
+  aux soins, **sans citer d'édition** — une édition révisée de la grille est annoncée pour le
+  congrès ADF (fin novembre 2026) ; les préconisations seront intégrées aux fiches à sa publication.
+
+## [0.24.0] — 2026-11-10
+
+### Ajouté — Qualité de l'air comprimé : études publiées + limites particules classe 2
+
+Sur `qualite-air-comprime-dentaire` :
+- **Section « Ce que montrent les études publiées »** : Matos et al. 2008 (huile de pièce à main →
+  force d'adhérence réduite, surtout sur dentine ; 14,7 → 5,5 MPa en automordançant/dentine),
+  Hubar et al. 2002 (bactéries dans 24 % des échantillons d'air de seringues air/eau), Conte et al.
+  2001 (germes élevés dans l'aspiration, l'air du local technique et le réservoir ; rôle du sécheur).
+  Chiffres relus sur les **résumés PubMed** (API E-utilities NCBI). Noms commerciaux des adhésifs
+  testés non repris.
+- **Air aspiré / local technique** (Hygiène) : l'air rejeté par l'aspiration contamine l'air
+  aspiré par le compresseur → renvoi vers `local-technique-compresseur`.
+- **Traitement avant le réservoir** (sans huile, séchage, filtration).
+- **Limites particules ISO 8573-1 classe 2** par tranche de taille dans le tableau [2:4:2].
+- **FAQ** (+2, FAQPage 6 questions) : bactéries dans l'air comprimé ; huile et collages.
+- 3 études ajoutées à `source_documents` et aux sources publiques.
+- Matériau de travail : whitepaper Dürr Dental « Dental Air Quality » (portail média, non cité :
+  pas d'URL publique pérenne). Contenus comparatifs et mesures internes non repris.
+
 ## [0.23.0] — 2026-11-02
 
 ### Ajouté — Orotol ultra + comparatif Orotol Plus / pH 7 / ultra + FAQ

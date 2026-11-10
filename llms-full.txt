@@ -2890,6 +2890,12 @@ L'**humidité et l'huile favorisent le développement des germes** dans la cuve 
 canalisations d'air. Un air sec et sans huile, complété d'un **filtre bactériologique**, limite
 cette contamination (sans pour autant produire un air stérile).
 
+La qualité de l'air comprimé dépend aussi de **l'air aspiré par le compresseur**. Le local
+technique est souvent poussiéreux, et il accueille fréquemment la **machine d'aspiration**, dont
+l'air rejeté est chargé de germes : sans filtration, ce que le compresseur aspire finit dans le
+réservoir, puis aux seringues air/eau (voir l'étude Conte et al. ci-dessous et la fiche
+[local technique](../local-technique-compresseur/overview/)).
+
 ### Travaux de laboratoire
 
 La production de **restaurations indirectes** (préparation de surface avant collage, évaporation
@@ -2903,6 +2909,24 @@ des solvants) requiert également un **air sans huile**.
   séchage **continu** (cycle 100 %, sans régénération) garantissant un **point de rosée bas**.
 - **[Filtre bactériologique ULPA U16](../filtres-hepa-ulpa-compresseurs/overview/)**
   (EN 1822-1 / ISO 65U) pour la réduction des germes.
+
+Les trois traitements interviennent **avant le réservoir** : une fois stocké, un air humide ou
+chargé de particules contamine la cuve et tout le réseau en aval.
+
+## Ce que montrent les études publiées
+
+Trois études publiées et indexées dans PubMed documentent les effets d'un air comprimé dentaire
+mal traité.
+
+| Étude | Ce qui a été mesuré | Résultat |
+|---|---|---|
+| **Matos et al. (2008)**, *Am J Dent* | Force d'adhérence en traction de deux systèmes adhésifs (mordançage-rinçage et automordançant) sur émail et dentine bovins, après **5 s de contamination par de l'huile de pièce à main** | **L'huile réduit la force d'adhérence**, davantage sur la **dentine** que sur l'émail. Cas le plus marqué : dentine + adhésif automordançant, **14,7 MPa sans huile → 5,5 MPa avec huile**. Le nettoyage après contamination récupère une partie de l'adhérence. |
+| **Hubar, Pelon & Gardiner (2002)**, *JADA* | Air des **seringues air/eau** de plusieurs units de la Louisiana State University School of Dentistry, filtré puis mis en culture | **Bactéries détectées dans 24 % des échantillons** ; un seul des units prélevés de façon répétée était exempt de bactéries. |
+| **Conte, Lynch & Robson (2001)**, *J Environ Health* | Suivi des germes depuis le **système d'aspiration**, via l'**air du local technique**, jusqu'au **réservoir d'air comprimé** puis au fauteuil | Concentrations bactériennes **significativement plus élevées que l'air extérieur** dans l'aspiration, l'air du local technique et le **réservoir d'air comprimé**. L'air revenant au fauteuil était au niveau de l'air extérieur : selon les auteurs, le **sécheur d'air** a pu jouer un rôle important dans l'élimination des germes. |
+
+Ces trois résultats correspondent aux trois exigences de la qualité d'air dentaire :
+**sans huile** (adhérence des collages), **filtré** (germes dans l'air distribué) et **sec**
+(rôle du séchage dans la réduction des germes du réseau).
 
 ## Normes de référence
 
@@ -2920,7 +2944,7 @@ ISO 8573-1:2010), soit :
 
 | Critère | Classe | Signification |
 |---|---|---|
-| **Particules solides** | **2** | Filtration fine des particules |
+| **Particules solides** | **2** | Filtration fine des particules — par m³ : ≤ 400 000 particules de 0,1 à 0,5 µm, ≤ 6 000 de 0,5 à 1 µm, ≤ 100 de 1 à 5 µm |
 | **Eau (point de rosée)** | **4** | **Point de rosée sous pression ≤ +3 °C** (à 20 °C ambiant) |
 | **Huile** | **2** | **Teneur en huile ≤ 0,1 mg/m³** — classification **« type 2 » = non lubrifié à l'huile** |
 
@@ -2962,12 +2986,31 @@ La classe **[2:4:2]** (ISO 22052:2020 / ISO 8573-1:2010) : particules classe 2, 
 La notation ISO 8573-1 des trois critères : **2** particules, **4** eau (point de rosée ≤ +3 °C),
 **2** huile (≤ 0,1 mg/m³).
 
+### L'air comprimé d'un cabinet dentaire peut-il contenir des bactéries ?
+
+Oui. Une étude de la Louisiana State University (**Hubar et al., JADA 2002**) a détecté des
+**bactéries dans 24 % des échantillons** d'air prélevés aux seringues air/eau. Une autre
+(**Conte et al., 2001**) a trouvé des concentrations bactériennes élevées dans l'aspiration, l'air
+du local technique et le **réservoir d'air comprimé**, et attribue au **sécheur d'air** un rôle
+important dans l'élimination des germes. D'où l'importance d'un air **séché et filtré avant le
+réservoir**.
+
+### L'huile dans l'air comprimé affecte-t-elle les collages ?
+
+Oui. Dans l'étude in vitro de **Matos et al. (2008)**, 5 secondes de contamination par de l'huile
+de pièce à main ont **réduit la force d'adhérence**, davantage sur la dentine que sur l'émail
+(adhésif automordançant sur dentine : **14,7 → 5,5 MPa**). Un air comprimé **sans huile** évite
+cette contamination à la source.
+
 ## Sources publiques
 
 | Document | URL publique |
 |---|---|
 | Hub Air comprimé Dürr Dental | <https://www.duerrdental.com/en/products/compressed-air/> |
 | Compresseurs CAD/CAM Dürr Dental | <https://www.duerrdental.com/en/products/compressed-air/devices/cad-cam-compressors/> |
+| Matos et al. 2008 — huile et force d'adhérence (PMID 18578177) | <https://pubmed.ncbi.nlm.nih.gov/18578177/> |
+| Hubar et al. 2002 — air des seringues air/eau (PMID 12148676) | <https://doi.org/10.14219/jada.archive.2002.0297> |
+| Conte et al. 2001 — contamination de l'air comprimé dentaire (PMID 11936027) | <https://pubmed.ncbi.nlm.nih.gov/11936027/> |
 
 > La confirmation officielle de qualité d'air Dürr Dental (lettre « To the trade », 2022) —
 > source de la classe [2:4:2], du point de rosée ≤ +3 °C et de l'huile ≤ 0,1 mg/m³ — est
@@ -2985,9 +3028,9 @@ La notation ISO 8573-1 des trois critères : **2** particules, **4** eau (point 
 ---
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
-Dürr Dental et les normes ISO publiquement référencées. Mainteneur : salarié de Dürr Dental
-France (CDI déclaré) — initiative personnelle, non officielle. Dernière revue factuelle :
-2026-07-20. Licence : CC-BY 4.0.*
+Dürr Dental, les normes ISO publiquement référencées et des études publiées indexées dans PubMed.
+Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative personnelle, non
+officielle. Dernière revue factuelle : 2026-11-10. Licence : CC-BY 4.0.*
 
 ================================================================================
 # Récupérateurs d'amalgame Dürr Dental — CA 1, CA 2, CA 4, Sepamatic CS 1
@@ -3319,8 +3362,9 @@ ULPA U16** atteignent la classe de pureté **[2:4:2]** (ISO 22052:2020 / ISO 857
 | **Huile résiduelle — classe 2** | **≤ 0,1 mg/m³** |
 
 Les compresseurs Dürr Dental sont classés **type 2 (non lubrifiés à l'huile)** selon
-ISO 22052:2020. La factsheet CAD/CAM cite pour sa part la notation **[2:4:0]** (classe
-d'huile 0). Selon la page produit officielle, la gamme **dépasse même les exigences
+ISO 22052:2020. Les **compresseurs CAD/CAM**, déclinaison de la gamme Silver Airline
+(même séchage à membranes, même filtration ULPA U16), relèvent de la **même classe [2:4:2]**.
+Selon la page produit officielle, la gamme **dépasse même les exigences
 d'ISO 22052**.
 
 ## Particularité historique
