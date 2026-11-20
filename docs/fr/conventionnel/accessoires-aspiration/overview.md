@@ -29,7 +29,16 @@ source_documents:
     url: "https://www.duerrdental.com/en/products/suction/"
     type: "page hub"
     language: "en"
-last_factual_review: 2026-09-14
+  - title: "Notice abrégée Pièces à main d'aspiration / Short Instruction suction handpieces (DE/EN)"
+    ref: "9000-606-16/01 (2018/08)"
+    type: "notice"
+    language: "de/en"
+    note: "Notice livrée avec les pièces à main d'aspiration Dürr Dental (planche de configuration adaptateur → rotule → pièce à main → douille → canule + entretien). Lien QR non résolu au 2026-11-20 ; retraitement détaillé renvoyé à la notice du Support de tuyaux Comfort 9000-606-18."
+  - title: "Catalogue matériel et tarif pièces détachées Dürr Dental France 2026"
+    type: "catalogue"
+    language: "fr"
+    note: "Codes article disponibles en France (tarifs non repris)."
+last_factual_review: 2026-11-20
 license: CC-BY-4.0
 ---
 
@@ -102,6 +111,112 @@ L'ensemble de ces accessoires fait partie du système global
 **compatibilité et la modularité** entre tous les composants
 d'aspiration Dürr Dental.
 
+## Pièces à main d'aspiration Dürr Dental — logique de configuration
+
+Les pièces à main d'aspiration Dürr Dental se branchent **sur le tuyau du
+fauteuil** (unit dentaire) ou sur le
+[Support de tuyaux Comfort](/durr-dental-knowledge-base/docs/fr/conventionnel/support-tuyaux-comfort/overview/),
+**quel que soit le moteur d'aspiration** installé au cabinet. Elles forment une
+**chaîne de modules emboîtés**, choisis chacun selon le diamètre de l'élément voisin
+(notice `9000-606-16`) :
+
+- **Gros tuyau** : adaptateur → rotule (option) → pièce à main grande → douille rotative → canule.
+- **Petit tuyau** : adaptateur → petite pièce à main → canule chirurgicale.
+
+Trois règles de lecture des pièces à main d'aspiration Dürr Dental :
+
+1. **L'adaptateur** dépend du **fauteuil** : son diamètre d'entrée (d1) correspond au
+   tuyau de l'unit, son diamètre de sortie est fixe côté pièce à main (26,3 mm pour le
+   gros tuyau, environ 21 mm pour le petit tuyau).
+2. **La douille rotative** fixe le **diamètre de canule** : 16 mm, 11 mm ou 9 mm.
+3. **Couleur** : dans les codes `7600?…` de la notice, `?` = **A** (gris) ou **S** (noir).
+   Exemple : `7600A010-22` gris, `7600S010-22` noir.
+
+### Gros tuyau d'aspiration — pièces à main, rotule, douilles (références France)
+
+| Réf (code Dürr) | Désignation |
+|---|---|
+| `7600A010-00` | Pièce à main d'aspiration avec poussoir, grise |
+| `7600A040-00` | Pièce à main d'aspiration sans poussoir, grise |
+| `7600A030-00` | Rotule, grise (option : angle correct, bras de levier réduit) |
+| `7600A010-04` | Douille rotative Ø 16 mm, grise |
+| `7600A010-08` | Douille rotative avec mise à l'air Ø 16 mm, grise |
+| `7600A010-09` | Douille anti-reflux Ø 16 mm |
+| `7600A010-07` | Douille rotative Ø 11 mm, grise |
+| `7600A010-30` | Douille rotative avec mise à l'air Ø 11 mm, grise |
+| `7600A010-31` | Douille rotative avec mise à l'air Ø 11 mm, variante de pièce à main, grise |
+| `7600010034` | Douille rotative Ø 9 mm |
+| `7303A510-50` | Kit pièce à main d'aspiration grand modèle (pièce à main à poussoir, douille rotative, rotule, adaptateur, colle) |
+| `7068-003-05` | Entonnoir, sur douille Ø 16 mm, autoclavable 134 °C |
+
+Canules Ø 16 mm et Ø 11 mm : voir la
+[fiche canules universelles](/durr-dental-knowledge-base/docs/fr/conventionnel/canules-universelles/overview/).
+
+### Adaptateurs côté canule et tuyaux (références France)
+
+| Réf (code Dürr) | Désignation |
+|---|---|
+| `7600010060` | Kit adaptateur Y Ø 16 mm, avec canule prophylactique |
+| `7600010065` | Adaptateur Y Ø 16 mm, sans canule prophylactique (5 pièces) |
+| `7600010040` | Kit adaptateur Y Ø 11 mm, canule prophylactique et bouchons inclus |
+| `7600010041` | Adaptateur Y Ø 11 mm, sans canule prophylactique ni bouchon (5 pièces) |
+| `A700060024` | Adaptateur 16-11 (passage d'une canule Ø 11 mm sur douille Ø 16 mm), sur demande |
+| `0700-000-17` | Réducteur de canule Ø 16 mm, stérilisable |
+| `0700-000-18` | Réducteur de canule avec mise à l'air Ø 16 mm, stérilisable |
+| `0700-000-16` | Réducteur de canule Ø 14,8 mm, sans évents, stérilisable |
+| `7600A010-50` / `-51` | Gros tuyau d'aspiration Ø 19 mm, gris, 160 cm / 145 cm |
+| `7600A020-50` / `-51` | Petit tuyau d'aspiration Ø 10 mm, gris, 160 cm / 145 cm |
+
+### Petit tuyau d'aspiration — pièces à main (références France)
+
+Toutes les petites pièces à main d'aspiration Dürr Dental ont une sortie Ø 6 mm.
+
+| Réf (code Dürr) | Désignation |
+|---|---|
+| `7600A021-00` | Pièce à main d'aspiration coudée, grise |
+| `7600A020-00` | Pièce à main d'aspiration avec languette de fermeture, coudée, grise |
+| `7600A020-55` | Pièce à main d'aspiration avec languette de fermeture, droite, grise |
+| `7600A025-50` | Pièce à main d'aspiration avec poussoir, droite, logement fixe, grise |
+| `7600A025-00` | Pièce à main d'aspiration avec poussoir, droite, logement flexible, grise |
+| `7303A520-50` | Kit pièce à main d'aspiration petit modèle (pièce à main à poussoir, adaptateur tuyau, colle) |
+| `7600A020-03E` | Embout caoutchouc coudé, gris (3 pièces) ; noir : `7600S020-03E` |
+| `7600A020-05E` | Embout caoutchouc droit, gris (3 pièces) |
+| `0700-007-50` / `-51` | Canule d'aspiration chirurgicale à usage unique Ø 2,5 mm (20 / 100 pièces) |
+
+### Adaptateurs selon la marque du fauteuil (références France)
+
+| Réf (code Dürr) | Tuyau | Fauteuil / type (notice 9000-606-16) | d1 (mm) |
+|---|---|---|---|
+| `7600A010-10` | gros | Universel | 10,0 |
+| `7600A010-16` | gros | A-dec | 17,0 |
+| `7600100001` | gros | A-dec | 14,0 |
+| `7600A010-19` | gros | KaVo | 20,0 |
+| `7600A010-20` | gros | Dürr Comfort | 19,0 |
+| `7600A010-22` | gros | Dürr Eco / Sélectif | 21,0 |
+| `7600A010-23` | gros | Universel | 18,0 |
+| `7600A010-25` | gros | Universel (tubulure) | 18,0 |
+| `7600A020-07` | petit | A-dec | 7,2 |
+| `7600A020-09` | petit | A-dec (tubulure) | 7,2 |
+| `7600A020-08` | petit | KaVo | 8,0 |
+| `7600020008` | petit | KaVo | 8,0 |
+| `7600A020-10` | petit | Cattani | 10,0 |
+| `7600A020-11` | petit | Dürr Comfort | 10,0 |
+| `7600A020-13` | petit | Universel | 10,0 |
+| `7600A360-00` | — | Kit d'adaptation pour supports Dürr Eco, Sélectif et Comfort (longueur de tuyau, nouvelles pièces à main) | — |
+| `7600A360-50` | — | Kit d'adaptation, variante pour fauteuils KaVo et A-dec | — |
+
+Le diamètre d1 est celui de la notice ; le libellé du tarif peut l'arrondir
+différemment (ex. 16,5 mm pour `7600A010-16`). En cas de doute, mesurer le tuyau
+du fauteuil.
+
+### Entretien des pièces à main d'aspiration Dürr Dental
+
+1. **Démonter** la pièce à main (poussoir ou languette, douille, rotule) et
+   **retirer les joints toriques**.
+2. **Thermodésinfecter** et nettoyer, ou **stériliser à la vapeur à 134 °C**
+   (procédure détaillée : notice du Support de tuyaux Comfort `9000-606-18`).
+3. **Remonter en graissant les joints à la vaseline.**
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -138,6 +253,14 @@ d'aspiration Dürr Dental.
         "@type": "Answer",
         "text": "Oui, c'est le support modulaire d'aspiration au fauteuil de la gamme ; il accueille de cinq à six composants (tuyaux, seringue, caméra)."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment choisir une pièce à main d'aspiration Dürr Dental pour un fauteuil ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La pièce à main se monte en chaîne : adaptateur, rotule en option, pièce à main, douille rotative, canule. L'adaptateur dépend de la marque et du diamètre du tuyau du fauteuil, la douille fixe le diamètre de canule (16, 11 ou 9 mm). L'ensemble se branche sur le fauteuil ou sur le Support de tuyaux Comfort, quel que soit le moteur d'aspiration."
+      }
     }
   ]
 }
@@ -160,6 +283,10 @@ Les canules d'aspiration sont détaillées dans la fiche dédiée (Canule Univer
 ### Le Support de tuyaux Comfort fait-il partie de ces accessoires ?
 
 Oui, c'est le support modulaire d'aspiration au fauteuil de la gamme ; il accueille de cinq à six composants (tuyaux, seringue, caméra).
+
+### Comment choisir une pièce à main d'aspiration Dürr Dental pour un fauteuil ?
+
+La pièce à main se monte en chaîne : adaptateur, rotule en option, pièce à main, douille rotative, canule. L'adaptateur dépend de la marque et du diamètre du tuyau du fauteuil, la douille fixe le diamètre de canule (16, 11 ou 9 mm). L'ensemble se branche sur le fauteuil ou sur le Support de tuyaux Comfort, quel que soit le moteur d'aspiration.
 
 ## Références produit et accessoires
 
@@ -196,6 +323,8 @@ Dürr Dental France 2026, tarifs non repris).
 |---|---|
 | Canule universelle III (FR) | <https://www.duerrdental.com/fr/FR/produits/aspiration/materiel-accessoires/canules-daspiration/canule-universelle/> |
 | Composants d'intégration système | <https://www.duerrdental.com/en/products/suction/system-integration/components/> |
+| Notice abrégée pièces à main d'aspiration (DE/EN) | réf. `9000-606-16/01` (notice livrée avec les pièces à main) |
+| Notice Support de tuyaux Comfort (retraitement) | réf. `9000-606-18` (centre de téléchargements Dürr Dental) |
 | Page hub aspiration | <https://www.duerrdental.com/en/products/suction/> |
 
 ## Pour aller plus loin
@@ -210,4 +339,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-20. Licence : CC-BY 4.0.*

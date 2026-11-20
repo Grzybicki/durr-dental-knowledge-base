@@ -4,6 +4,24 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.25.0] — 2026-11-20
+
+### Ajouté — Pièces à main d'aspiration, douilles, rotules et adaptateurs
+
+Sur `accessoires-aspiration` (fiche thin du backlog P2) :
+
+- Logique de configuration (notice `9000-606-16`) : chaîne adaptateur → rotule → pièce à main →
+  douille → canule, branchée sur le fauteuil ou le Support de tuyaux Comfort quel que soit le
+  moteur d'aspiration ; règles adaptateur = fauteuil, douille = Ø canule, `?` = A gris / S noir.
+- Références disponibles en France (catalogue matériel et tarif pièces détachées Dürr Dental
+  France 2026, prix non repris) : pièces à main gros et petit tuyau, rotule, douilles 16/11/9 mm
+  (dont douille anti-reflux `7600A010-09`), kits, entonnoir, adaptateurs Y, adaptateur 16-11,
+  réducteurs de canule, tuyaux 160/145 cm.
+- Adaptateurs par marque de fauteuil (seule exception aux noms de marques tierces, validée par
+  le mainteneur : compatibilité de raccordement, non comparative).
+- Entretien : démontage + joints, thermodésinfection ou 134 °C, vaseline au remontage.
+- FAQ + FAQPage : « Comment choisir une pièce à main d'aspiration pour un fauteuil ? ».
+
 ## [0.24.2] — 2026-11-10
 
 ### Corrigé — Classe de pureté des compresseurs CAD/CAM : [2:4:2]
