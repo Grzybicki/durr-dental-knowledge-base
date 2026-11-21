@@ -4,6 +4,29 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.26.0] — 2026-11-21
+
+### Modifié — VistaSoft Inspect : module installé avec VistaSoft, normes corrigées
+
+Fiche `vistasoft-inspect` réécrite sur la notice publique VistaVox S `2210200845L03`
+(chapitre 10 « Contrôle de la qualité »), l'information courte d'installation `2110100052L02`
+et les brochures VistaSoft `P007100021L03` / VistaSystem `P007-763-03` :
+
+- VistaSoft Inspect est **installé avec VistaSoft** (« In addition, VistaSoft Inspect is also
+  installed… »).
+- Trois fonctions : contrôle du moniteur, contrôles d'acceptation et de qualité (constance),
+  contrôle de qualité du film (écrans à mémoire).
+- Contrôle de qualité avec une VistaVox S : panoramique (Cu 1,8 mm + 6 mm Al), céphalométrie
+  (Cu 0,8 mm), CBCT (évaluation automatique, mire installée comme illustré).
+- **Correction** : la fiche attribuait tout le module à la DIN 6868-157, qui ne concerne que les
+  systèmes de reproduction d'image (moniteurs). Normes reprises de la notice : DIN 6868-151 / -161
+  / -157 (acceptation), DIN 6868-5 / -15 / -157 (constance), IEC 61223-3-4 et 61223-3-7 hors
+  Allemagne. Glossaire, index imagerie et fiche VistaSoft 4.0 alignés.
+- **Correction** : section France réécrite sur les textes ANSM (décision du 08/12/2008, guide
+  d'application v3 du 12/06/2026, projet de révision en consultation publique en juillet 2026) ;
+  l'affirmation non sourcée « largement comparables » est retirée.
+- FAQ + FAQPage : « VistaSoft Inspect est-il fourni avec VistaSoft ? », normes, rôles, France.
+
 ## [0.25.0] — 2026-11-20
 
 ### Ajouté — Pièces à main d'aspiration, douilles, rotules et adaptateurs

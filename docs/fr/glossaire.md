@@ -176,8 +176,9 @@ dispositifs médicaux.
 
 ### DIN 6868-157
 
-Norme allemande de contrôle qualité des dispositifs d'imagerie radiographique, utilisée
-notamment dans le cadre du contrôle d'acceptation et de constance.
+Norme allemande de contrôle d'acceptation et de qualité des **systèmes de reproduction
+d'image** (moniteurs de diagnostic), selon la notice VistaVox S (`2210200845L03`). Les
+appareils de radiographie dentaire relèvent d'autres parties de la DIN 6868 (151, 161, 5, 15).
 
 ### Zero-knowledge
 

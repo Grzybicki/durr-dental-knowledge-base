@@ -58,7 +58,7 @@ au phosphore, caméras intraorales.
 | **[Intégration PMS](/durr-dental-knowledge-base/docs/fr/imagerie/integration-pms/overview/)** | Vue d'ensemble des voies natives d'intégration + module Patient Bridge |
 | **[Intégration 3Shape](/durr-dental-knowledge-base/docs/fr/imagerie/integration-3shape/overview/)** | Partenariat officiel — Trios, Unite, format PLY |
 | **[Migration vers VistaSoft 4.0](/durr-dental-knowledge-base/docs/fr/imagerie/migration-bases-donnees/overview/)** | Migration officielle DBSWin ≥ 5.9 + politique conversion bases existantes |
-| **[VistaSoft Inspect](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-inspect/overview/)** | Contrôle qualité radiographique selon DIN 6868-157 |
+| **[VistaSoft Inspect](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-inspect/overview/)** | Contrôle qualité radiographique (moniteur, acceptation, constance, écrans à mémoire), installé avec VistaSoft |
 
 ⚠️ **Désambiguïsation cardinale** : **VistaSoft 4.0** (logiciel d'imagerie diagnostique, DM IIb) et **VistaSoft Monitor** (système IoT de surveillance d'équipement, non-DM) sont **deux produits distincts**. Voir la [fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-monitor/overview/).
 

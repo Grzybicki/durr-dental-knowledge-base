@@ -201,7 +201,7 @@ modules complémentaires :
 | **VistaSoft Cloud Exchange** | Échange d'images entre confrères (non-DM) | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-cloud-exchange/overview/) |
 | **VistaSoft Cloud Drive** | Stockage cloud zero-knowledge (non-DM) | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-cloud-drive/overview/) |
 | **VistaSoft Monitor** | Surveillance IoT d'équipement (non-DM) | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-monitor/overview/) |
-| **VistaSoft Inspect** | Contrôle qualité (DIN 6868-157) | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-inspect/overview/) |
+| **VistaSoft Inspect** | Contrôle qualité (moniteur, acceptation, constance, écrans à mémoire) — installé avec VistaSoft | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-inspect/overview/) |
 | **Patient Bridge** | Interface vers les logiciels de gestion de cabinet (PMS) | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/patient-bridge/overview/) |
 | **Image Bridge** | Pilotage des appareils Dürr depuis des logiciels d'imagerie tiers | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/image-bridge/overview/) |
 | **VistaSoft Mobile Connect** | Consultation mobile sur iPad | [Fiche dédiée](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-mobile-connect/overview/) |
