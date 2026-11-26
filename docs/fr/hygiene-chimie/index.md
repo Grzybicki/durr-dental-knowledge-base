@@ -4,7 +4,7 @@ title: "Hygiène et chimie de désinfection Dürr Dental — Index"
 description: "Catalogue de la ligne hygiène Dürr Dental : produits de désinfection des instruments, surfaces, aspiration et empreintes."
 lang: fr
 permalink: /docs/fr/hygiene-chimie/
-last_factual_review: 2026-05-29
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -31,6 +31,12 @@ solutions de désinfection des instruments, surfaces, systèmes d'aspiration et 
 | **[Hygosonic](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygosonic/overview/)** | Bac à ultrasons (réf. `6035-50`, 280 W, IP 20). Fonctions **Boost** (+25 %) / **Sweep** / **Degas**. Fabricant légal **Sonoswiss AG** depuis 2021 (MDR), Dürr Dental SE distributeur. | DM |
 | **[Hygowater](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygowater-traitement-eau/overview/)** | ⚠️ **Vente arrêtée 01/01/2024**. Décontamination eau fauteuils (filtration + électrolyse). Consommables + pièces détachées maintenus au catalogue pour parc installé. | EOL |
 | **[Hygosuc](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygosuc/overview/)** | Désinfection **automatisée du circuit d'aspiration** : dose et fournit la solution (Orotol plus) prête à l'emploi, journalisation logicielle. Modèles **basis** / **CDS 1** (poste unique) / **CDS 60** (centralisé). | DM **IIa** (DQS 0297, cert 518373, CE-110-H) |
+
+### Guides pratiques
+
+| Guide | Description | Fiche |
+|---|---|---|
+| **[Arrêt prolongé du cabinet](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/arret-prolonge-cabinet/overview/)** | Check-list Dürr Dental avant une fermeture : aspiration (MD 555 + Orotol plus, séchage 30 min), purge du compresseur, Hygoclave, Hygowater, imagerie, MyLunos / Vector | Check-list officielle 2020 |
 
 ### Désinfection — Système 4 couleurs
 

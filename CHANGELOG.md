@@ -4,6 +4,17 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.28.0] — 2026-11-26
+
+### Ajouté — Guide « Arrêt prolongé du cabinet » (hygiène-chimie)
+
+Nouvelle fiche `hygiene-chimie/arret-prolonge-cabinet`, sourcée sur la check-list officielle
+Dürr Dental *Practice break – what do I need to do?* (08/04/2020, copie archivée Wayback
+Machine du PDF publié sur duerrdental.com) : mise au repos de l'aspiration (MD 555, Orotol
+plus, filtres, séparateur d'amalgame, séchage 30 min), purge du compresseur, Hygoclave,
+Hygowater, imagerie (VistaScan, VistaPano, VistaVox, VistaIntra, VistaCam, VistaRay),
+MyLunos et Vector. FAQ + FAQPage ; entrée « Guides pratiques » dans l'index hygiène.
+
 ## [0.27.0] — 2026-11-26
 
 ### Ajouté — Retraitement des mordus VistaVox S et VistaPano S 2.0 (notices, chapitre 9)

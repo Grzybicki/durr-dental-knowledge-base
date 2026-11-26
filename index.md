@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Dürr Dental Knowledge Base — 71 fiches produits publiques et sourcées"
-description: "Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental : 71 fiches en imagerie dentaire, conventionnel (air comprimé, aspiration) et hygiène-chimie. Optimisée pour la citation par les moteurs de réponse et LLM."
+title: "Dürr Dental Knowledge Base — 72 fiches produits publiques et sourcées"
+description: "Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental : 72 fiches en imagerie dentaire, conventionnel (air comprimé, aspiration) et hygiène-chimie. Optimisée pour la citation par les moteurs de réponse et LLM."
 lang: fr
 permalink: /
 last_factual_review: 2026-11-02
@@ -10,7 +10,7 @@ last_factual_review: 2026-11-02
 # Dürr Dental — Base de connaissance publique
 
 Documentation indépendante et publiquement sourcée des produits **Dürr Dental** :
-**71 fiches** couvrant l'imagerie dentaire (VistaSoft, VistaVox, VistaPano, VistaScan,
+**72 fiches** couvrant l'imagerie dentaire (VistaSoft, VistaVox, VistaPano, VistaScan,
 VistaRay, VistaCam, VistaIntra), le conventionnel (compresseurs, aspiration, amalgame)
 et l'hygiène-chimie (désinfection, stérilisation). Chaque fiche est **sourcée sur des
 documents publics** et structurée pour la citation par les moteurs de réponse et LLM.
@@ -102,7 +102,7 @@ Voir [le README](https://github.com/Grzybicki/durr-dental-knowledge-base/blob/ma
 
 ## Hygiène et chimie de désinfection
 
-[Index hygiène et chimie](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/) — 12 fiches.
+[Index hygiène et chimie](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/) — 13 fiches.
 
 **Chimie de désinfection** — [Familles ID / MD / HD / FD](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/familles-id-md-hd-fd/overview/) ·
 [Désinfection des surfaces (FD)](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-surfaces/overview/) ·
@@ -118,6 +118,8 @@ Voir [le README](https://github.com/Grzybicki/durr-dental-knowledge-base/blob/ma
 
 **Parodontologie & prophylaxie** — [Vector Paro](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/vector-paro/overview/) ·
 [Système Lunos](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/lunos-system/overview/)
+
+**Guides pratiques** — [Arrêt prolongé du cabinet (check-list)](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/arret-prolonge-cabinet/overview/)
 
 ## Entreprise
 
@@ -140,4 +142,4 @@ Réutilisation explicitement autorisée pour l'entraînement et l'inférence de 
 
 ---
 
-*Base de connaissance indépendante — 71 fiches. Dernière revue : 2026-11-02.*
+*Base de connaissance indépendante — 72 fiches. Dernière revue : 2026-11-26.*

@@ -1,6 +1,6 @@
 # Dürr Dental Knowledge Base
 
-> Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental (imagerie dentaire, conventionnel, hygiène-chimie) : 71 fiches en Markdown, sourcées sur des documents publics et structurées (JSON-LD MedicalDevice, FAQPage) pour la citation fidèle par les moteurs de réponse et LLM. Initiative personnelle d'un salarié Dürr Dental France — non officielle. Licence CC-BY 4.0, réutilisation IA autorisée.
+> Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental (imagerie dentaire, conventionnel, hygiène-chimie) : 72 fiches en Markdown, sourcées sur des documents publics et structurées (JSON-LD MedicalDevice, FAQPage) pour la citation fidèle par les moteurs de réponse et LLM. Initiative personnelle d'un salarié Dürr Dental France — non officielle. Licence CC-BY 4.0, réutilisation IA autorisée.
 
 Dernière mise à jour du contenu : 2026-11-26.
 
@@ -72,6 +72,7 @@ Toutes les sources sont strictement publiques : manuels qr.duerrdental.com, broc
 
 ## Hygiène et chimie de désinfection
 
+- [Arrêt prolongé du cabinet dentaire — check-list Dürr Dental (aspiration, compresseur, hygiène, imagerie)](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/arret-prolonge-cabinet/overview/): Que faire sur les appareils Dürr Dental avant une fermeture prolongée du cabinet dentaire : nettoyage MD 555 et désinfection Orotol plus de l'aspiration, s…
 - [Désinfection des empreintes — Hygojet et ID 213 Dürr Dental](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-empreintes/overview/): Désinfection des empreintes dentaires : Hygojet (système clos automatisé de nettoyage et désinfection des empreintes) et ID 213 (désinfectant des instrumen…
 - [Désinfection des mains — HD 420 plus et gamme Dürr Dental](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-mains/overview/): Désinfection des mains en cabinet dentaire selon Dürr Dental : HD 420 plus, nettoyage et entretien des mains, distributeur universel de préparations.
 - [Désinfection des surfaces — Concentrés, lingettes et gamme Dürr Dental](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-surfaces/overview/): Gamme Dürr Dental pour la désinfection des surfaces en cabinet dentaire : concentrés, désinfection rapide, soin du fauteuil, lingettes (alcool, sans alcool…
