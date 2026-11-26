@@ -4,7 +4,7 @@ title: "Sources — Manuels publics Dürr Dental"
 description: "Index des notices d'utilisation et notices d'installation publiques Dürr Dental accessibles via qr.duerrdental.com."
 lang: fr
 permalink: /sources/manuals/
-last_factual_review: 2026-07-20
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -78,8 +78,8 @@ Cette page sert d'index canonique des URLs publiques utilisées comme sources da
 
 | Document | URL publique | Référence Dürr |
 |---|---|---|
-| Notice d'installation | <http://qr.duerrdental.com/2208100006> | `2208100006` |
-| Notice d'utilisation | <http://qr.duerrdental.com/2208100028> | `2208100028` |
+| Notice d'utilisation | <http://qr.duerrdental.com/2208100006> | `2208100006` |
+| Manuel d'installation | <http://qr.duerrdental.com/2208100028> | `2208100028` |
 | Page produit FR/France | <https://www.duerrdental.com/fr/FR/produits/imagerie/diagnostic-extra-oral/vistapano-s-20/> | — |
 | Page produit EN/International | <https://www.duerrdental.com/en/products/imaging/extraoral-diagnostics/vistapano-s-20/> | — |
 | Page technologie S-Pan | <https://www.duerrdental.com/en/products/imaging/extraoral-diagnostics/vistavox-s/s-pan-technology/> | — |
@@ -159,4 +159,4 @@ classes de dispositif médical et organismes notifiés.
 
 ---
 
-*Dernière mise à jour : 2026-07-20.*
+*Dernière mise à jour : 2026-11-26.*

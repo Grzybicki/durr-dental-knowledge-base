@@ -11607,6 +11607,19 @@ la PCR du cabinet.
 
 VistaIntra DC signale les anomalies par des **codes d'erreur** (préfixe « E ») affichés à l'écran et **documentés dans la notice d'utilisation officielle** (réf. `2202100028L03`). Les codes couvrent notamment les écarts de **tension / courant**, la **température** de l'émetteur de rayons X et le **déclencheur**. Démarche générale : noter le code affiché → **éteindre puis rallumer** l'appareil → si l'erreur persiste, contacter un **technicien agréé Dürr Dental** (ne pas ouvrir l'appareil).
 
+## Nettoyage et désinfection — VistaIntra DC
+
+D'après la notice de montage et d'utilisation VistaIntra DC (`2202100028L03`, version `2007V019`, chapitre 10, p. 27, et plan de maintenance §11.1, p. 28) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Mettre l'appareil hors tension** avant toute intervention.
+- **Surface de la VistaIntra DC** : en cas de contamination ou de salissure, enlever les salissures avec un chiffon humide, doux et non pelucheux, puis désinfecter avec une lingette désinfectante (**FD 322, FD 333 ou FD 350** dans la notice) ou le désinfectant pulvérisé **sur un chiffon**. **Ne pas pulvériser** sur l'appareil, aucune infiltration de liquide.
+- **FD 366 sensitive** (lingette pour surfaces délicates) : cité pour les surfaces de tous les autres appareils d'imagerie Dürr Dental (VistaVox S, VistaPano S 2.0, VistaScan, VistaRay 7) mais absent de l'édition `2007V019` de la notice VistaIntra DC. Selon le mainteneur (Dürr Dental France), il s'agit d'un oubli de la notice : FD 366 sensitive peut aussi être utilisé sur la VistaIntra DC.
+- **Fréquence** : chaque jour, nettoyer tous les éléments touchés par le patient et le praticien ; à chaque nouveau patient, essuyer la surface de l'appareil.
+- La notice ne prévoit **ni immersion ni stérilisation** de l'appareil.
+
+Source : notice de montage et d'utilisation VistaIntra DC, `2202100028L03` (`2007V019`), chapitres 10 et 11 (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'est-ce que le VistaIntra DC ?
@@ -11620,6 +11633,10 @@ Le courant continu offre une dose hautement reproductible d'un cliché à l'autr
 ### Avec quels récepteurs d'image le VistaIntra DC est-il compatible ?
 
 Avec les plaques au phosphore et les capteurs Dürr Dental, les doses pré-programmées y étant adaptées.
+
+### Comment nettoyer et désinfecter la VistaIntra DC ?
+
+Selon la notice (2202100028L03, chapitre 10) : appareil hors tension, salissures enlevées avec un chiffon humide doux et non pelucheux, puis désinfection par lingette FD 322, FD 333 ou FD 350, ou désinfectant pulvérisé sur un chiffon, jamais directement sur l'appareil. FD 366 sensitive, omis dans cette édition de la notice, est aussi utilisable. Nettoyage quotidien des éléments touchés, essuyage de la surface à chaque patient ; ni immersion ni stérilisation.
 
 ## Références produit et accessoires
 
@@ -11690,7 +11707,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-18. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaPano S 2.0 et VistaPano S Ceph 2.0 — Vue d'ensemble
@@ -11977,6 +11994,14 @@ Dispositif médical de **classe IIb**, marquage CE 2460, conforme à la Directiv
 Au logiciel d'imagerie **VistaSoft** de Dürr Dental. Voir la
 [fiche VistaSoft 4.0](../vistasoft-4-0/overview/).
 
+### Comment retraiter les mordus de la VistaPano S 2.0 ?
+
+D'après la notice d'utilisation (`2208100006L03`, chapitre 9), la **pièce à mordre est
+semi-critique** : nettoyage (**ID 215**) et désinfection (**ID 212**) manuels ou en
+laveur-désinfecteur, **puis stérilisation à la vapeur** (≥ 20 min à 121 °C ou ≥ 5 min à
+134 °C, jamais au-delà de 138 °C). Mêmes mordus et même procédure sur VistaVox S — détail
+dans la section *Retraitement des mordus* ci-dessous.
+
 ## Références produit et accessoires
 
 Codes article **Dürr Dental** (identifiants publics, résolvables sur la page produit
@@ -12031,6 +12056,51 @@ désinfection des instruments **ID 212** (`CDI212C6150` — cf. [familles ID/MD/
 Source : portfolio des mentonnières VistaVox / VistaPano — Dürr Dental (mise à jour
 09/01/2026 ; codes article publics, tarifs non repris).
 
+### Retraitement des mordus et accessoires patient VistaPano S 2.0 (notice, chapitre 9)
+
+La notice d'utilisation VistaPano S 2.0 et VistaPano S Ceph 2.0 (`2208100006L03`, version
+`2507V012`, chapitre 9 « Préparation ») décrit le retraitement des accessoires patient selon
+la norme **ISO 17664**. La notice d'utilisation VistaVox S reprend la même procédure : les
+mordus sont communs aux deux appareils.
+
+| Accessoire VistaPano S 2.0 | Classification recommandée | Étapes prévues par la notice |
+|---|---|---|
+| Pièce à mordre (mordu) | **semi-critique** | nettoyage et désinfection (manuels ou en machine), **puis stérilisation à la vapeur** |
+| Support de la pièce à mordre, mentonnières (ATM, édentés, sinus), rembourrage d'appui-tête Plus | non critique | nettoyage et désinfection (manuels ou en machine) |
+
+**Produits avec lesquels Dürr Dental a validé la procédure VistaPano S 2.0** : pré-nettoyage
+avec les lingettes **FD 350** et une brosse ; nettoyage manuel avec **ID 215** ; désinfection
+manuelle avec **ID 212** ; en machine, laveur-désinfecteur conforme à la norme EN ISO 15883
+(programme de désinfection thermique) ; stérilisation à la vapeur.
+
+**Règles de la notice VistaPano S 2.0 pour le retraitement** :
+
+- **ne pas utiliser** de détergents ni de désinfectants contenant du **chlore, des solvants,
+  des bases fortes (pH > 11) ou des agents oxydants** ; produits non fixants et sans aldéhyde ;
+  pas de produit de rinçage (risque de résidus) ;
+- immersion complète des pièces, en respectant le **temps d'action indiqué par le
+  fabricant du produit** ; solutions fraîchement préparées uniquement ;
+- rinçage d'au moins 1 minute à l'eau (température < 35 °C) après le nettoyage et après
+  la désinfection, puis séchage ;
+- stérilisation **à la vapeur uniquement** : **au moins 20 min à 121 °C ou au moins 5 min
+  à 134 °C, sans jamais dépasser 138 °C**.
+
+La classification finale des accessoires et la validation du procédé au cabinet restent
+sous la responsabilité de l'exploitant (notice, §9.1 et §9.2).
+
+**Mentonnières : ce que dit la notice et ce qu'elle ne dit pas.** La notice d'utilisation
+VistaPano S 2.0 classe le support de la pièce à mordre et les mentonnières **ATM** (`2210201152`),
+**édentés** (`2210201150`) et **sinus** (`2210201151`) comme **non critiques** : nettoyage et
+désinfection (manuels ou en laveur-désinfecteur), **sans stérilisation prévue**. Le portfolio des
+mentonnières (01/2026) les présente pourtant comme « autoclavables / désinfectables », et la
+**mentonnière universelle** (`2210201157`) comme thermodésinfectable et autoclavable. La notice VistaPano S 2.0 ne cite pas la mentonnière universelle. Le
+**support mentonnier « socket »** (`2210201108`) n'y est pas cité non plus. En attendant une
+consigne écrite du fabricant pour ces deux pièces, la procédure de la notice (non critique) est
+la seule documentée.
+
+Source : notice d'utilisation VistaPano S 2.0 et VistaPano S Ceph 2.0, `2208100006L03`
+(`2507V012`), chapitre 9 « Préparation » — <http://qr.duerrdental.com/2208100006>.
+
 ## Sources publiques
 
 Toutes les sources ci-dessous sont **publiques, accessibles sans authentification**.
@@ -12083,8 +12153,8 @@ chaque code redirige vers le Centre de téléchargements officiel avec la notice
 
 | Document | URL publique | Référence Dürr |
 |---|---|---|
-| Notice d'installation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100006> | `2208100006` |
-| Notice d'utilisation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100028> | `2208100028` |
+| Notice d'utilisation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100006> | `2208100006` |
+| Manuel d'installation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100028> | `2208100028` |
 
 ### Brochure commerciale
 
@@ -12155,8 +12225,8 @@ par défaut.
 | Page produit FR | <https://web.archive.org/web/2026*/duerrdental.com/fr/FR/produits/imagerie/diagnostic-extra-oral/vistapano-s-20/> |
 | Page produit EN | <https://web.archive.org/web/2026*/duerrdental.com/en/products/imaging/extraoral-diagnostics/vistapano-s-20/> |
 | Page S-Pan | <https://web.archive.org/web/2026*/duerrdental.com/en/products/imaging/extraoral-diagnostics/vistavox-s/s-pan-technology/> |
-| Notice installation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100006> |
-| Notice utilisation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100028> |
+| Notice utilisation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100006> |
+| Manuel installation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100028> |
 | Brochure Air Techniques (9922-626 Rev D) | <https://web.archive.org/web/2026*/airtechniques.com/wp-content/uploads/2025/05/9922-626-Rev-D-VistaPano-SPan-Ceph.pdf> |
 | Operating Instructions Air Techniques | <https://web.archive.org/web/2026*/airtechniques.com/wp-content/uploads/2025/05/VistaPanoS2.0OperatingInstructions.pdf> |
 | Installation Instructions Air Techniques (A9302C) | <https://web.archive.org/web/2026*/airtechniques.com/wp-content/uploads/2025/05/A9302C-VistaPano-S-2.0-Installation-Instructions.pdf> |
@@ -12178,7 +12248,7 @@ Pour déclencher un nouvel archivage : préfixer l'URL par `https://web.archive.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative personnelle,
-non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 *Pour signaler une inexactitude factuelle, ouvrir une Issue sur [le dépôt GitHub](https://github.com/Grzybicki/durr-dental-knowledge-base/issues/new).*
 
@@ -12634,12 +12704,31 @@ utilisation immédiate.
 | **Hub USB actif** | Recommandé pour rallonge > 1 m |
 | **Câble de remplacement** | Disponible à prix fixe (réparable) |
 
-## Gestion des infections
+## Gestion des infections — nettoyage et désinfection du VistaRay 7
 
-- **Sachets de protection hygiéniques** à usage unique.
-- **Désinfection par essuyage** et **immersion** conformément aux
-  directives **RKI** (Robert Koch-Institut, Allemagne — référence
-  hygiène dentaire en Europe).
+D'après la notice de montage et d'utilisation VistaRay 7 (`9000-618-197/03`, version
+`2402V017`, chapitre 10 « Nettoyage et désinfection ») :
+
+- **Sachet de protection hygiénique obligatoire, à usage unique** : « Ne pas utiliser
+  l'appareil sans sachet de protection hygiénique. Ne pas réutiliser le sachet de
+  protection hygiénique (produit à usage unique). » Avant chaque utilisation, vérifier
+  que le capteur et le câble sont intacts, nettoyés et désinfectés.
+- **Désinfection par essuyage** du capteur VistaRay 7, du câble et de la prise USB :
+  **FD 322 premium wipes**, **FD 333 wipes**, **FD 333 forte wipes**, **FD 366 sensitive
+  top wipes** ou **FD 350**. Retirer d'abord les salissures avec un chiffon doux non
+  pelucheux humecté d'eau froide, laisser sécher, puis désinfecter.
+- **Désinfection par immersion** du capteur seul (**sans câble ni prise**) : solution à
+  **2 %** d'**ID 212** ou d'**ID 212 forte**, en respectant le temps d'immersion indiqué
+  par la notice du désinfectant. **Ne pas pulvériser de liquide sur la prise USB ni la
+  plonger** dans le désinfectant.
+- **Interdits** : « Ne pas stériliser l'appareil à la vapeur. Ne pas nettoyer ni
+  désinfecter l'appareil dans un bain aux ultrasons. » N'utiliser que les produits
+  désignés ou validés par Dürr Dental.
+- **Accessoires** (support de capteur) : désinfection par essuyage avec les mêmes
+  lingettes FD.
+
+Source : notice de montage et d'utilisation VistaRay 7, `9000-618-197/03` (`2402V017`),
+chapitres 9.1 et 10 (Centre de téléchargements Dürr Dental France).
 
 ### VistaRay 7 — Taille 1
 
@@ -12695,6 +12784,14 @@ Elle réduit la diffusion de la lumière et la concentre sur la puce CMOS, ce qu
 ### Comment se connecte le VistaRay 7 ?
 
 Par USB direct, compatible USB 2.0 et USB 3.0, pour une mise en service simple.
+
+### Comment nettoyer et désinfecter le capteur VistaRay 7 ?
+
+Sachet de protection hygiénique **à usage unique** obligatoire. Désinfection **par
+essuyage** (FD 322, FD 333, FD 333 forte, FD 366 sensitive, FD 350) du capteur, du câble
+et de la prise USB ; **immersion** possible du capteur seul (sans câble ni prise) dans
+**ID 212 ou ID 212 forte à 2 %**. **Pas d'autoclave, pas d'ultrasons**, pas de liquide
+sur la prise USB (notice `9000-618-197/03`, chapitre 10).
 
 ## Conformité réglementaire
 
@@ -12765,7 +12862,7 @@ Conformité « Hygienic Protection Covers », cf. [matrice réglementaire](../..
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan Combi View — Scanner de plaques intra-oral et extra-oral (pano/céphalo)
@@ -12830,6 +12927,19 @@ commandée** : intra seul, intra + panoramique, ou intra + panoramique + céphal
 
 **Dernière version connue** (référence avril 2026) : **R1.8** (novembre 2022).
 
+## Nettoyage et désinfection — VistaScan Combi View
+
+D'après la notice d'utilisation VistaScan Combi View (`2151100035L03`, version `2410V011`, chapitre 12, p. 49-51) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Combi View** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Support d'écran intra-oral** : essuyage, ou **désinfection par immersion** dans **ID 212** ou **ID 213**. « Ne pas stériliser le support d'écran à la vapeur. » **Support d'écran extra-oral** : FD 322, FD 333, FD 350 ou FD 366 sensitive. Le **stylet** se nettoie comme l'appareil.
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](../vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+
+Source : notice d'utilisation VistaScan Combi View, `2151100035L03` (`2410V011`), chapitre 12 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'est-ce qui distingue le VistaScan Combi View ?
@@ -12847,6 +12957,10 @@ Oui, il figure au catalogue Dürr Dental 2026 (réf. 2151-01), sur plaques Plus.
 ### Quelle est la classe réglementaire du VistaScan Combi View ?
 
 En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié).
+
+### Comment nettoyer et désinfecter le VistaScan Combi View ?
+
+Selon la notice (2151100035L03, chapitre 12) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; support d'écran intra-oral par essuyage ou immersion dans ID 212 ou ID 213, jamais stérilisé à la vapeur ; support extra-oral avec les lingettes FD ; sachet de protection contre la lumière à usage unique ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -12888,7 +13002,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # Gamme VistaScan — Scanners de plaques au phosphore (vue d'ensemble)
@@ -13033,6 +13147,31 @@ dans les cabinets :
 Ces modèles fonctionnent sur les **plaques Plus** (sans RFID) et restent pris en
 charge pour le **service et les consommables**.
 
+### Nettoyage et désinfection du parc VistaScan 1.0 (Mini, Combi, Perio)
+
+Les notices du parc installé suivent les mêmes principes que la gamme actuelle : **aucune
+pulvérisation sur le scanner**, **écrans à mémoire jamais autoclavés ni immergés**, sachet de
+protection contre la lumière désinfecté avant et après la mise en bouche. Les notices les plus
+anciennes citent les produits de leur époque (FD 350, FD 322, FD 333, ID 212 forte).
+
+| Modèle (notice) | Pièce d'entrée / supports d'écran | Points propres au modèle |
+|---|---|---|
+| **VistaScan Mini / Mini Plus** (`2141100009L03`, `2412V005`, ch. 11, p. 33-35) | couvercle et fixation du **module d'entrée** (touche « position de nettoyage ») : essuyage, ou immersion **ID 213, ID 212 ou ID 212 forte** ; ni désinfecteur thermique ni stérilisateur à vapeur | surface FD 322 / FD 333 / FD 350 / FD 366 sensitive ; capot de protection à l'eau froide ; protection de mordure possible autour du sachet taille 4 |
+| **VistaScan Mini View** 1re génération (`2142100002L03`, `2412V009`, ch. 12, p. 37-39) | module d'entrée : idem Mini (position de nettoyage depuis l'écran tactile) | le **stylet** se nettoie comme l'appareil |
+| **VistaScan Mini Easy** 1re génération (`9000-618-210/03`, `2412V008`, ch. 11, p. 33-35) | couvercle du module d'entrée : essuyage ou immersion **ID 213, ID 212 ou ID 212 forte** ; ni thermo-désinfection ni vapeur | appareil éteint avant de retirer le couvercle |
+| **VistaScan Plus Combi / Ceph / Omni** (`9000-618-75/30`, 2007/04, ch. 19, p. 30-31) | **supports d'écran intra-oraux** : lingette (ex. FD 350) ou FD 322 / FD 333 sur un chiffon, ou bain **ID 212 forte** ; **supports extra-oraux** : lingette ou spray sur chiffon ; supports **non autoclavables** | surface : chiffon humide puis lingette FD 350 ; nettoyer l'entrée et la sortie avant numérisation |
+| **VistaScan Perio / Perio Net** (2008/04, ch. 19, p. 28-29) | **supports d'écran** : FD 322 / FD 333 sur un chiffon, ou bain **ID 212 forte** ; jamais en autoclave | en cas de non-utilisation prolongée, laisser deux supports d'écran dans l'unité d'insertion contre la poussière |
+| **VistaScan Perio Plus** (`9000-618-167/30`, 2010/01, ch. 21, p. 32-34) | **supports d'écran** : FD 322 / FD 333 sur un chiffon, ou bain **ID 212 forte** ; pas d'autoclave | écrans : lingettes `CCB351B1001` ; boîte de rangement : spray sur chiffon ; **tapis de rangement** : FD 350, ou désinfecteur thermique / autoclave **≤ 134 °C** |
+
+Pour tous ces modèles, les **écrans à mémoire** se nettoient à sec (chiffon doux non pelucheux)
+et, si besoin, avec la lingette de nettoyage pour écrans à mémoire (anciennement kit de
+nettoyage `2130-008-50`) ; « la désinfection par immersion détruit les écrans à mémoire ».
+
+Sources : notices de montage et d'utilisation VistaScan Mini / Mini Plus `2141100009L03`,
+VistaScan Mini View `2142100002L03`, VistaScan Mini Easy `9000-618-210/03`, VistaScan Plus
+Combi / Ceph / Omni `9000-618-75/30`, VistaScan Perio / Perio Net (2008/04), VistaScan Perio
+Plus `9000-618-167/30` (Centre de téléchargements Dürr Dental France).
+
 ## Réseau et installation
 
 D'après la documentation technique officielle (génération VistaScan 2.0) :
@@ -13097,6 +13236,22 @@ Net** (2.4.0).
 
 Les scanners VistaScan affichent des **messages d'appareil** documentés dans la documentation officielle. Cas le plus fréquent : **scanner non détecté sur le réseau** → vérifier la **connexion LAN / Wi-Fi**, le **serveur DHCP** (ou l'AutoIP) et que les **ports requis ne sont pas bloqués** (voir « Réseau et installation »). Si le problème persiste après redémarrage, contacter un **technicien agréé Dürr Dental**.
 
+## Nettoyage et désinfection — gamme VistaScan
+
+Les notices d'utilisation VistaScan partagent les mêmes règles (détail sur chaque fiche modèle) :
+
+| Élément | Règle des notices VistaScan |
+|---|---|
+| Surface du scanner | FD 322, FD 333, FD 350 ou FD 366 sensitive ; ne pas pulvériser sur l'appareil |
+| Pièce d'entrée (insert, module d'entrée, éléments, support d'écran) | essuyage ou immersion ID 212 / ID 213 (et ID 212 forte selon le modèle) ; ni désinfecteur thermique ni stérilisation à la vapeur |
+| Sachet de protection contre la lumière | usage unique ; désinfecté avant la mise en bouche et avant le retrait de l'écran (FD 333 forte, FD 350, FD 322 premium wipes) |
+| Écran à mémoire | chiffon sec ou lingette de nettoyage `CCB351B1001` ; ni désinfection, ni immersion, ni vapeur |
+| Tapis de rangement des écrans | FD 350 / FD 366 sensitive, ou thermo-désinfection / vapeur ≤ 134 °C |
+
+Produits à proscrire sur toute la gamme : composés phénoliques, composés libérant de l'halogène, acides organiques forts, composés libérant de l'oxygène.
+
+Sources : notices d'utilisation VistaScan Mini Easy 2.0 `2144100118L03`, Mini View 2.0 `2144100119L03`, Nano Easy `2160100227L03`, Mini / Mini Plus `2141100009L03`, Combi View `2151100035L03`, Ultra View `2170100001L03` ; écrans à mémoire IQ `2130100137L03`.
+
 ## Questions fréquentes
 
 ### Que couvre la gamme VistaScan ?
@@ -13117,6 +13272,14 @@ fines**.
 ### Quelles sont les caractéristiques des plaques VistaScan IQ ?
 
 Elles sont réutilisables des centaines de fois, s'effacent automatiquement après le scan et existent en plusieurs formats intra-oraux (0, 1, 2, 3, 4).
+
+### Comment nettoyer un VistaScan et ses écrans à mémoire ?
+
+Selon les notices VistaScan : surface du scanner avec FD 322, FD 333, FD 350 ou FD 366 sensitive sans pulvériser sur l'appareil ; pièce d'entrée par essuyage ou immersion ID 212 / ID 213, jamais en désinfecteur thermique ni à la vapeur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant le retrait ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés, immergés ni stérilisés.
+
+### Comment nettoyer un ancien VistaScan (Mini, Combi, Perio) ?
+
+Selon leurs notices : jamais de pulvérisation sur le scanner (chiffon humide puis lingette FD) ; module d'entrée des Mini, Mini View et Mini Easy en immersion ID 213, ID 212 ou ID 212 forte, sans thermo-désinfection ni vapeur ; supports d'écran des VistaScan Plus Combi, Perio et Perio Plus en lingette, spray sur chiffon ou bain ID 212 forte, jamais en autoclave ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais autoclavés ni immergés ; sachet désinfecté avant et après la mise en bouche.
 
 ## Références produit et accessoires (gamme)
 
@@ -13157,7 +13320,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan IQ — Écrans à mémoire (ERLM) avec RFID et compatibilité étendue
@@ -13275,6 +13438,14 @@ de **renouvellement futur du scanner** vers un modèle 2.0, le passage aux
 **plaques IQ** débloque automatiquement les fonctionnalités RFID +
 attribution automatique + suivi qualité IA.
 
+**Nettoyage des écrans à mémoire Plus** : mêmes règles que les écrans IQ, d'après la notice
+d'utilisation *Écrans à mémoire VistaScan Plus* (`9000-618-78/03`, version `2401V007`,
+chapitre 7) : chiffon doux, non pelucheux et sec avant chaque utilisation, lingette de
+nettoyage pour écrans à mémoire pour les salissures tenaces ; **ni lingette désinfectante, ni
+immersion, ni stérilisation à la vapeur**. Les écrans Plus (DM classe IIa) se rangent dans un
+sachet de protection contre la lumière ou un support d'écran adapté ; un écran stocké plus d'une
+semaine doit être effacé avant utilisation.
+
 ## Références produit et accessoires (écrans à mémoire)
 
 Codes article **Dürr Dental** (identifiants publics, résolvables sur la page produit
@@ -13390,6 +13561,18 @@ selon le règlement **MDR EU 2017/745**, marquage **CE 0297** (source : notice
 d'utilisation réf. `2130100137L03`). Organisme notifié **DQS Medizinprodukte GmbH** (n° **0297**) ;
 certificat MDR n° **518373 MDR2017Q** ; SRN fabricant **DE-MF-000006032** (Dürr Dental SE).
 
+## Nettoyage des écrans à mémoire et sachets de protection contre la lumière
+
+D'après la notice d'utilisation des écrans à mémoire VistaScan IQ (`2130100137L03`, version `2109V011`, chapitre 7, p. 10) et celle du sachet de protection contre la lumière VistaScan (`2130100495L03`, version `2609V003`) :
+
+- **Écran à mémoire VistaScan IQ** : avant chaque utilisation, éliminer les salissures des deux côtés avec un chiffon doux, non pelucheux et **sec** ; salissures tenaces ou séchées : **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`), seul produit testé par Dürr Dental ; laisser sécher complètement.
+- « Les lingettes de nettoyage et de désinfection ne conviennent pas au nettoyage des écrans à mémoire et peuvent les endommager. » « Ne pas stériliser à la vapeur l'écran à mémoire. Ne pas désinfecter l'écran à mémoire par immersion. » La notice ne prévoit **aucune désinfection** de l'écran lui-même : c'est le sachet qui assure la barrière.
+- Protéger les écrans de la lumière directe du soleil et des UV, ne pas les stocker dans un endroit chaud ou humide ; contrôle annuel des rayures. Débarrasser les mains de la poudre des gants avant de manipuler un écran.
+- **Sachet de protection contre la lumière** (DM classe I) : obligatoire en bouche, **à usage unique** (« l'utilisation multiple de cet accessoire et le retraitement sont contraires aux directives du fabricant »). Étanche aux germes, il empêche la contamination de l'écran. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran (en cas de sang, nettoyage à sec d'abord) avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (partiellement virucides) ; laisser sécher, puis jeter le sachet.
+- La lingette de nettoyage pour écrans à mémoire est imprégnée d'**isopropanol** (fiche de données de sécurité orochemie, version 5.0.0) : produit inflammable, à tenir éloigné des flammes.
+
+Sources : notice d'utilisation *Écrans à mémoire VistaScan IQ* `2130100137L03` (`2109V011`) ; notice *Sachet de protection contre la lumière VistaScan* `2130100495L03` (`2609V003`) ; fiche de données de sécurité *VistaScan Lingette de nettoyage pour écrans à mémoire* (orochemie, 16/01/2023).
+
 ## Questions fréquentes
 
 ### Qu'est-ce que les écrans VistaScan IQ ?
@@ -13407,6 +13590,10 @@ Un portfolio complet de tailles intra-orales, de S0 (pédiatrique) à S4, S2 ét
 ### Les écrans IQ sont-ils compatibles avec les anciens scanners ?
 
 Oui, ils sont utilisables avec les scanners VistaScan de la série 1.0, mais sans exploitation des fonctionnalités RFID.
+
+### Comment nettoyer les écrans à mémoire VistaScan IQ ?
+
+Selon la notice des écrans à mémoire VistaScan IQ (2130100137L03, chapitre 7) : chiffon doux, non pelucheux et sec avant chaque utilisation, salissures tenaces avec la lingette de nettoyage pour écrans à mémoire CCB351B1001 uniquement. Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur. L'hygiène est assurée par le sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant le retrait de l'écran avec FD 333 forte, FD 350 ou FD 322 premium wipes.
 
 ## Sources publiques
 
@@ -13430,7 +13617,7 @@ Oui, ils sont utilisables avec les scanners VistaScan de la série 1.0, mais san
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan Mini Easy 2.0 — Scanner de plaques au phosphore (chairside)
@@ -13491,6 +13678,20 @@ Partage la même plateforme firmware que le [Mini View 2.0](../vistascan-mini-vi
 - **Écrans à mémoire** : [VistaScan Image Plates IQ](../vistascan-iq-ecrans/overview/) (avec RFID et code QR). Formats **S0 et S2 de série** ; S1, S3 et S4 disponibles **en option** (guide de plaque correspondant à ajouter).
 - **Sachets de protection contre la lumière** : le scanner est **livré avec ses sachets** de protection (à usage unique), indispensables pour protéger la plaque de la lumière et des contaminations croisées en bouche. Détail et formats sur la fiche [Accessoires imagerie](../accessoires-imagerie/overview/).
 
+## Nettoyage et désinfection — VistaScan Mini Easy 2.0
+
+D'après la notice d'utilisation VistaScan Mini Easy 2.0 (`2144100118L03`, version `2410V006`, chapitre 11, p. 34-36) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Mini Easy 2.0** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Insert d'introduction** (retiré de l'appareil) : essuyage avec FD 322, FD 333, FD 350 ou FD 366 sensitive, ou **désinfection par immersion** dans **ID 212** ou **ID 213**. « Ne pas traiter les parties de l'appareil avec un désinfecteur thermique ou un stérilisateur à la vapeur. »
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](../vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+- **Housse de protection** : chiffon doux non pelucheux humecté d'eau froide ; ne la mettre que sur un appareil nettoyé et désinfecté.
+
+Source : notice d'utilisation VistaScan Mini Easy 2.0, `2144100118L03` (`2410V006`), chapitre 11 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'est-ce que le VistaScan Mini Easy 2.0 ?
@@ -13508,6 +13709,10 @@ Les plaques VistaScan Image Plates IQ (avec RFID et code QR).
 ### Pour quel cabinet le Mini Easy 2.0 est-il adapté ?
 
 Pour une utilisation chairside (au fauteuil), tout en couvrant l'ensemble des formats intra-oraux 0 à 4.
+
+### Comment nettoyer et désinfecter le VistaScan Mini Easy 2.0 ?
+
+Selon la notice (2144100118L03, chapitre 11) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; insert d'introduction par essuyage ou immersion dans ID 212 ou ID 213, jamais en désinfecteur thermique ni en stérilisateur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant de retirer l'écran ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -13574,7 +13779,7 @@ repositionnement reproductible.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan Mini View 2.0 — Scanner de plaques au phosphore avec écran (chairside)
@@ -13644,6 +13849,20 @@ les guides de plaque** livrés d'origine.
 **Dernière version connue** (référence avril 2026) : **R1.5.4** (novembre 2025) —
 même plateforme firmware que le Mini Easy 2.0 (moteur de scan PCS commun).
 
+## Nettoyage et désinfection — VistaScan Mini View 2.0
+
+D'après la notice d'utilisation VistaScan Mini View 2.0 (`2144100119L03`, version `2412V007`, chapitre 12, p. 44-46) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Mini View 2.0** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Insert d'introduction** (retiré de l'appareil) : essuyage avec FD 322, FD 333, FD 350 ou FD 366 sensitive, ou **désinfection par immersion** dans **ID 212** ou **ID 213**. « Ne pas traiter les parties de l'appareil avec un désinfecteur thermique ou un stérilisateur à la vapeur. »
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](../vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+- **Housse de protection** : chiffon doux non pelucheux humecté d'eau froide ; ne la mettre que sur un appareil nettoyé et désinfecté.
+
+Source : notice d'utilisation VistaScan Mini View 2.0, `2144100119L03` (`2412V007`), chapitre 12 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'apporte le VistaScan Mini View 2.0 par rapport au Mini Easy 2.0 ?
@@ -13661,6 +13880,10 @@ Les plaques VistaScan Image Plates IQ (avec puce RFID et code QR), dans tous les
 ### Quelle est la classe réglementaire du VistaScan Mini View 2.0 ?
 
 En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié) ; les écrans à mémoire IQ associés sont de classe IIa.
+
+### Comment nettoyer et désinfecter le VistaScan Mini View 2.0 ?
+
+Selon la notice (2144100119L03, chapitre 12) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; insert d'introduction par essuyage ou immersion dans ID 212 ou ID 213, jamais en désinfecteur thermique ni en stérilisateur ; sachet de protection contre la lumière à usage unique ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -13703,7 +13926,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan Nano Easy — Scanner de plaques au phosphore (ultracompact)
@@ -13821,6 +14044,19 @@ identique pour les trois formats : la surface contrôlée est toujours celle de 
 
 **Dernière version connue** (référence avril 2026) : **V1.5.1** (avril 2025).
 
+## Nettoyage et désinfection — VistaScan Nano Easy
+
+D'après la notice d'utilisation VistaScan Nano Easy (`2160100227L03`, version `2412V012`, chapitre 11, p. 35-36) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Nano Easy** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Éléments S0-S2** : essuyage, ou **désinfection par immersion** dans **ID 213, ID 212 ou ID 212 forte**. « Ne pas stériliser les éléments à la vapeur ou par thermo-désinfection. » Laisser sécher complètement avant utilisation. La notice prévoit de remplacer les éléments tous les 3 ans.
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](../vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+
+Source : notice d'utilisation VistaScan Nano Easy, `2160100227L03` (`2412V012`), chapitre 11 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'est-ce que le VistaScan Nano Easy ?
@@ -13842,6 +14078,10 @@ Dans un cabinet exigu (nouveau cabinet, poste itinérant, second poste) où les 
 ### Peut-on changer facilement de format de plaque sur le VistaScan Nano Easy ?
 
 Non : le Nano Easy n'accepte qu'une seule taille de plaque à la fois, déterminée par l'**élément (cassette)** inséré. Changer de format impose de **remplacer physiquement cet élément** par celui du format voulu. Un cabinet qui alterne fréquemment les formats (par exemple **S0 en pédodontie** puis **S2 chez l'adulte**) doit manipuler l'élément à chaque changement, ce qui constitue une **contrainte d'exploitation à anticiper**.
+
+### Comment nettoyer et désinfecter le VistaScan Nano Easy ?
+
+Selon la notice (2160100227L03, chapitre 11) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; éléments S0-S2 par essuyage ou immersion dans ID 213, ID 212 ou ID 212 forte, jamais à la vapeur ni par thermo-désinfection ; sachet de protection contre la lumière à usage unique ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -13887,7 +14127,7 @@ positionnement [VistaPosition](../vistaposition/overview/)
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan Ultra View — Scanner de plaques au phosphore haut débit (2 fentes)
@@ -13959,6 +14199,20 @@ VistaSoft Connect/TWAIN.
 
 **Dernière version connue** (référence avril 2026) : **R1.5.3** (avril 2026).
 
+## Nettoyage et désinfection — VistaScan Ultra View
+
+D'après la notice d'utilisation VistaScan Ultra View (`2170100001L03`, version `2411V008`, chapitre 12, p. 40-41) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Ultra View** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Insert d'introduction** : FD 322, FD 333, FD 350 ou FD 366 sensitive, ou **désinfection par immersion** dans **ID 213, ID 212 ou ID 212 forte**. Ne pas traiter l'appareil avec un désinfecteur thermique ou un stérilisateur à vapeur (les pièces en plastique craignent la chaleur).
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](../vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+- La notice rappelle aussi : « L'appareil doit rester sec. Ne pulvérisez aucun solvant ou liquide sur le scanner. »
+
+Source : notice d'utilisation VistaScan Ultra View, `2170100001L03` (`2411V008`), chapitre 12 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'est-ce qui distingue le VistaScan Ultra View des autres scanners de la gamme ?
@@ -13976,6 +14230,10 @@ Les plaques VistaScan Image Plates IQ (avec puce RFID) uniquement, dans tous les
 ### Quelle est la classe réglementaire du VistaScan Ultra View ?
 
 En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié) ; les écrans à mémoire IQ associés sont de classe IIa.
+
+### Comment nettoyer et désinfecter le VistaScan Ultra View ?
+
+Selon la notice (2170100001L03, chapitre 12) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, aucun liquide pulvérisé sur le scanner ; insert d'introduction par essuyage ou immersion dans ID 213, ID 212 ou ID 212 forte, jamais en désinfecteur thermique ni en stérilisateur ; sachet de protection contre la lumière à usage unique ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -14016,7 +14274,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaSoft 4.0 — Logiciel d'imagerie dentaire diagnostique (vue d'ensemble)
@@ -16235,6 +16493,15 @@ ultérieure d'un VistaVox S de base.
 
 Assemblage de plusieurs CBCT → FOV étendu (9,2 à 12 cm).
 
+### Comment retraiter les mordus du VistaVox S ?
+
+D'après la notice d'utilisation (`2210200845L03`, chapitre 9), la **pièce à mordre est
+semi-critique** : nettoyage (**ID 215**) et désinfection (**ID 212**) manuels ou en
+laveur-désinfecteur, **puis stérilisation à la vapeur** (≥ 20 min à 121 °C ou ≥ 5 min à
+134 °C, jamais au-delà de 138 °C). Produits sans chlore, solvant, base forte (pH > 11) ni
+oxydant fort, utilisés selon le temps d'action du fabricant. Mêmes mordus et même
+procédure sur VistaPano S 2.0 — détail dans la section *Retraitement des mordus* ci-dessus.
+
 ## Caractéristiques techniques complètes (factsheet P007100059L03/U01)
 
 ### Générateur HV et tube à rayons X
@@ -16451,6 +16718,57 @@ désinfection des instruments **ID 212** sans aldéhyde (`CDI212C6150`, 2 %/5 mi
 Source : portfolio des mentonnières VistaVox / VistaPano — Dürr Dental (mise à jour
 09/01/2026 ; codes article publics, tarifs non repris).
 
+### Retraitement des mordus et accessoires patient VistaVox S (notice, chapitre 9)
+
+La notice d'utilisation VistaVox S et VistaVox S Ceph (`2210200845L03`, version `2606V010`,
+chapitre 9 « Préparation ») décrit le retraitement des accessoires patient. Les consignes
+ont été contrôlées par Dürr Dental selon la norme **EN ISO 17664-1**. La notice
+d'utilisation VistaPano S 2.0 reprend le même texte : les mordus sont communs aux deux
+appareils, la procédure est donc la même.
+
+| Accessoire VistaVox S | Classification recommandée | Étapes prévues par la notice |
+|---|---|---|
+| Pièce à mordre (mordu) | **semi-critique** | nettoyage et désinfection (manuels ou en machine), **puis stérilisation à la vapeur** |
+| Support de la pièce à mordre, mentonnières (ATM, édentés, sinus) | non critique | nettoyage et désinfection (manuels ou en machine) |
+| Rembourrage d'appui-tête Plus, embouts auriculaires, sachet de protection du support nasal | non critique | nettoyage et désinfection (manuels ou en machine) |
+
+**Produits avec lesquels Dürr Dental a validé la procédure VistaVox S** : pré-nettoyage avec
+les lingettes **FD 350** et une brosse ; nettoyage manuel avec **ID 215** (nettoyant
+enzymatique) ; désinfection manuelle avec **ID 212** ; en machine, laveur-désinfecteur
+conforme à la norme EN ISO 15883 (programme de désinfection thermique) ; stérilisation à
+la vapeur.
+
+**Règles de la notice VistaVox S pour le retraitement** :
+
+- produit nettoyant et désinfectant d'efficacité prouvée, sans aldéhyde, non fixant,
+  **sans chlore, solvant, base forte (pH > 11) ni agent oxydant fort** ;
+- immersion complète des pièces, en respectant le **temps d'action indiqué par le
+  fabricant du produit** ; solutions fraîchement préparées uniquement ;
+- rinçage d'au moins 1 minute à l'eau (température < 35 °C) après le nettoyage et après
+  la désinfection, puis séchage (linge non pelucheux, air comprimé propre et sec) ;
+- stérilisation **à la vapeur uniquement**, en sachet de stérilisation adapté (ISO 11607,
+  EN 868), stérilisateur conforme EN 13060 ou EN 285 : **au moins 20 min à 121 °C ou au
+  moins 5 min à 134 °C, sans jamais dépasser 138 °C** ;
+- « Afin d'éviter un endommagement des accessoires, seuls les processus spécifiés doivent
+  être mis en œuvre. » Selon la notice, des préparations fréquentes n'ont que des effets
+  mineurs sur les composants : la fin de vie dépend surtout de l'usure en utilisation.
+
+La classification finale des accessoires et la validation du procédé au cabinet restent
+sous la responsabilité de l'exploitant (notice, §9.1 et §9.2).
+
+**Mentonnières : ce que dit la notice et ce qu'elle ne dit pas.** La notice d'utilisation
+VistaVox S classe le support de la pièce à mordre et les mentonnières **ATM** (`2210201152`),
+**édentés** (`2210201150`) et **sinus** (`2210201151`) comme **non critiques** : nettoyage et
+désinfection (manuels ou en laveur-désinfecteur), **sans stérilisation prévue**. Le portfolio des
+mentonnières (01/2026) les présente pourtant comme « autoclavables / désinfectables », et la
+**mentonnière universelle** (`2210201157`) comme thermodésinfectable et autoclavable. La notice VistaVox S cite la mentonnière universelle parmi les accessoires, mais pas dans la liste des pièces à retraiter du chapitre 9. Le
+**support mentonnier « socket »** (`2210201108`) n'y est pas cité non plus. En attendant une
+consigne écrite du fabricant pour ces deux pièces, la procédure de la notice (non critique) est
+la seule documentée.
+
+Source : notice d'utilisation VistaVox S et VistaVox S Ceph, `2210200845L03` (`2606V010`),
+chapitre 9 « Préparation » — <http://qr.duerrdental.com/2210200845>.
+
 ## Sources publiques
 
 ### Pages officielles Dürr Dental
@@ -16508,5 +16826,5 @@ Source : portfolio des mentonnières VistaVox / VistaPano — Dürr Dental (mise
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 

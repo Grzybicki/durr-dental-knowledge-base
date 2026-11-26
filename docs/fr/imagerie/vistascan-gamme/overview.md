@@ -41,7 +41,7 @@ source_documents:
     type: "catalogue commercial public"
     language: "fr"
     note: "Catalogue commercial public présentant la gamme imagerie. Source des formats de plaques de série vs en option par scanner, et de la résolution par modèle."
-last_factual_review: 2026-09-14
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -193,6 +193,22 @@ L'ensemble de la gamme VistaScan s'intègre nativement à
         "@type": "Answer",
         "text": "Elles sont réutilisables des centaines de fois, s'effacent automatiquement après le scan et existent en plusieurs formats intra-oraux (0, 1, 2, 3, 4)."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer un VistaScan et ses écrans à mémoire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon les notices VistaScan : surface du scanner avec FD 322, FD 333, FD 350 ou FD 366 sensitive sans pulvériser sur l'appareil ; pièce d'entrée par essuyage ou immersion ID 212 / ID 213, jamais en désinfecteur thermique ni à la vapeur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant le retrait ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés, immergés ni stérilisés."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer un ancien VistaScan (Mini, Combi, Perio) ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon leurs notices : jamais de pulvérisation sur le scanner (chiffon humide puis lingette FD) ; module d'entrée des Mini, Mini View et Mini Easy en immersion ID 213, ID 212 ou ID 212 forte, sans thermo-désinfection ni vapeur ; supports d'écran des VistaScan Plus Combi, Perio et Perio Plus en lingette, spray sur chiffon ou bain ID 212 forte, jamais en autoclave ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais autoclavés ni immergés ; sachet désinfecté avant et après la mise en bouche."
+      }
     }
   ]
 }
@@ -238,6 +254,31 @@ dans les cabinets :
 
 Ces modèles fonctionnent sur les **plaques Plus** (sans RFID) et restent pris en
 charge pour le **service et les consommables**.
+
+### Nettoyage et désinfection du parc VistaScan 1.0 (Mini, Combi, Perio)
+
+Les notices du parc installé suivent les mêmes principes que la gamme actuelle : **aucune
+pulvérisation sur le scanner**, **écrans à mémoire jamais autoclavés ni immergés**, sachet de
+protection contre la lumière désinfecté avant et après la mise en bouche. Les notices les plus
+anciennes citent les produits de leur époque (FD 350, FD 322, FD 333, ID 212 forte).
+
+| Modèle (notice) | Pièce d'entrée / supports d'écran | Points propres au modèle |
+|---|---|---|
+| **VistaScan Mini / Mini Plus** (`2141100009L03`, `2412V005`, ch. 11, p. 33-35) | couvercle et fixation du **module d'entrée** (touche « position de nettoyage ») : essuyage, ou immersion **ID 213, ID 212 ou ID 212 forte** ; ni désinfecteur thermique ni stérilisateur à vapeur | surface FD 322 / FD 333 / FD 350 / FD 366 sensitive ; capot de protection à l'eau froide ; protection de mordure possible autour du sachet taille 4 |
+| **VistaScan Mini View** 1re génération (`2142100002L03`, `2412V009`, ch. 12, p. 37-39) | module d'entrée : idem Mini (position de nettoyage depuis l'écran tactile) | le **stylet** se nettoie comme l'appareil |
+| **VistaScan Mini Easy** 1re génération (`9000-618-210/03`, `2412V008`, ch. 11, p. 33-35) | couvercle du module d'entrée : essuyage ou immersion **ID 213, ID 212 ou ID 212 forte** ; ni thermo-désinfection ni vapeur | appareil éteint avant de retirer le couvercle |
+| **VistaScan Plus Combi / Ceph / Omni** (`9000-618-75/30`, 2007/04, ch. 19, p. 30-31) | **supports d'écran intra-oraux** : lingette (ex. FD 350) ou FD 322 / FD 333 sur un chiffon, ou bain **ID 212 forte** ; **supports extra-oraux** : lingette ou spray sur chiffon ; supports **non autoclavables** | surface : chiffon humide puis lingette FD 350 ; nettoyer l'entrée et la sortie avant numérisation |
+| **VistaScan Perio / Perio Net** (2008/04, ch. 19, p. 28-29) | **supports d'écran** : FD 322 / FD 333 sur un chiffon, ou bain **ID 212 forte** ; jamais en autoclave | en cas de non-utilisation prolongée, laisser deux supports d'écran dans l'unité d'insertion contre la poussière |
+| **VistaScan Perio Plus** (`9000-618-167/30`, 2010/01, ch. 21, p. 32-34) | **supports d'écran** : FD 322 / FD 333 sur un chiffon, ou bain **ID 212 forte** ; pas d'autoclave | écrans : lingettes `CCB351B1001` ; boîte de rangement : spray sur chiffon ; **tapis de rangement** : FD 350, ou désinfecteur thermique / autoclave **≤ 134 °C** |
+
+Pour tous ces modèles, les **écrans à mémoire** se nettoient à sec (chiffon doux non pelucheux)
+et, si besoin, avec la lingette de nettoyage pour écrans à mémoire (anciennement kit de
+nettoyage `2130-008-50`) ; « la désinfection par immersion détruit les écrans à mémoire ».
+
+Sources : notices de montage et d'utilisation VistaScan Mini / Mini Plus `2141100009L03`,
+VistaScan Mini View `2142100002L03`, VistaScan Mini Easy `9000-618-210/03`, VistaScan Plus
+Combi / Ceph / Omni `9000-618-75/30`, VistaScan Perio / Perio Net (2008/04), VistaScan Perio
+Plus `9000-618-167/30` (Centre de téléchargements Dürr Dental France).
 
 ## Réseau et installation
 
@@ -303,6 +344,22 @@ Net** (2.4.0).
 
 Les scanners VistaScan affichent des **messages d'appareil** documentés dans la documentation officielle. Cas le plus fréquent : **scanner non détecté sur le réseau** → vérifier la **connexion LAN / Wi-Fi**, le **serveur DHCP** (ou l'AutoIP) et que les **ports requis ne sont pas bloqués** (voir « Réseau et installation »). Si le problème persiste après redémarrage, contacter un **technicien agréé Dürr Dental**.
 
+## Nettoyage et désinfection — gamme VistaScan
+
+Les notices d'utilisation VistaScan partagent les mêmes règles (détail sur chaque fiche modèle) :
+
+| Élément | Règle des notices VistaScan |
+|---|---|
+| Surface du scanner | FD 322, FD 333, FD 350 ou FD 366 sensitive ; ne pas pulvériser sur l'appareil |
+| Pièce d'entrée (insert, module d'entrée, éléments, support d'écran) | essuyage ou immersion ID 212 / ID 213 (et ID 212 forte selon le modèle) ; ni désinfecteur thermique ni stérilisation à la vapeur |
+| Sachet de protection contre la lumière | usage unique ; désinfecté avant la mise en bouche et avant le retrait de l'écran (FD 333 forte, FD 350, FD 322 premium wipes) |
+| Écran à mémoire | chiffon sec ou lingette de nettoyage `CCB351B1001` ; ni désinfection, ni immersion, ni vapeur |
+| Tapis de rangement des écrans | FD 350 / FD 366 sensitive, ou thermo-désinfection / vapeur ≤ 134 °C |
+
+Produits à proscrire sur toute la gamme : composés phénoliques, composés libérant de l'halogène, acides organiques forts, composés libérant de l'oxygène.
+
+Sources : notices d'utilisation VistaScan Mini Easy 2.0 `2144100118L03`, Mini View 2.0 `2144100119L03`, Nano Easy `2160100227L03`, Mini / Mini Plus `2141100009L03`, Combi View `2151100035L03`, Ultra View `2170100001L03` ; écrans à mémoire IQ `2130100137L03`.
+
 ## Questions fréquentes
 
 ### Que couvre la gamme VistaScan ?
@@ -323,6 +380,14 @@ fines**.
 ### Quelles sont les caractéristiques des plaques VistaScan IQ ?
 
 Elles sont réutilisables des centaines de fois, s'effacent automatiquement après le scan et existent en plusieurs formats intra-oraux (0, 1, 2, 3, 4).
+
+### Comment nettoyer un VistaScan et ses écrans à mémoire ?
+
+Selon les notices VistaScan : surface du scanner avec FD 322, FD 333, FD 350 ou FD 366 sensitive sans pulvériser sur l'appareil ; pièce d'entrée par essuyage ou immersion ID 212 / ID 213, jamais en désinfecteur thermique ni à la vapeur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant le retrait ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés, immergés ni stérilisés.
+
+### Comment nettoyer un ancien VistaScan (Mini, Combi, Perio) ?
+
+Selon leurs notices : jamais de pulvérisation sur le scanner (chiffon humide puis lingette FD) ; module d'entrée des Mini, Mini View et Mini Easy en immersion ID 213, ID 212 ou ID 212 forte, sans thermo-désinfection ni vapeur ; supports d'écran des VistaScan Plus Combi, Perio et Perio Plus en lingette, spray sur chiffon ou bain ID 212 forte, jamais en autoclave ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais autoclavés ni immergés ; sachet désinfecté avant et après la mise en bouche.
 
 ## Références produit et accessoires (gamme)
 
@@ -363,4 +428,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*

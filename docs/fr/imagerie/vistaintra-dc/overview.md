@@ -37,7 +37,12 @@ source_documents:
   - title: "Déclaration de Conformité VistaIntra DC"
     type: "Déclaration de Conformité"
     note: "Dispositif médical. Récupérable via Centre de téléchargements ou Eudamed."
-last_factual_review: 2026-09-18
+  - title: "VistaIntra DC — Notice de montage et d'utilisation (FR)"
+    ref: "2202100028L03"
+    type: "notice d'utilisation"
+    language: "fr"
+    note: "Version 2007V019. Chapitre 10 « Nettoyage et désinfection » (FD 322 / FD 333 / FD 350, pas de pulvérisation sur l'appareil) et plan de maintenance §11.1. Récupérable via le Centre de téléchargements Dürr Dental France."
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -221,6 +226,14 @@ la PCR du cabinet.
         "@type": "Answer",
         "text": "Avec les plaques au phosphore et les capteurs Dürr Dental, les doses pré-programmées y étant adaptées."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer et désinfecter la VistaIntra DC ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice (2202100028L03, chapitre 10) : appareil hors tension, salissures enlevées avec un chiffon humide doux et non pelucheux, puis désinfection par lingette FD 322, FD 333 ou FD 350, ou désinfectant pulvérisé sur un chiffon, jamais directement sur l'appareil. FD 366 sensitive, omis dans cette édition de la notice, est aussi utilisable. Nettoyage quotidien des éléments touchés, essuyage de la surface à chaque patient ; ni immersion ni stérilisation."
+      }
     }
   ]
 }
@@ -229,6 +242,19 @@ la PCR du cabinet.
 ## Dépannage
 
 VistaIntra DC signale les anomalies par des **codes d'erreur** (préfixe « E ») affichés à l'écran et **documentés dans la notice d'utilisation officielle** (réf. `2202100028L03`). Les codes couvrent notamment les écarts de **tension / courant**, la **température** de l'émetteur de rayons X et le **déclencheur**. Démarche générale : noter le code affiché → **éteindre puis rallumer** l'appareil → si l'erreur persiste, contacter un **technicien agréé Dürr Dental** (ne pas ouvrir l'appareil).
+
+## Nettoyage et désinfection — VistaIntra DC
+
+D'après la notice de montage et d'utilisation VistaIntra DC (`2202100028L03`, version `2007V019`, chapitre 10, p. 27, et plan de maintenance §11.1, p. 28) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Mettre l'appareil hors tension** avant toute intervention.
+- **Surface de la VistaIntra DC** : en cas de contamination ou de salissure, enlever les salissures avec un chiffon humide, doux et non pelucheux, puis désinfecter avec une lingette désinfectante (**FD 322, FD 333 ou FD 350** dans la notice) ou le désinfectant pulvérisé **sur un chiffon**. **Ne pas pulvériser** sur l'appareil, aucune infiltration de liquide.
+- **FD 366 sensitive** (lingette pour surfaces délicates) : cité pour les surfaces de tous les autres appareils d'imagerie Dürr Dental (VistaVox S, VistaPano S 2.0, VistaScan, VistaRay 7) mais absent de l'édition `2007V019` de la notice VistaIntra DC. Selon le mainteneur (Dürr Dental France), il s'agit d'un oubli de la notice : FD 366 sensitive peut aussi être utilisé sur la VistaIntra DC.
+- **Fréquence** : chaque jour, nettoyer tous les éléments touchés par le patient et le praticien ; à chaque nouveau patient, essuyer la surface de l'appareil.
+- La notice ne prévoit **ni immersion ni stérilisation** de l'appareil.
+
+Source : notice de montage et d'utilisation VistaIntra DC, `2202100028L03` (`2007V019`), chapitres 10 et 11 (Centre de téléchargements Dürr Dental France).
 
 ## Questions fréquentes
 
@@ -243,6 +269,10 @@ Le courant continu offre une dose hautement reproductible d'un cliché à l'autr
 ### Avec quels récepteurs d'image le VistaIntra DC est-il compatible ?
 
 Avec les plaques au phosphore et les capteurs Dürr Dental, les doses pré-programmées y étant adaptées.
+
+### Comment nettoyer et désinfecter la VistaIntra DC ?
+
+Selon la notice (2202100028L03, chapitre 10) : appareil hors tension, salissures enlevées avec un chiffon humide doux et non pelucheux, puis désinfection par lingette FD 322, FD 333 ou FD 350, ou désinfectant pulvérisé sur un chiffon, jamais directement sur l'appareil. FD 366 sensitive, omis dans cette édition de la notice, est aussi utilisable. Nettoyage quotidien des éléments touchés, essuyage de la surface à chaque patient ; ni immersion ni stérilisation.
 
 ## Références produit et accessoires
 
@@ -313,4 +343,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-18. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*

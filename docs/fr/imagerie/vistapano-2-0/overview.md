@@ -31,14 +31,14 @@ source_documents:
     type: "page technologie"
     language: "en"
   # === Notices publiques (qr.duerrdental.com) ===
-  - title: "Notice d'installation VistaPano S 2.0"
+  - title: "Notice d'utilisation VistaPano S 2.0"
     url: "http://qr.duerrdental.com/2208100006"
-    type: "notice d'installation"
+    type: "notice d'utilisation"
     reference: "2208100006"
     language: "multi"
-  - title: "Notice d'utilisation VistaPano S 2.0"
+  - title: "Manuel d'installation VistaPano S 2.0"
     url: "http://qr.duerrdental.com/2208100028"
-    type: "notice d'utilisation"
+    type: "notice d'installation"
     reference: "2208100028"
     language: "multi"
   # === Brochures commerciales ===
@@ -138,7 +138,7 @@ source_documents:
     url: "https://www.duerrdental.com/fr/FR/service-clientele/le-centre-de-telechargements/"
     type: "portail documents"
     language: "fr"
-last_factual_review: 2026-09-15
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -486,6 +486,14 @@ Fiches détaillées : [VistaSoft 4.0](/durr-dental-knowledge-base/docs/fr/imager
         "@type": "Answer",
         "text": "Au logiciel d'imagerie VistaSoft de Dürr Dental, qui assure l'acquisition, le traitement, l'archivage et l'export DICOM. VistaSoft est compatible avec l'ensemble des systèmes Dürr Dental de radiographie, tomographie et photographie."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment retraiter les mordus de la VistaPano S 2.0 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice d'utilisation VistaPano S 2.0 (2208100006L03, chapitre 9), la pièce à mordre est semi-critique : nettoyage (ID 215) et désinfection (ID 212) manuels ou en laveur-désinfecteur EN ISO 15883, puis stérilisation à la vapeur (au moins 20 min à 121 °C ou 5 min à 134 °C, jamais au-delà de 138 °C). Les produits doivent être sans chlore, solvant, base forte (pH > 11) ni oxydant, et utilisés selon le temps d'action du fabricant. Les mordus et la procédure sont les mêmes sur VistaVox S."
+      }
     }
   ]
 }
@@ -559,6 +567,14 @@ Dispositif médical de **classe IIb**, marquage CE 2460, conforme à la Directiv
 Au logiciel d'imagerie **VistaSoft** de Dürr Dental. Voir la
 [fiche VistaSoft 4.0](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/).
 
+### Comment retraiter les mordus de la VistaPano S 2.0 ?
+
+D'après la notice d'utilisation (`2208100006L03`, chapitre 9), la **pièce à mordre est
+semi-critique** : nettoyage (**ID 215**) et désinfection (**ID 212**) manuels ou en
+laveur-désinfecteur, **puis stérilisation à la vapeur** (≥ 20 min à 121 °C ou ≥ 5 min à
+134 °C, jamais au-delà de 138 °C). Mêmes mordus et même procédure sur VistaVox S — détail
+dans la section *Retraitement des mordus* ci-dessous.
+
 ## Références produit et accessoires
 
 Codes article **Dürr Dental** (identifiants publics, résolvables sur la page produit
@@ -613,6 +629,51 @@ désinfection des instruments **ID 212** (`CDI212C6150` — cf. [familles ID/MD/
 Source : portfolio des mentonnières VistaVox / VistaPano — Dürr Dental (mise à jour
 09/01/2026 ; codes article publics, tarifs non repris).
 
+### Retraitement des mordus et accessoires patient VistaPano S 2.0 (notice, chapitre 9)
+
+La notice d'utilisation VistaPano S 2.0 et VistaPano S Ceph 2.0 (`2208100006L03`, version
+`2507V012`, chapitre 9 « Préparation ») décrit le retraitement des accessoires patient selon
+la norme **ISO 17664**. La notice d'utilisation VistaVox S reprend la même procédure : les
+mordus sont communs aux deux appareils.
+
+| Accessoire VistaPano S 2.0 | Classification recommandée | Étapes prévues par la notice |
+|---|---|---|
+| Pièce à mordre (mordu) | **semi-critique** | nettoyage et désinfection (manuels ou en machine), **puis stérilisation à la vapeur** |
+| Support de la pièce à mordre, mentonnières (ATM, édentés, sinus), rembourrage d'appui-tête Plus | non critique | nettoyage et désinfection (manuels ou en machine) |
+
+**Produits avec lesquels Dürr Dental a validé la procédure VistaPano S 2.0** : pré-nettoyage
+avec les lingettes **FD 350** et une brosse ; nettoyage manuel avec **ID 215** ; désinfection
+manuelle avec **ID 212** ; en machine, laveur-désinfecteur conforme à la norme EN ISO 15883
+(programme de désinfection thermique) ; stérilisation à la vapeur.
+
+**Règles de la notice VistaPano S 2.0 pour le retraitement** :
+
+- **ne pas utiliser** de détergents ni de désinfectants contenant du **chlore, des solvants,
+  des bases fortes (pH > 11) ou des agents oxydants** ; produits non fixants et sans aldéhyde ;
+  pas de produit de rinçage (risque de résidus) ;
+- immersion complète des pièces, en respectant le **temps d'action indiqué par le
+  fabricant du produit** ; solutions fraîchement préparées uniquement ;
+- rinçage d'au moins 1 minute à l'eau (température < 35 °C) après le nettoyage et après
+  la désinfection, puis séchage ;
+- stérilisation **à la vapeur uniquement** : **au moins 20 min à 121 °C ou au moins 5 min
+  à 134 °C, sans jamais dépasser 138 °C**.
+
+La classification finale des accessoires et la validation du procédé au cabinet restent
+sous la responsabilité de l'exploitant (notice, §9.1 et §9.2).
+
+**Mentonnières : ce que dit la notice et ce qu'elle ne dit pas.** La notice d'utilisation
+VistaPano S 2.0 classe le support de la pièce à mordre et les mentonnières **ATM** (`2210201152`),
+**édentés** (`2210201150`) et **sinus** (`2210201151`) comme **non critiques** : nettoyage et
+désinfection (manuels ou en laveur-désinfecteur), **sans stérilisation prévue**. Le portfolio des
+mentonnières (01/2026) les présente pourtant comme « autoclavables / désinfectables », et la
+**mentonnière universelle** (`2210201157`) comme thermodésinfectable et autoclavable. La notice VistaPano S 2.0 ne cite pas la mentonnière universelle. Le
+**support mentonnier « socket »** (`2210201108`) n'y est pas cité non plus. En attendant une
+consigne écrite du fabricant pour ces deux pièces, la procédure de la notice (non critique) est
+la seule documentée.
+
+Source : notice d'utilisation VistaPano S 2.0 et VistaPano S Ceph 2.0, `2208100006L03`
+(`2507V012`), chapitre 9 « Préparation » — <http://qr.duerrdental.com/2208100006>.
+
 ## Sources publiques
 
 Toutes les sources ci-dessous sont **publiques, accessibles sans authentification**.
@@ -665,8 +726,8 @@ chaque code redirige vers le Centre de téléchargements officiel avec la notice
 
 | Document | URL publique | Référence Dürr |
 |---|---|---|
-| Notice d'installation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100006> | `2208100006` |
-| Notice d'utilisation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100028> | `2208100028` |
+| Notice d'utilisation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100006> | `2208100006` |
+| Manuel d'installation VistaPano S 2.0 | <http://qr.duerrdental.com/2208100028> | `2208100028` |
 
 ### Brochure commerciale
 
@@ -737,8 +798,8 @@ par défaut.
 | Page produit FR | <https://web.archive.org/web/2026*/duerrdental.com/fr/FR/produits/imagerie/diagnostic-extra-oral/vistapano-s-20/> |
 | Page produit EN | <https://web.archive.org/web/2026*/duerrdental.com/en/products/imaging/extraoral-diagnostics/vistapano-s-20/> |
 | Page S-Pan | <https://web.archive.org/web/2026*/duerrdental.com/en/products/imaging/extraoral-diagnostics/vistavox-s/s-pan-technology/> |
-| Notice installation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100006> |
-| Notice utilisation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100028> |
+| Notice utilisation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100006> |
+| Manuel installation | <https://web.archive.org/web/2026*/qr.duerrdental.com/2208100028> |
 | Brochure Air Techniques (9922-626 Rev D) | <https://web.archive.org/web/2026*/airtechniques.com/wp-content/uploads/2025/05/9922-626-Rev-D-VistaPano-SPan-Ceph.pdf> |
 | Operating Instructions Air Techniques | <https://web.archive.org/web/2026*/airtechniques.com/wp-content/uploads/2025/05/VistaPanoS2.0OperatingInstructions.pdf> |
 | Installation Instructions Air Techniques (A9302C) | <https://web.archive.org/web/2026*/airtechniques.com/wp-content/uploads/2025/05/A9302C-VistaPano-S-2.0-Installation-Instructions.pdf> |
@@ -760,6 +821,6 @@ Pour déclencher un nouvel archivage : préfixer l'URL par `https://web.archive.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative personnelle,
-non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
 
 *Pour signaler une inexactitude factuelle, ouvrir une Issue sur [le dépôt GitHub](https://github.com/Grzybicki/durr-dental-knowledge-base/issues/new).*

@@ -21,7 +21,12 @@ source_documents:
     url: "https://www.duerrdental.com/en/products/imaging/intraoral-diagnostics/vistascan-mini-easy-20/"
     type: "page produit"
     language: "en"
-last_factual_review: 2026-09-14
+  - title: "VistaScan Mini Easy 2.0 — Notice d'utilisation (FR)"
+    ref: "2144100118L03"
+    type: "notice d'utilisation"
+    language: "fr"
+    note: "Version 2410V006. Chapitre 11 « Nettoyage et désinfection » (p. 34-36). Récupérable via le Centre de téléchargements Dürr Dental France."
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -119,6 +124,14 @@ D'après la page produit officielle Dürr Dental :
         "@type": "Answer",
         "text": "Pour une utilisation chairside (au fauteuil), tout en couvrant l'ensemble des formats intra-oraux 0 à 4."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer et désinfecter le VistaScan Mini Easy 2.0 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice (2144100118L03, chapitre 11) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; insert d'introduction par essuyage ou immersion dans ID 212 ou ID 213, jamais en désinfecteur thermique ni en stérilisateur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant de retirer l'écran ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés."
+      }
     }
   ]
 }
@@ -139,6 +152,20 @@ Partage la même plateforme firmware que le [Mini View 2.0](/durr-dental-knowled
 - **Écrans à mémoire** : [VistaScan Image Plates IQ](/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-iq-ecrans/overview/) (avec RFID et code QR). Formats **S0 et S2 de série** ; S1, S3 et S4 disponibles **en option** (guide de plaque correspondant à ajouter).
 - **Sachets de protection contre la lumière** : le scanner est **livré avec ses sachets** de protection (à usage unique), indispensables pour protéger la plaque de la lumière et des contaminations croisées en bouche. Détail et formats sur la fiche [Accessoires imagerie](/durr-dental-knowledge-base/docs/fr/imagerie/accessoires-imagerie/overview/).
 
+## Nettoyage et désinfection — VistaScan Mini Easy 2.0
+
+D'après la notice d'utilisation VistaScan Mini Easy 2.0 (`2144100118L03`, version `2410V006`, chapitre 11, p. 34-36) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Mini Easy 2.0** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Insert d'introduction** (retiré de l'appareil) : essuyage avec FD 322, FD 333, FD 350 ou FD 366 sensitive, ou **désinfection par immersion** dans **ID 212** ou **ID 213**. « Ne pas traiter les parties de l'appareil avec un désinfecteur thermique ou un stérilisateur à la vapeur. »
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+- **Housse de protection** : chiffon doux non pelucheux humecté d'eau froide ; ne la mettre que sur un appareil nettoyé et désinfecté.
+
+Source : notice d'utilisation VistaScan Mini Easy 2.0, `2144100118L03` (`2410V006`), chapitre 11 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
+
 ## Questions fréquentes
 
 ### Qu'est-ce que le VistaScan Mini Easy 2.0 ?
@@ -156,6 +183,10 @@ Les plaques VistaScan Image Plates IQ (avec RFID et code QR).
 ### Pour quel cabinet le Mini Easy 2.0 est-il adapté ?
 
 Pour une utilisation chairside (au fauteuil), tout en couvrant l'ensemble des formats intra-oraux 0 à 4.
+
+### Comment nettoyer et désinfecter le VistaScan Mini Easy 2.0 ?
+
+Selon la notice (2144100118L03, chapitre 11) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; insert d'introduction par essuyage ou immersion dans ID 212 ou ID 213, jamais en désinfecteur thermique ni en stérilisateur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant de retirer l'écran ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -222,4 +253,4 @@ repositionnement reproductible.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*

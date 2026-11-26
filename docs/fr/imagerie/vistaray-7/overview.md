@@ -46,7 +46,12 @@ source_documents:
     type: "catalogue commercial public"
     language: "fr"
     note: "Document commercial public et largement diffusé présentant l'ensemble de la gamme imagerie Dürr Dental France (VistaRay 7, VistaScan, VistaPano, VistaVox, VistaSoft)."
-last_factual_review: 2026-09-15
+  - title: "VistaRay 7 — Notice de montage et d'utilisation (FR)"
+    ref: "9000-618-197/03"
+    type: "notice d'utilisation"
+    language: "fr"
+    note: "Version 2402V017. Chapitre 10 « Nettoyage et désinfection » : essuyage FD 322 / FD 333 / FD 333 forte / FD 366 sensitive / FD 350, immersion du capteur seul dans ID 212 / ID 212 forte à 2 %, pas de stérilisation vapeur ni d'ultrasons ; sachet de protection hygiénique à usage unique. Récupérable via le Centre de téléchargements Dürr Dental France."
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -128,12 +133,31 @@ utilisation immédiate.
 | **Hub USB actif** | Recommandé pour rallonge > 1 m |
 | **Câble de remplacement** | Disponible à prix fixe (réparable) |
 
-## Gestion des infections
+## Gestion des infections — nettoyage et désinfection du VistaRay 7
 
-- **Sachets de protection hygiéniques** à usage unique.
-- **Désinfection par essuyage** et **immersion** conformément aux
-  directives **RKI** (Robert Koch-Institut, Allemagne — référence
-  hygiène dentaire en Europe).
+D'après la notice de montage et d'utilisation VistaRay 7 (`9000-618-197/03`, version
+`2402V017`, chapitre 10 « Nettoyage et désinfection ») :
+
+- **Sachet de protection hygiénique obligatoire, à usage unique** : « Ne pas utiliser
+  l'appareil sans sachet de protection hygiénique. Ne pas réutiliser le sachet de
+  protection hygiénique (produit à usage unique). » Avant chaque utilisation, vérifier
+  que le capteur et le câble sont intacts, nettoyés et désinfectés.
+- **Désinfection par essuyage** du capteur VistaRay 7, du câble et de la prise USB :
+  **FD 322 premium wipes**, **FD 333 wipes**, **FD 333 forte wipes**, **FD 366 sensitive
+  top wipes** ou **FD 350**. Retirer d'abord les salissures avec un chiffon doux non
+  pelucheux humecté d'eau froide, laisser sécher, puis désinfecter.
+- **Désinfection par immersion** du capteur seul (**sans câble ni prise**) : solution à
+  **2 %** d'**ID 212** ou d'**ID 212 forte**, en respectant le temps d'immersion indiqué
+  par la notice du désinfectant. **Ne pas pulvériser de liquide sur la prise USB ni la
+  plonger** dans le désinfectant.
+- **Interdits** : « Ne pas stériliser l'appareil à la vapeur. Ne pas nettoyer ni
+  désinfecter l'appareil dans un bain aux ultrasons. » N'utiliser que les produits
+  désignés ou validés par Dürr Dental.
+- **Accessoires** (support de capteur) : désinfection par essuyage avec les mêmes
+  lingettes FD.
+
+Source : notice de montage et d'utilisation VistaRay 7, `9000-618-197/03` (`2402V017`),
+chapitres 9.1 et 10 (Centre de téléchargements Dürr Dental France).
 
 ### VistaRay 7 — Taille 1
 
@@ -204,6 +228,14 @@ le module [Image Bridge](/durr-dental-knowledge-base/docs/fr/imagerie/image-brid
         "@type": "Answer",
         "text": "Par USB direct, compatible USB 2.0 et USB 3.0, pour une mise en service simple."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer et désinfecter le capteur VistaRay 7 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice VistaRay 7 (9000-618-197/03, chapitre 10) : sachet de protection hygiénique à usage unique obligatoire ; désinfection par essuyage du capteur, du câble et de la prise USB avec FD 322, FD 333, FD 333 forte, FD 366 sensitive ou FD 350 ; immersion possible du capteur seul (sans câble ni prise) dans ID 212 ou ID 212 forte à 2 %. Pas de stérilisation à la vapeur, pas de bain à ultrasons, pas de liquide sur la prise USB."
+      }
     }
   ]
 }
@@ -230,6 +262,14 @@ Elle réduit la diffusion de la lumière et la concentre sur la puce CMOS, ce qu
 ### Comment se connecte le VistaRay 7 ?
 
 Par USB direct, compatible USB 2.0 et USB 3.0, pour une mise en service simple.
+
+### Comment nettoyer et désinfecter le capteur VistaRay 7 ?
+
+Sachet de protection hygiénique **à usage unique** obligatoire. Désinfection **par
+essuyage** (FD 322, FD 333, FD 333 forte, FD 366 sensitive, FD 350) du capteur, du câble
+et de la prise USB ; **immersion** possible du capteur seul (sans câble ni prise) dans
+**ID 212 ou ID 212 forte à 2 %**. **Pas d'autoclave, pas d'ultrasons**, pas de liquide
+sur la prise USB (notice `9000-618-197/03`, chapitre 10).
 
 ## Conformité réglementaire
 
@@ -300,4 +340,4 @@ Conformité « Hygienic Protection Covers », cf. [matrice réglementaire](/durr
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*

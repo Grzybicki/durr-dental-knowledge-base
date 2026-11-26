@@ -34,7 +34,12 @@ source_documents:
     type: "catalogue commercial public"
     language: "fr"
     note: "Catalogue commercial public. Source de la distinction génération IQ (scanners actuels) vs Plus (parc 1.0 et Combi)."
-last_factual_review: 2026-09-14
+  - title: "Écrans à mémoire VistaScan IQ — Notice d'utilisation (FR)"
+    ref: "2130100137L03"
+    type: "notice d'utilisation"
+    language: "fr"
+    note: "Version 2109V011. Chapitre 7 « Nettoyage » : chiffon sec, lingette de nettoyage CCB351B1001, ni immersion ni stérilisation vapeur. Récupérable via le Centre de téléchargements Dürr Dental France."
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -169,6 +174,14 @@ scanners de la **série 1.0**, le choix logique reste les **écrans Plus**
 de **renouvellement futur du scanner** vers un modèle 2.0, le passage aux
 **plaques IQ** débloque automatiquement les fonctionnalités RFID +
 attribution automatique + suivi qualité IA.
+
+**Nettoyage des écrans à mémoire Plus** : mêmes règles que les écrans IQ, d'après la notice
+d'utilisation *Écrans à mémoire VistaScan Plus* (`9000-618-78/03`, version `2401V007`,
+chapitre 7) : chiffon doux, non pelucheux et sec avant chaque utilisation, lingette de
+nettoyage pour écrans à mémoire pour les salissures tenaces ; **ni lingette désinfectante, ni
+immersion, ni stérilisation à la vapeur**. Les écrans Plus (DM classe IIa) se rangent dans un
+sachet de protection contre la lumière ou un support d'écran adapté ; un écran stocké plus d'une
+semaine doit être effacé avant utilisation.
 
 ## Références produit et accessoires (écrans à mémoire)
 
@@ -314,6 +327,14 @@ Voir aussi la [fiche accessoires imagerie](/durr-dental-knowledge-base/docs/fr/i
         "@type": "Answer",
         "text": "Oui, ils sont utilisables avec les scanners VistaScan de la série 1.0, mais sans exploitation des fonctionnalités RFID."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer les écrans à mémoire VistaScan IQ ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice des écrans à mémoire VistaScan IQ (2130100137L03, chapitre 7) : chiffon doux, non pelucheux et sec avant chaque utilisation, salissures tenaces avec la lingette de nettoyage pour écrans à mémoire CCB351B1001 uniquement. Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur. L'hygiène est assurée par le sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant le retrait de l'écran avec FD 333 forte, FD 350 ou FD 322 premium wipes."
+      }
     }
   ]
 }
@@ -325,6 +346,18 @@ Les écrans à mémoire **VistaScan IQ** sont des **dispositifs médicaux de cla
 selon le règlement **MDR EU 2017/745**, marquage **CE 0297** (source : notice
 d'utilisation réf. `2130100137L03`). Organisme notifié **DQS Medizinprodukte GmbH** (n° **0297**) ;
 certificat MDR n° **518373 MDR2017Q** ; SRN fabricant **DE-MF-000006032** (Dürr Dental SE).
+
+## Nettoyage des écrans à mémoire et sachets de protection contre la lumière
+
+D'après la notice d'utilisation des écrans à mémoire VistaScan IQ (`2130100137L03`, version `2109V011`, chapitre 7, p. 10) et celle du sachet de protection contre la lumière VistaScan (`2130100495L03`, version `2609V003`) :
+
+- **Écran à mémoire VistaScan IQ** : avant chaque utilisation, éliminer les salissures des deux côtés avec un chiffon doux, non pelucheux et **sec** ; salissures tenaces ou séchées : **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`), seul produit testé par Dürr Dental ; laisser sécher complètement.
+- « Les lingettes de nettoyage et de désinfection ne conviennent pas au nettoyage des écrans à mémoire et peuvent les endommager. » « Ne pas stériliser à la vapeur l'écran à mémoire. Ne pas désinfecter l'écran à mémoire par immersion. » La notice ne prévoit **aucune désinfection** de l'écran lui-même : c'est le sachet qui assure la barrière.
+- Protéger les écrans de la lumière directe du soleil et des UV, ne pas les stocker dans un endroit chaud ou humide ; contrôle annuel des rayures. Débarrasser les mains de la poudre des gants avant de manipuler un écran.
+- **Sachet de protection contre la lumière** (DM classe I) : obligatoire en bouche, **à usage unique** (« l'utilisation multiple de cet accessoire et le retraitement sont contraires aux directives du fabricant »). Étanche aux germes, il empêche la contamination de l'écran. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran (en cas de sang, nettoyage à sec d'abord) avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (partiellement virucides) ; laisser sécher, puis jeter le sachet.
+- La lingette de nettoyage pour écrans à mémoire est imprégnée d'**isopropanol** (fiche de données de sécurité orochemie, version 5.0.0) : produit inflammable, à tenir éloigné des flammes.
+
+Sources : notice d'utilisation *Écrans à mémoire VistaScan IQ* `2130100137L03` (`2109V011`) ; notice *Sachet de protection contre la lumière VistaScan* `2130100495L03` (`2609V003`) ; fiche de données de sécurité *VistaScan Lingette de nettoyage pour écrans à mémoire* (orochemie, 16/01/2023).
 
 ## Questions fréquentes
 
@@ -343,6 +376,10 @@ Un portfolio complet de tailles intra-orales, de S0 (pédiatrique) à S4, S2 ét
 ### Les écrans IQ sont-ils compatibles avec les anciens scanners ?
 
 Oui, ils sont utilisables avec les scanners VistaScan de la série 1.0, mais sans exploitation des fonctionnalités RFID.
+
+### Comment nettoyer les écrans à mémoire VistaScan IQ ?
+
+Selon la notice des écrans à mémoire VistaScan IQ (2130100137L03, chapitre 7) : chiffon doux, non pelucheux et sec avant chaque utilisation, salissures tenaces avec la lingette de nettoyage pour écrans à mémoire CCB351B1001 uniquement. Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur. L'hygiène est assurée par le sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant le retrait de l'écran avec FD 333 forte, FD 350 ou FD 322 premium wipes.
 
 ## Sources publiques
 
@@ -366,4 +403,4 @@ Oui, ils sont utilisables avec les scanners VistaScan de la série 1.0, mais san
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*

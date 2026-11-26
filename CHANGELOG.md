@@ -4,6 +4,59 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.27.0] — 2026-11-26
+
+### Ajouté — Retraitement des mordus VistaVox S et VistaPano S 2.0 (notices, chapitre 9)
+
+Fiches `vistavox-s` et `vistapano-2-0` : nouvelle section *Retraitement des mordus et
+accessoires patient*, sourcée sur le chapitre 9 « Préparation » des notices d'utilisation
+publiques VistaVox S `2210200845L03` (`2606V010`) et VistaPano S 2.0 `2208100006L03`
+(`2507V012`) :
+
+- **pièce à mordre = semi-critique** : nettoyage et désinfection (manuels ou en laveur-désinfecteur
+  EN ISO 15883), **puis stérilisation à la vapeur** (≥ 20 min à 121 °C ou ≥ 5 min à 134 °C,
+  jamais au-delà de 138 °C) ; support de mordu, mentonnières, rembourrages = non critiques ;
+- produits de validation Dürr : FD 350 (pré-nettoyage), ID 215 (nettoyage), ID 212 (désinfection) ;
+- interdits : chlore, solvants, bases fortes (pH > 11), agents oxydants ; respecter le temps
+  d'action du fabricant ; « seuls les processus spécifiés » ;
+- les mordus sont communs aux deux appareils : même procédure.
+- note explicite sur les **mentonnières** : non critiques et sans stérilisation selon la notice,
+  « autoclavables » selon le portfolio 01/2026 ; mentonnière universelle `2210201157` et support
+  « socket » `2210201108` absents du chapitre 9 (question en cours auprès de Dürr Dental).
+- FAQ + FAQPage : « Comment retraiter les mordus ? » sur les deux fiches.
+
+### Ajouté — Nettoyage et désinfection VistaRay 7, VistaIntra DC et gamme VistaScan (notices)
+
+Section *Nettoyage et désinfection* + question FAQ/FAQPage sur 9 fiches, sourcées sur les
+chapitres hygiène des notices d'utilisation publiques :
+
+- **VistaRay 7** (`9000-618-197/03`, ch. 10) : sachet à usage unique ; essuyage FD 322 / FD 333 /
+  FD 333 forte / FD 366 sensitive / FD 350 ; immersion du capteur seul dans ID 212 / ID 212 forte
+  à 2 % ; ni vapeur, ni ultrasons, ni liquide sur la prise USB. La mention non sourcée « directives
+  RKI » est retirée.
+- **VistaIntra DC** (`2202100028L03`, ch. 10-11) : surface FD 322 / FD 333 / FD 350, pas de
+  pulvérisation sur l'appareil, nettoyage quotidien et à chaque patient. **FD 366 sensitive**
+  ajouté avec mention explicite : absent de l'édition 2007V019 de la notice, signalé comme oubli
+  par le mainteneur.
+- **VistaScan Mini Easy 2.0, Mini View 2.0, Nano Easy, Combi View, Ultra View** : surface,
+  pièce d'entrée (immersion ID 212 / ID 213 / ID 212 forte selon le modèle, jamais de
+  thermo-désinfection ni de vapeur), sachet de protection contre la lumière à usage unique,
+  écrans à mémoire, rangement (tapis ≤ 134 °C), housse.
+- **Écrans à mémoire VistaScan IQ** (`2130100137L03`, ch. 7) et **sachet de protection contre la
+  lumière** (`2130100495L03`) : nettoyage à sec ou lingette `CCB351B1001`, ni désinfection,
+  ni immersion, ni vapeur ; lingette à l'isopropanol (FDS orochemie).
+- **Gamme VistaScan** : tableau de synthèse des règles communes.
+- **Parc VistaScan 1.0** (fiche gamme) : Mini / Mini Plus, Mini View et Mini Easy 1re génération,
+  VistaScan Plus Combi / Ceph / Omni (`9000-618-75/30`), Perio / Perio Net, Perio Plus
+  (`9000-618-167/30`) ; écrans à mémoire **Plus** (`9000-618-78/03`, ch. 7) sur la fiche écrans.
+
+### Corrigé — Libellés des notices VistaPano S 2.0 inversés
+
+`2208100006` est la **notice d'utilisation** et `2208100028` le **manuel d'installation**
+(pages de garde des PDF officiels). Les libellés étaient inversés dans le frontmatter, la
+table *Notices publiques*, les liens d'archive de la fiche `vistapano-2-0` et dans
+`sources/manuals.md`.
+
 ## [0.26.0] — 2026-11-21
 
 ### Modifié — VistaSoft Inspect : module installé avec VistaSoft, normes corrigées

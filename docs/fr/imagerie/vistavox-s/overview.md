@@ -75,7 +75,13 @@ source_documents:
     reference: "2210200845L02"
     language: "en"
     note: "Modèles de capteur (Xmaru 1404CF / 2602CF), tailles de pixel natives et modes binning (99/198 µm pano-CBCT ; 200 µm Ceph), surfaces actives confirmées, distances FDD/FOD/ODD et facteurs d'agrandissement."
-last_factual_review: 2026-09-15
+  - title: "VistaVox S et VistaVox S Ceph — Notice d'utilisation (FR)"
+    url: "http://qr.duerrdental.com/2210200845"
+    type: "notice d'utilisation"
+    reference: "2210200845L03"
+    language: "fr"
+    note: "Version 2606V010. Chapitre 9 « Préparation » : retraitement des accessoires patient selon EN ISO 17664-1 (pièce à mordre semi-critique avec stérilisation à la vapeur, autres accessoires non critiques), produits de validation FD 350 / ID 215 / ID 212, paramètres de stérilisation."
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -423,6 +429,14 @@ VistaVox S signale les anomalies par des **codes d'erreur** documentés dans la 
         "@type": "Answer",
         "text": "Le Stitching Tool est un outil logiciel d'assemblage de plusieurs acquisitions CBCT pour obtenir un FOV étendu — utile notamment pour l'imagerie de mâchoires complètes dépassant le FOV standard, ou pour l'imagerie de modèles plâtres. Hauteurs documentées : 9,2 / 10,4 / 10,6 / 12 cm selon configurations."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment retraiter les mordus du VistaVox S ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice d'utilisation VistaVox S (2210200845L03, chapitre 9), la pièce à mordre est semi-critique : nettoyage (ID 215) et désinfection (ID 212) manuels ou en laveur-désinfecteur EN ISO 15883, puis stérilisation à la vapeur (au moins 20 min à 121 °C ou 5 min à 134 °C, jamais au-delà de 138 °C). Les produits doivent être sans chlore, solvant, base forte (pH > 11) ni oxydant fort, et utilisés selon le temps d'action du fabricant. Les mordus et la procédure sont les mêmes sur VistaPano S 2.0."
+      }
     }
   ]
 }
@@ -465,6 +479,15 @@ ultérieure d'un VistaVox S de base.
 ### Stitching Tool ?
 
 Assemblage de plusieurs CBCT → FOV étendu (9,2 à 12 cm).
+
+### Comment retraiter les mordus du VistaVox S ?
+
+D'après la notice d'utilisation (`2210200845L03`, chapitre 9), la **pièce à mordre est
+semi-critique** : nettoyage (**ID 215**) et désinfection (**ID 212**) manuels ou en
+laveur-désinfecteur, **puis stérilisation à la vapeur** (≥ 20 min à 121 °C ou ≥ 5 min à
+134 °C, jamais au-delà de 138 °C). Produits sans chlore, solvant, base forte (pH > 11) ni
+oxydant fort, utilisés selon le temps d'action du fabricant. Mêmes mordus et même
+procédure sur VistaPano S 2.0 — détail dans la section *Retraitement des mordus* ci-dessus.
 
 ## Caractéristiques techniques complètes (factsheet P007100059L03/U01)
 
@@ -682,6 +705,57 @@ désinfection des instruments **ID 212** sans aldéhyde (`CDI212C6150`, 2 %/5 mi
 Source : portfolio des mentonnières VistaVox / VistaPano — Dürr Dental (mise à jour
 09/01/2026 ; codes article publics, tarifs non repris).
 
+### Retraitement des mordus et accessoires patient VistaVox S (notice, chapitre 9)
+
+La notice d'utilisation VistaVox S et VistaVox S Ceph (`2210200845L03`, version `2606V010`,
+chapitre 9 « Préparation ») décrit le retraitement des accessoires patient. Les consignes
+ont été contrôlées par Dürr Dental selon la norme **EN ISO 17664-1**. La notice
+d'utilisation VistaPano S 2.0 reprend le même texte : les mordus sont communs aux deux
+appareils, la procédure est donc la même.
+
+| Accessoire VistaVox S | Classification recommandée | Étapes prévues par la notice |
+|---|---|---|
+| Pièce à mordre (mordu) | **semi-critique** | nettoyage et désinfection (manuels ou en machine), **puis stérilisation à la vapeur** |
+| Support de la pièce à mordre, mentonnières (ATM, édentés, sinus) | non critique | nettoyage et désinfection (manuels ou en machine) |
+| Rembourrage d'appui-tête Plus, embouts auriculaires, sachet de protection du support nasal | non critique | nettoyage et désinfection (manuels ou en machine) |
+
+**Produits avec lesquels Dürr Dental a validé la procédure VistaVox S** : pré-nettoyage avec
+les lingettes **FD 350** et une brosse ; nettoyage manuel avec **ID 215** (nettoyant
+enzymatique) ; désinfection manuelle avec **ID 212** ; en machine, laveur-désinfecteur
+conforme à la norme EN ISO 15883 (programme de désinfection thermique) ; stérilisation à
+la vapeur.
+
+**Règles de la notice VistaVox S pour le retraitement** :
+
+- produit nettoyant et désinfectant d'efficacité prouvée, sans aldéhyde, non fixant,
+  **sans chlore, solvant, base forte (pH > 11) ni agent oxydant fort** ;
+- immersion complète des pièces, en respectant le **temps d'action indiqué par le
+  fabricant du produit** ; solutions fraîchement préparées uniquement ;
+- rinçage d'au moins 1 minute à l'eau (température < 35 °C) après le nettoyage et après
+  la désinfection, puis séchage (linge non pelucheux, air comprimé propre et sec) ;
+- stérilisation **à la vapeur uniquement**, en sachet de stérilisation adapté (ISO 11607,
+  EN 868), stérilisateur conforme EN 13060 ou EN 285 : **au moins 20 min à 121 °C ou au
+  moins 5 min à 134 °C, sans jamais dépasser 138 °C** ;
+- « Afin d'éviter un endommagement des accessoires, seuls les processus spécifiés doivent
+  être mis en œuvre. » Selon la notice, des préparations fréquentes n'ont que des effets
+  mineurs sur les composants : la fin de vie dépend surtout de l'usure en utilisation.
+
+La classification finale des accessoires et la validation du procédé au cabinet restent
+sous la responsabilité de l'exploitant (notice, §9.1 et §9.2).
+
+**Mentonnières : ce que dit la notice et ce qu'elle ne dit pas.** La notice d'utilisation
+VistaVox S classe le support de la pièce à mordre et les mentonnières **ATM** (`2210201152`),
+**édentés** (`2210201150`) et **sinus** (`2210201151`) comme **non critiques** : nettoyage et
+désinfection (manuels ou en laveur-désinfecteur), **sans stérilisation prévue**. Le portfolio des
+mentonnières (01/2026) les présente pourtant comme « autoclavables / désinfectables », et la
+**mentonnière universelle** (`2210201157`) comme thermodésinfectable et autoclavable. La notice VistaVox S cite la mentonnière universelle parmi les accessoires, mais pas dans la liste des pièces à retraiter du chapitre 9. Le
+**support mentonnier « socket »** (`2210201108`) n'y est pas cité non plus. En attendant une
+consigne écrite du fabricant pour ces deux pièces, la procédure de la notice (non critique) est
+la seule documentée.
+
+Source : notice d'utilisation VistaVox S et VistaVox S Ceph, `2210200845L03` (`2606V010`),
+chapitre 9 « Préparation » — <http://qr.duerrdental.com/2210200845>.
+
 ## Sources publiques
 
 ### Pages officielles Dürr Dental
@@ -739,4 +813,4 @@ Source : portfolio des mentonnières VistaVox / VistaPano — Dürr Dental (mise
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*

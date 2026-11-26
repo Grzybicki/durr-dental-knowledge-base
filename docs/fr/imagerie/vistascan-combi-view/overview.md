@@ -30,7 +30,12 @@ source_documents:
     url: "https://www.duerrdental.com/fr/FR/service-clientele/le-centre-de-telechargements/"
     type: "portail documents"
     language: "fr"
-last_factual_review: 2026-09-15
+  - title: "VistaScan Combi View — Notice d'utilisation (FR)"
+    ref: "2151100035L03"
+    type: "notice d'utilisation"
+    language: "fr"
+    note: "Version 2410V011. Chapitre 12 « Nettoyage et désinfection » (p. 49-51). Récupérable via le Centre de téléchargements Dürr Dental France."
+last_factual_review: 2026-11-26
 license: CC-BY-4.0
 ---
 
@@ -142,10 +147,31 @@ commandée** : intra seul, intra + panoramique, ou intra + panoramique + céphal
         "@type": "Answer",
         "text": "En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié)."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment nettoyer et désinfecter le VistaScan Combi View ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon la notice (2151100035L03, chapitre 12) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; support d'écran intra-oral par essuyage ou immersion dans ID 212 ou ID 213, jamais stérilisé à la vapeur ; support extra-oral avec les lingettes FD ; sachet de protection contre la lumière à usage unique ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés."
+      }
     }
   ]
 }
 </script>
+
+## Nettoyage et désinfection — VistaScan Combi View
+
+D'après la notice d'utilisation VistaScan Combi View (`2151100035L03`, version `2410V011`, chapitre 12, p. 49-51) :
+
+- **Produits à proscrire** : pas de préparation à base de composés phénoliques, de composés libérant de l'halogène, d'acides organiques forts ou de composés libérant de l'oxygène. « Seuls les produits nommés dans cette notice ont été testés par Dürr Dental en matière de compatibilité avec les matériaux. »
+- **Surface du VistaScan Combi View** : en cas de contamination ou de salissure visible, enlever les salissures avec un chiffon doux non pelucheux humecté d'eau froide, puis désinfecter avec une lingette **FD 322, FD 333, FD 350 ou FD 366 sensitive** (ou le désinfectant sur un chiffon). **Ne pas pulvériser** de produit sur l'appareil et ne laisser pénétrer aucun liquide.
+- **Support d'écran intra-oral** : essuyage, ou **désinfection par immersion** dans **ID 212** ou **ID 213**. « Ne pas stériliser le support d'écran à la vapeur. » **Support d'écran extra-oral** : FD 322, FD 333, FD 350 ou FD 366 sensitive. Le **stylet** se nettoie comme l'appareil.
+- **Sachet de protection contre la lumière** : **produit à usage unique**, jamais retraité. Le désinfecter juste avant la mise en bouche, puis avant de retirer l'écran à mémoire, avec **FD 333 forte wipes** (virucide), **FD 350** ou **FD 322 premium wipes** (virucides de manière limitée) ; laisser sécher complètement.
+- **Écrans à mémoire** : avant chaque utilisation, chiffon doux, non pelucheux et **sec** ; salissures tenaces uniquement avec la **lingette de nettoyage pour écrans à mémoire** (`CCB351B1001`). **Pas de lingette désinfectante, pas d'immersion, pas de stérilisation à la vapeur** (cf. [écrans à mémoire VistaScan IQ](/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-iq-ecrans/overview/)).
+- **Boîte et tapis de rangement des écrans** : boîte : **FD 366 sensitive** ; tapis : **FD 350** ou **FD 366 sensitive**, ou désinfecteur thermique / stérilisateur à vapeur **sans dépasser 134 °C**.
+
+Source : notice d'utilisation VistaScan Combi View, `2151100035L03` (`2410V011`), chapitre 12 « Nettoyage et désinfection » (Centre de téléchargements Dürr Dental France).
 
 ## Questions fréquentes
 
@@ -164,6 +190,10 @@ Oui, il figure au catalogue Dürr Dental 2026 (réf. 2151-01), sur plaques Plus.
 ### Quelle est la classe réglementaire du VistaScan Combi View ?
 
 En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié).
+
+### Comment nettoyer et désinfecter le VistaScan Combi View ?
+
+Selon la notice (2151100035L03, chapitre 12) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; support d'écran intra-oral par essuyage ou immersion dans ID 212 ou ID 213, jamais stérilisé à la vapeur ; support extra-oral avec les lingettes FD ; sachet de protection contre la lumière à usage unique ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
 
 ## Références produit et accessoires
 
@@ -205,4 +235,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
