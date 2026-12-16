@@ -19,6 +19,7 @@ au phosphore, caméras intraorales.
 | Guide | Objet |
 |---|---|
 | **[Choisir son imagerie intra-orale](/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-intraorale/overview/)** | Capteur filaire (VistaRay 7) ou plaque ERLM (VistaScan IQ), puis quel scanner VistaScan (Nano Easy, Mini Easy 2.0, Mini View 2.0, Ultra View, Combi View). |
+| **[VistaSoft — questions courantes](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-questions-courantes/overview/)** | Réponses courtes : lien Dürr Dental / VistaSoft, gratuité et mises à jour, téléchargement, configuration PC, modules Cloud, AID, IA incluse, Monitor, Image Bridge, logiciel de gestion, implants. |
 | **[Choisir son imagerie extra-orale](/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-extraorale/overview/)** | Panoramique 2D seul (VistaPano S 2.0) ou CBCT 3D hybride (VistaVox S), puis besoin ou non d'un module céphalométrique (Ceph). |
 
 ## Logiciel d'imagerie — VistaSoft (gamme complète)

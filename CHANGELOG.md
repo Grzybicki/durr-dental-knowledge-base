@@ -4,6 +4,18 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.0] — 2026-12-16
+
+### Ajouté — Fiche « VistaSoft — questions courantes » (73 fiches)
+
+Nouvelle fiche `imagerie/vistasoft-questions-courantes` (FAQPage) : 13 réponses courtes, chacune
+renvoyant à la fiche détaillée sourcée — lien Dürr Dental / VistaSoft, gratuité et mises à jour,
+téléchargement, configuration PC, Cloud View / Exchange / Drive, AID, fonctions IA incluses,
+VistaSoft Monitor, Image Bridge, logiciel de gestion du cabinet, bibliothèque d'implants,
+modules. Questions choisies d'après les recherches relevées dans Bing Webmaster Tools.
+Le dépannage est volontairement exclu (chantier dédié à venir). Accueil (73 fiches, imagerie
+37) et index imagerie mis à jour.
+
 ## [0.30.4] — 2026-12-16
 
 ### Corrigé — « VS 250 S » retiré

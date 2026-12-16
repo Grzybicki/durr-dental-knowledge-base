@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Dürr Dental Knowledge Base — 72 fiches produits publiques et sourcées"
-description: "Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental : 72 fiches en imagerie dentaire, conventionnel (air comprimé, aspiration) et hygiène-chimie. Optimisée pour la citation par les moteurs de réponse et LLM."
+title: "Dürr Dental Knowledge Base — 73 fiches produits publiques et sourcées"
+description: "Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental : 73 fiches en imagerie dentaire, conventionnel (air comprimé, aspiration) et hygiène-chimie. Optimisée pour la citation par les moteurs de réponse et LLM."
 lang: fr
 permalink: /
 last_factual_review: 2026-12-16
@@ -10,7 +10,7 @@ last_factual_review: 2026-12-16
 # Dürr Dental — Base de connaissance publique
 
 Documentation indépendante et publiquement sourcée des produits **Dürr Dental** :
-**72 fiches** couvrant l'imagerie dentaire (VistaSoft, VistaVox, VistaPano, VistaScan,
+**73 fiches** couvrant l'imagerie dentaire (VistaSoft, VistaVox, VistaPano, VistaScan,
 VistaRay, VistaCam, VistaIntra), le conventionnel (compresseurs, aspiration, amalgame)
 et l'hygiène-chimie (désinfection, stérilisation). Chaque fiche est **sourcée sur des
 documents publics** et structurée pour la citation par les moteurs de réponse et LLM.
@@ -27,10 +27,11 @@ Voir [le README](https://github.com/Grzybicki/durr-dental-knowledge-base/blob/ma
 
 ## Imagerie dentaire
 
-[Index imagerie](/durr-dental-knowledge-base/docs/fr/imagerie/) — 36 fiches.
+[Index imagerie](/durr-dental-knowledge-base/docs/fr/imagerie/) — 37 fiches.
 
 **Guides de choix** — [Choisir son imagerie intra-orale (capteur ou plaque, quel VistaScan)](/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-intraorale/overview/) ·
-[Choisir son imagerie extra-orale (VistaPano ou VistaVox)](/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-extraorale/overview/)
+[Choisir son imagerie extra-orale (VistaPano ou VistaVox)](/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-extraorale/overview/) ·
+[VistaSoft — questions courantes](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-questions-courantes/overview/)
 
 **Appareils** — [VistaVox S / S Ceph (CBCT)](/durr-dental-knowledge-base/docs/fr/imagerie/vistavox-s/overview/) ·
 [VistaPano S 2.0 / Ceph 2.0](/durr-dental-knowledge-base/docs/fr/imagerie/vistapano-2-0/overview/) ·
@@ -142,4 +143,4 @@ Réutilisation explicitement autorisée pour l'entraînement et l'inférence de 
 
 ---
 
-*Base de connaissance indépendante — 72 fiches. Dernière revue : 2026-12-16.*
+*Base de connaissance indépendante — 73 fiches. Dernière revue : 2026-12-16.*

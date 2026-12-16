@@ -16384,6 +16384,108 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
 
 ================================================================================
+# VistaSoft — questions courantes (logiciel d'imagerie Dürr Dental)
+URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-questions-courantes/overview/
+
+# VistaSoft — questions courantes
+
+Réponses courtes aux questions les plus posées sur **VistaSoft**, le logiciel d'imagerie de
+Dürr Dental. Chaque réponse renvoie à la fiche détaillée, qui en donne les sources. Le
+dépannage fera l'objet d'une page dédiée.
+
+## Dürr Dental et VistaSoft, est-ce la même chose ?
+
+Non. Dürr Dental SE est le fabricant (Bietigheim-Bissingen, Allemagne) ; VistaSoft est son logiciel d'imagerie dentaire, qui pilote les appareils Dürr Dental (panoramique, CBCT, capteur, scanners de plaques, caméras) et archive les images. La version actuelle est VistaSoft 4.0, dispositif médical de classe IIb.
+
+Voir [VistaSoft 4.0](../vistasoft-4-0/overview/).
+
+## VistaSoft est-il gratuit ? Quelles mises à jour sont payantes ?
+
+Les mises à jour qui ne changent que le deuxième chiffre de la version (par exemple à l'intérieur de VistaSoft 4) sont gratuites. Un changement du premier chiffre (VistaSoft 3 vers 4, ou DBSWin vers VistaSoft) est payant, et une seule mise à jour est facturée quel que soit le nombre de versions sautées. Les appareils d'imagerie Dürr Dental vendus depuis mars 2025 (IDS) bénéficient du passage gratuit vers VistaSoft 4.
+
+Voir [migration et mises à jour](../migration-bases-donnees/overview/).
+
+## Où télécharger VistaSoft ?
+
+La dernière version de VistaSoft se télécharge depuis la page officielle Dürr Dental des téléchargements du logiciel d'imagerie (duerrdental.com). L'installation et la reprise d'une base existante se font avec le technicien.
+
+Page officielle : <https://www.duerrdental.com/en/products/imaging/software/imaging-software/downloads/>.
+
+## Quelle configuration PC faut-il pour VistaSoft ?
+
+Pour VistaSoft 4.0.10 et ultérieur : processeur Intel Core i3 ou supérieur, 4 Go de RAM (8 Go pour la détection automatique du canal nerveux), Windows 10 Pro, Windows 11 Pro ou Windows Server 2019, 2022 ou 2025 en 64 bits, 50 Go de disque sur un poste et 500 Go recommandés sur le serveur, réseau Ethernet 100 Mbit/s. Certains appareils, comme le VistaVox S, demandent davantage.
+
+Détail et source (`9000-618-148`) : [VistaSoft 4.0](../vistasoft-4-0/overview/).
+
+## Qu'est-ce que VistaSoft Cloud View ?
+
+VistaSoft Cloud View permet de visualiser des images dentaires 2D, 3D et CBCT dans un navigateur Web, en ligne ou hors ligne, sans installer VistaSoft. Ce n'est pas un dispositif médical : il sert à consulter et à partager, pas à poser un diagnostic.
+
+Voir [VistaSoft Cloud View](../vistasoft-cloud-view/overview/) (manuel public `2110100051`).
+
+## Quelle différence entre Cloud View, Cloud Exchange et Cloud Drive ?
+
+Cloud View sert à visualiser les images dans un navigateur ; Cloud Exchange sert à les échanger avec des confrères, laboratoires, cliniques ou patients (anonymisation avant envoi, conservation 30 jours) ; Cloud Drive sert à les stocker dans le cloud avec un chiffrement dont le fournisseur n'a pas les clés.
+
+Voir [Cloud View](../vistasoft-cloud-view/overview/), [Cloud Exchange](../vistasoft-cloud-exchange/overview/) et [Cloud Drive](../vistasoft-cloud-drive/overview/).
+
+## Qu'est-ce que VistaSoft AID ?
+
+VistaSoft AID est le module d'aide au diagnostic des caries par intelligence artificielle sur les radiographies, intégré à VistaSoft 4.0 et plus. C'est un dispositif médical de classe IIa ; le praticien reste seul juge du diagnostic.
+
+Voir [VistaSoft AID](../vistasoft-aid/overview/).
+
+## Quelles fonctions d'intelligence artificielle sont incluses dans VistaSoft ?
+
+Six fonctions sont incluses sans abonnement séparé (VistaSoft AI inclusive) : rotation automatique, détection d'un écran à mémoire inversé, contrôle qualité des écrans IQ, détection des dents, traçage du canal mandibulaire et panoramique « Clear Pan ». L'aide au diagnostic des caries (AID) est un module distinct.
+
+Voir [VistaSoft 4.0](../vistasoft-4-0/overview/).
+
+## VistaSoft Monitor, est-ce le logiciel d'imagerie ?
+
+Non. VistaSoft Monitor est une solution de surveillance en temps réel des équipements du cabinet (compresseurs, aspirations, récupérateurs d'amalgame…) ; ce n'est pas un dispositif médical. Malgré le nom, il est distinct de VistaSoft, le logiciel d'imagerie.
+
+Voir [VistaSoft Monitor](../vistasoft-monitor/overview/).
+
+## Peut-on utiliser les appareils Dürr Dental avec un autre logiciel d'imagerie ?
+
+Oui. Image Bridge pilote les appareils d'imagerie Dürr Dental depuis certains logiciels d'imagerie tiers, sans installation complète de VistaSoft. Pour une liaison TWAIN générique, c'est VistaSoft Connect.
+
+Voir [Image Bridge](../image-bridge/overview/).
+
+## Comment relier VistaSoft au logiciel de gestion du cabinet ?
+
+VistaSoft intègre nativement les interfaces VDDS-media, BDW et le fichier patimport.txt, ainsi que les services DICOM. Le module Patient Bridge complète ces interfaces pour d'autres logiciels de gestion.
+
+Voir [intégration PMS](../integration-pms/overview/), [VDDS et BDW](../vdds-bdw/overview/) et [Patient Bridge](../patient-bridge/overview/).
+
+## Quels implants sont disponibles dans la bibliothèque VistaSoft ?
+
+Les implants sont ajoutés par des packages de bibliothèque publiés par Dürr Dental pour chaque fabricant. Au relevé du 2026-12-13, 67 fabricants sont disponibles.
+
+Liste complète avec la date de chaque package : [VistaSoft Implant & Guide](../vistasoft-implant-guide/overview/).
+
+## Quels modules complètent VistaSoft ?
+
+Principaux modules : Implant et Guide (planification implantaire et guides de forage), Trace (analyse céphalométrique), AID (aide au diagnostic des caries), Inspect (contrôle qualité radiographique, installé avec VistaSoft), Mobile Connect (consultation sur iPad) et les modules Cloud (View, Exchange, Drive).
+
+Voir [Implant & Guide](../vistasoft-implant-guide/overview/), [Trace](../vistasoft-trace/overview/), [Inspect](../vistasoft-inspect/overview/), [Mobile Connect](../vistasoft-mobile-connect/overview/).
+
+## Pour aller plus loin
+
+- [VistaSoft 4.0 — logiciel d'imagerie](../vistasoft-4-0/overview/)
+- [Migration et mises à jour VistaSoft](../migration-bases-donnees/overview/)
+- [Intégration avec le logiciel de gestion du cabinet](../integration-pms/overview/)
+- [Index imagerie dentaire](../)
+
+---
+
+*Cette fiche est une synthèse indépendante basée sur des sources publiques officielles Dürr Dental
+et sur les fiches produit du présent dépôt. Mainteneur : salarié de Dürr Dental France (CDI
+déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-12-16.
+Licence : CC-BY 4.0.*
+
+================================================================================
 # VistaSoft Trace — Analyse céphalométrique assistée par IA
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-trace/overview/
 
