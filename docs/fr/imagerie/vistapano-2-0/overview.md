@@ -201,6 +201,9 @@ license: CC-BY-4.0
       "@type": "VideoObject",
       "name": "Panoramique 2D VistaPano S — DÜRR DENTAL",
       "url": "https://www.youtube.com/watch?v=UJsXEaJcLmQ",
+      "embedUrl": "https://www.youtube.com/embed/UJsXEaJcLmQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UJsXEaJcLmQ/hqdefault.jpg",
+      "uploadDate": "2016-04-26",
       "inLanguage": "fr",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
     },
@@ -208,6 +211,9 @@ license: CC-BY-4.0
       "@type": "VideoObject",
       "name": "The digital panoramic X-ray unit with S-Pan technology",
       "url": "https://www.youtube.com/watch?v=IvYWC3ayR9Y",
+      "embedUrl": "https://www.youtube.com/embed/IvYWC3ayR9Y",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IvYWC3ayR9Y/hqdefault.jpg",
+      "uploadDate": "2021-09-10",
       "inLanguage": "en",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
     },
@@ -215,8 +221,10 @@ license: CC-BY-4.0
       "@type": "VideoObject",
       "name": "VistaPano S 2.0 — Einführung einer neuen Generation",
       "url": "https://www.youtube.com/watch?v=ckAyrOls-uA",
+      "embedUrl": "https://www.youtube.com/embed/ckAyrOls-uA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ckAyrOls-uA/hqdefault.jpg",
+      "uploadDate": "2024-04-29",
       "inLanguage": "de",
-      "datePublished": "2024-04-29",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
     }
   ]

@@ -4,6 +4,20 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.1] — 2026-12-16
+
+### Corrigé — Données structurées vidéo (VistaPano S 2.0)
+
+Les 3 `VideoObject` de la fiche `vistapano-2-0` étaient signalés « non valides » par Google
+Search Console (champs obligatoires manquants). Ajout de `thumbnailUrl` (miniature YouTube),
+`embedUrl` et `uploadDate` (date de mise en ligne relevée sur chaque page YouTube :
+2016-04-26, 2021-09-10, 2024-04-29).
+
+### Ajouté — Indexation
+
+`sitemap.txt` (format texte, en complément de `sitemap.xml`) déclaré dans `robots.txt` ;
+README : liens directs vers les fiches principales.
+
 ## [0.31.0] — 2026-12-16
 
 ### Ajouté — Fiche « VistaSoft — questions courantes » (73 fiches)
