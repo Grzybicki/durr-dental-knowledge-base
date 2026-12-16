@@ -2099,7 +2099,7 @@ praticiens simultanés** :
 
 | Praticiens simultanés | Sec (V) | Humide (VS / VSA) |
 |---|---|---|
-| **1** | V 300 S (prédécesseur : V 250) · Tyscor V 1 | VS 250 S · VS 300 S · VSA 300 S · Tyscor VS 1 |
+| **1** | V 300 S (prédécesseur : V 250) · Tyscor V 1 | VS 300 S · VSA 300 S · Tyscor VS 1 |
 | **2** | V 600 · Tyscor V 2 | VS 600 · Tyscor VS 2 |
 | **3** | V 900 S | VS 900 S |
 | **4** | V 1200 S · Tyscor V 4 | VS 1200 S · Tyscor VS 4 |

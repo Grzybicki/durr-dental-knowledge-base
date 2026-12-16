@@ -4,6 +4,14 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.30.4] — 2026-12-16
+
+### Corrigé — « VS 250 S » retiré
+
+`guide-choix-aspiration` : le « VS 250 S » (tableau de sélection, 1 praticien) n'existe pas
+dans la gamme ni dans le document de planification `9000-617-03/03` ; retiré (confirmé par le
+mainteneur). Plus aucune mention dans le dépôt.
+
 ## [0.30.3] — 2026-12-16
 
 ### Corrigé — V 250 = prédécesseur du V 300 S
