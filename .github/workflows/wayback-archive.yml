@@ -36,7 +36,10 @@ jobs:
           ok=0
           fail=0
           while IFS= read -r url; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "https://web.archive.org/save/${url}")
+            # `|| true` : un timeout curl (code 28) ne doit pas arrêter tout le job
+            # sous `bash -e` — il compte comme un échec isolé (code 000).
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 "https://web.archive.org/save/${url}" || true)
+            code=${code:-000}
             if [ "$code" -ge 200 ] && [ "$code" -lt 400 ]; then
               ok=$((ok+1))
             else
