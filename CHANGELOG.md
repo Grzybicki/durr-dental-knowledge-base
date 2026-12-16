@@ -4,6 +4,15 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.30.1] — 2026-12-16
+
+### Ajouté — Vidéos officielles de positionnement du patient
+
+Fiches `vistapano-2-0` (positionnement 2D) et `vistavox-s` (positionnement 3D) : section
+*Vidéos de positionnement du patient* avec liens FR + EN vers les pages e-learning
+officielles duerrdental.com (VistaSoft e-learning, radiographie extra-orale) + question FAQ
+(texte et FAQPage). Liens vérifiés (HTTP 200) le 2026-12-16.
+
 ## [0.30.0] — 2026-12-16
 
 ### Ajouté — Bibliothèque d'implants VistaSoft (67 fabricants)

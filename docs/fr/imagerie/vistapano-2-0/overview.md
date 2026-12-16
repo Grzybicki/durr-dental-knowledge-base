@@ -138,7 +138,7 @@ source_documents:
     url: "https://www.duerrdental.com/fr/FR/service-clientele/le-centre-de-telechargements/"
     type: "portail documents"
     language: "fr"
-last_factual_review: 2026-11-26
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -441,6 +441,14 @@ Fiches détaillées : [VistaSoft 4.0](/durr-dental-knowledge-base/docs/fr/imager
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Où trouver les vidéos de positionnement du patient pour le VistaPano S 2.0 / S Ceph 2.0 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dürr Dental publie des vidéos e-learning officielles de positionnement du patient 2D pour le VistaPano S 2.0 / S Ceph 2.0 (panoramique standard, bite-wing, sinus et ATM), en français et en anglais, sur duerrdental.com (rubrique VistaSoft e-learning, radiographie extra-orale)."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Quelle est la différence entre VistaPano S 2.0 et VistaPano S Ceph 2.0 ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -536,6 +544,10 @@ D'après la notice d'installation officielle VistaPano S 2.0 / VistaPano S Ceph 
 VistaPano S 2.0 / VistaPano S Ceph 2.0 signale les anomalies par des **codes d'erreur** documentés dans la notice d'utilisation officielle. Vérifications de base : **alimentation**, **liaison réseau** PC ↔ appareil et **déclencheur** (voir « Installation et prérequis »). Démarche : noter le code affiché → **éteindre puis rallumer** → si l'erreur persiste, contacter un **technicien agréé Dürr Dental**.
 
 ## Questions fréquentes
+
+### Où trouver les vidéos de positionnement du patient pour le VistaPano S 2.0 / S Ceph 2.0 ?
+
+Dürr Dental publie des vidéos e-learning officielles de positionnement du patient 2D pour le VistaPano S 2.0 / S Ceph 2.0 (panoramique standard, bite-wing, sinus et ATM), en français et en anglais, sur duerrdental.com (rubrique VistaSoft e-learning, radiographie extra-orale). Liens : [FR](https://www.duerrdental.com/fr/FR/produkte/software/lern-und-integrationsloesungen/vistasoft-e-learning/extaoral-roentgen/positionnement-du-patient-2d/) · [EN](https://www.duerrdental.com/en/products/software/learning-and-integration-solutions/vistasoft-e-learning/extraoral-x-ray/2d-patient-positioning/).
 
 ### Quelle est la différence entre VistaPano S 2.0 et VistaPano S Ceph 2.0 ?
 
@@ -673,6 +685,14 @@ la seule documentée.
 
 Source : notice d'utilisation VistaPano S 2.0 et VistaPano S Ceph 2.0, `2208100006L03`
 (`2507V012`), chapitre 9 « Préparation » — <http://qr.duerrdental.com/2208100006>.
+
+## Vidéos de positionnement du patient
+
+Dürr Dental publie des **vidéos e-learning officielles** de positionnement du patient pour le
+VistaPano S 2.0 / S Ceph 2.0 (panoramique standard, bite-wing, sinus et ATM) :
+
+- [Positionnement du patient 2D — vidéos e-learning Dürr Dental (FR)](https://www.duerrdental.com/fr/FR/produkte/software/lern-und-integrationsloesungen/vistasoft-e-learning/extaoral-roentgen/positionnement-du-patient-2d/)
+- [2D patient positioning — Dürr Dental e-learning videos (EN)](https://www.duerrdental.com/en/products/software/learning-and-integration-solutions/vistasoft-e-learning/extraoral-x-ray/2d-patient-positioning/)
 
 ## Sources publiques
 
@@ -821,6 +841,6 @@ Pour déclencher un nouvel archivage : préfixer l'URL par `https://web.archive.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative personnelle,
-non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 *Pour signaler une inexactitude factuelle, ouvrir une Issue sur [le dépôt GitHub](https://github.com/Grzybicki/durr-dental-knowledge-base/issues/new).*

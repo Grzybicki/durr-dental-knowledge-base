@@ -81,7 +81,7 @@ source_documents:
     reference: "2210200845L03"
     language: "fr"
     note: "Version 2606V010. Chapitre 9 « Préparation » : retraitement des accessoires patient selon EN ISO 17664-1 (pièce à mordre semi-critique avec stérilisation à la vapeur, autres accessoires non critiques), produits de validation FD 350 / ID 215 / ID 212, paramètres de stérilisation."
-last_factual_review: 2026-11-26
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -376,6 +376,14 @@ VistaVox S signale les anomalies par des **codes d'erreur** documentés dans la 
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Où trouver les vidéos de positionnement du patient pour le VistaVox S ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dürr Dental publie des vidéos e-learning officielles de positionnement du patient 3D pour le VistaVox S (programmes 2D (panoramique, bite-wing, sinus, ATM, céphalométrie) et 3D (CBCT plein champ, 5 × 5 cm, sinus)), en français et en anglais, sur duerrdental.com (rubrique VistaSoft e-learning, radiographie extra-orale)."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Quel est le FOV de VistaVox S ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -443,6 +451,10 @@ VistaVox S signale les anomalies par des **codes d'erreur** documentés dans la 
 </script>
 
 ## Questions fréquentes
+
+### Où trouver les vidéos de positionnement du patient pour le VistaVox S ?
+
+Dürr Dental publie des vidéos e-learning officielles de positionnement du patient 3D pour le VistaVox S (programmes 2D (panoramique, bite-wing, sinus, ATM, céphalométrie) et 3D (CBCT plein champ, 5 × 5 cm, sinus)), en français et en anglais, sur duerrdental.com (rubrique VistaSoft e-learning, radiographie extra-orale). Liens : [FR](https://www.duerrdental.com/fr/FR/produkte/software/lern-und-integrationsloesungen/vistasoft-e-learning/extaoral-roentgen/positionnement-du-patient-3d/) · [EN](https://www.duerrdental.com/en/products/software/learning-and-integration-solutions/vistasoft-e-learning/extraoral-x-ray/3d-patient-positioning/).
 
 ### FOV de VistaVox S ?
 
@@ -756,6 +768,14 @@ la seule documentée.
 Source : notice d'utilisation VistaVox S et VistaVox S Ceph, `2210200845L03` (`2606V010`),
 chapitre 9 « Préparation » — <http://qr.duerrdental.com/2210200845>.
 
+## Vidéos de positionnement du patient
+
+Dürr Dental publie des **vidéos e-learning officielles** de positionnement du patient pour le
+VistaVox S (programmes 2D (panoramique, bite-wing, sinus, ATM, céphalométrie) et 3D (CBCT plein champ, 5 × 5 cm, sinus)) :
+
+- [Positionnement du patient 3D — vidéos e-learning Dürr Dental (FR)](https://www.duerrdental.com/fr/FR/produkte/software/lern-und-integrationsloesungen/vistasoft-e-learning/extaoral-roentgen/positionnement-du-patient-3d/)
+- [3D patient positioning — Dürr Dental e-learning videos (EN)](https://www.duerrdental.com/en/products/software/learning-and-integration-solutions/vistasoft-e-learning/extraoral-x-ray/3d-patient-positioning/)
+
 ## Sources publiques
 
 ### Pages officielles Dürr Dental
@@ -813,4 +833,4 @@ chapitre 9 « Préparation » — <http://qr.duerrdental.com/2210200845>.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
