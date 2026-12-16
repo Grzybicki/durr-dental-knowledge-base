@@ -38,7 +38,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Hygosuc",
   "alternateName": ["Dürr Dental Hygosuc", "Hygosuc CDS 1", "Hygosuc CDS 60"],
   "category": "Automated disinfection device for dental suction systems",

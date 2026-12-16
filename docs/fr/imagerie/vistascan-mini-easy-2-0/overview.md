@@ -33,7 +33,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaScan Mini Easy 2.0",
   "mpn": "2144110001",
   "description": "VistaScan Mini Easy 2.0 est le scanner de plaques au phosphore compact Dürr Dental successeur du Mini Easy. Technologie PCS pour détection fiable des lésions D1. Installable au fauteuil. Compatible plaques VistaScan Image Plates IQ tailles 0 à 4.",

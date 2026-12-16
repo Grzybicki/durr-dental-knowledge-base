@@ -38,7 +38,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Variosuc — Aspiration mobile de brouillard de spray",
   "alternateName": ["Dürr Dental Variosuc", "Variosuc VS", "Variosuc VSA"],
   "category": "Mobile dental spray-mist suction unit",

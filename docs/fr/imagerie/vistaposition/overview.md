@@ -60,7 +60,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaPosition PSP",
   "alternateName": ["VistaPosition PSP Angulateur", "VistaPosition PSP holder system", "RWT01", "Kit angulateurs colorés VistaPosition", "VistaPosition ERLM"],
   "category": "Dental X-ray positioner / angulator (parallel technique) for PSPs (phosphor storage plates) and intraoral sensors",

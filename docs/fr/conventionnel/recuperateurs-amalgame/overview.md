@@ -41,7 +41,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Récupérateurs d'amalgame Dürr Dental",
   "alternateName": ["CA 1", "CA 2", "CA 4", "Sepamatic CS 1", "CAS 1"],
   "category": "Dental amalgam separator",

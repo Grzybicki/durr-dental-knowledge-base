@@ -42,7 +42,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaScan Combi View",
   "mpn": "2151-01",
   "description": "Scanner de plaques au phosphore Dürr Dental intra-oral et extra-oral (panoramique, céphalométrique 18×24). Écran tactile 4,3 pouces, fonctionnement autonome, Wi-Fi, technologie PCS, plaques VistaScan Plus (sans RFID).",

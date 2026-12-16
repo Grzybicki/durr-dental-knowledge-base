@@ -41,7 +41,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Hygoclave et Hygopure (gammes)",
   "alternateName": ["Hygoclave 40", "Hygoclave 50", "Hygoclave 90", "Hygopure 90", "Hygodem 90"],
   "category": "Dental sterilization and water treatment systems",

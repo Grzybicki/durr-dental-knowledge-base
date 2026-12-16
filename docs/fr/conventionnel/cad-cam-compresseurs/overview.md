@@ -55,7 +55,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Compresseurs CAD/CAM Dürr Dental",
   "category": "Dental compressor for CAD/CAM systems",
   "description": "Compresseurs Dürr Dental dédiés à l'alimentation en air comprimé des systèmes CAD/CAM dentaires (CFAO). Déclinaison de la gamme Silver Airline adaptée aux exigences spécifiques CAD/CAM.",

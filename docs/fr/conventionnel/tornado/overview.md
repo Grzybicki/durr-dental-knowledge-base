@@ -60,7 +60,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Tornado (gamme)",
   "alternateName": ["Tornado 1", "Tornado 2", "Tornado 4", "Tornado Super Silent"],
   "category": "Dental compressor (compact, quiet, energy-efficient)",

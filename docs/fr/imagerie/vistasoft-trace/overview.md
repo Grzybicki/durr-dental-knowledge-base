@@ -44,7 +44,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["SoftwareApplication", "Product"],
+  "@type": "SoftwareApplication",
   "name": "VistaSoft Trace",
   "alternateName": ["Dürr Dental VistaSoft Trace", "VistaSoft AI cephalometric analysis"],
   "applicationCategory": "MedicalImagingSoftware",

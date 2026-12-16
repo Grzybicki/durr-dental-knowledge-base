@@ -146,7 +146,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaPano S 2.0",
   "alternateName": ["VistaPano S Ceph 2.0", "Dürr Dental VistaPano S 2.0"],
   "category": "Dental panoramic and cephalometric X-ray imaging system",

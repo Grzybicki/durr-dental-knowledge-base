@@ -33,7 +33,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaScan Nano Easy",
   "mpn": "2160110001",
   "description": "VistaScan Nano Easy est le scanner de plaques au phosphore le plus compact de la gamme Dürr Dental. Tailles intraorales 0, 1, 2. Conçu pour installation au fauteuil. Scan + effacement en une seule étape pour préparation de l'acquisition suivante.",

@@ -48,7 +48,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Vector Paro",
   "mpn": "2031-50",
   "alternateName": ["Vector Paro Pro", "Vector System"],

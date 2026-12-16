@@ -58,7 +58,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Silver Airline (gamme)",
   "alternateName": ["Silver Airline Primo", "Silver Airline Duo", "Silver Airline Trio", "Silver Airline Quattro", "Silver Airline Duo Tandem", "Silver Airline Quattro Tandem"],
   "category": "Dental compressor (oil-free, piston, dental compressed air)",

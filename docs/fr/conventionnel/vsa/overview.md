@@ -38,7 +38,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Systèmes VSA Dürr Dental",
   "alternateName": ["VSA 300 S", "VSA 600", "VSA 900", "VSA 1200", "Tyscor VSA"],
   "category": "Dental suction, separation and amalgam separator system",

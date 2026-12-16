@@ -42,7 +42,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaScan Mini View 2.0",
   "mpn": "2144110101",
   "alternateName": ["VistaScan Mini View 2.0 SmartScan Edition"],

@@ -88,7 +88,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaVox S",
   "alternateName": ["VistaVox S Ceph", "Dürr Dental VistaVox S"],
   "category": "Dental Cone Beam CT (CBCT) imaging system",

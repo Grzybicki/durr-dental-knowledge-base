@@ -33,7 +33,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VC 45 — Unité d'aspiration chirurgicale",
   "alternateName": ["Dürr Dental VC 45"],
   "category": "Dental surgical suction unit",

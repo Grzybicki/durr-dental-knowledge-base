@@ -49,7 +49,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaIntra DC",
   "alternateName": ["Dürr Dental VistaIntra DC"],
   "category": "Intraoral X-ray generator (DC technology)",

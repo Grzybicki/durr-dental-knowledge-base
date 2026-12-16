@@ -48,7 +48,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaCam Proxi",
   "mpn": "2109130052",
   "alternateName": ["Dürr Dental VistaCam iX Proxi", "VistaCam Proxi interchangeable head"],

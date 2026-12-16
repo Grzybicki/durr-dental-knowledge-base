@@ -33,7 +33,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VC 65 — Unité d'aspiration chirurgicale",
   "mpn": "0672500000",
   "alternateName": ["Dürr Dental VC 65"],

@@ -42,7 +42,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "VistaScan Ultra View",
   "mpn": "2170110001",
   "description": "Scanner de plaques au phosphore haut de gamme Dürr Dental à deux fentes de numérisation (lecture simultanée de deux plaques), écran tactile 7 pouces et fonctionnement autonome. Technologie PCS, plaques VistaScan Image Plates IQ, formats S0 à S4, LAN + Wi-Fi.",

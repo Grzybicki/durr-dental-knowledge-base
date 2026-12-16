@@ -45,7 +45,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Power Tower (gamme)",
   "alternateName": ["Power Tower Silence", "Power Tower View", "Power Tower Silence 120/02", "Power Tower Silence 120/04", "Power Tower Silence 120/12", "Power Tower View VS 1200 S", "Power Tower View V 1200 S", "Power Tower View VS 900 S", "Power Tower View V 900 S", "Power Tower View VS 600", "Power Tower View V 600"],
   "category": "Combined dental compressor and suction unit",

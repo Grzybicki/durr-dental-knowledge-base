@@ -51,7 +51,7 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalDevice", "Product"],
+  "@type": "MedicalDevice",
   "name": "Tyscor (gamme aspiration dentaire)",
   "alternateName": ["Tyscor VS 1 Plus", "Tyscor VSA 1 Plus", "Tyscor V 1 Plus", "Tyscor VS 2", "Tyscor VS 2 Plus", "Tyscor VSA 2", "Tyscor V 2", "Tyscor V 2 Plus", "Tyscor VS 4", "Tyscor VSA 4", "Tyscor V 4"],
   "category": "Dental suction system (wet and dry, single station and centralized)",
