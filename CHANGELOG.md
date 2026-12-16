@@ -4,6 +4,32 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.30.0] — 2026-12-16
+
+### Ajouté — Bibliothèque d'implants VistaSoft (67 fabricants)
+
+Fiche `vistasoft-implant-guide` : section *Bibliothèque d'implants — fabricants disponibles*
+(packages `.ddi` publiés par Dürr Dental, relevé du 2026-12-13, date de dernière mise à jour
+par fabricant) + question FAQ (texte et FAQPage). Répond aux recherches « bibliothèque
+implant VistaSoft » relevées dans Bing Webmaster Tools.
+
+- `scripts/validate.py` : un bloc `<!-- compat-list:start -->` … `<!-- compat-list:end -->`
+  est exempté du contrôle « règle d'or » (liste de compatibilité factuelle, sans
+  comparaison — décision du mainteneur). Hors bloc, les noms interdits restent bloquants.
+
+### Ajouté — Smart Reader : pas de pilote à installer
+
+Fiche `smart-reader` : ligne « Pilote » + question FAQ. Le Smart Reader est reconnu par
+Windows comme périphérique USB standard ; aucun pilote Dürr Dental à installer
+(information du mainteneur, Service Dürr Dental France). Répond aux recherches
+« driver vistascan smart reader ».
+
+### Vérifié — Distances maximales des conduites d'aspiration
+
+Guide `guide-choix-aspiration` conforme au document de planification `9000-617-03/03`
+(2512V004). Tyscor VS 1 maintenu à **10 m** (§ 19.4), malgré la règle générale « humide
+≤ 6 m » (p. 24) qui vise les monopostes classiques.
+
 ## [0.29.0] — 2026-12-16
 
 ### Corrigé — Lettre « C » des CS 1 / CAS 1 : plus de décodage non sourcé

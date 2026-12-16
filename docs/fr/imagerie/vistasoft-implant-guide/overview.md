@@ -41,7 +41,7 @@ source_documents:
     url: "https://www.duerrdental.com/fr/FR/service-clientele/le-centre-de-telechargements/"
     type: "portail documents"
     language: "fr"
-last_factual_review: 2026-09-15
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -165,6 +165,14 @@ elle ne détermine pas la classe MDR propre de VistaSoft Implant & Guide (cf.
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Quels implants sont disponibles dans la bibliothèque VistaSoft ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les implants sont ajoutés par des packages de bibliothèque (fichiers .ddi) publiés par Dürr Dental pour chaque fabricant et importés dans VistaSoft (Configuration, Importer un package d'implant). Au relevé du 2026-12-13, 67 fabricants sont disponibles ; la liste complète avec la date de dernière mise à jour de chaque package figure sur cette fiche."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Quelle est la différence entre VistaSoft Implant et VistaSoft Guide ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -191,7 +199,99 @@ elle ne détermine pas la classe MDR propre de VistaSoft Implant & Guide (cf.
 }
 </script>
 
+## Bibliothèque d'implants — fabricants disponibles
+
+Les implants proposés lors de la planification proviennent de **packages de bibliothèque**
+(fichiers `.ddi`) publiés par Dürr Dental pour chaque fabricant, puis importés dans VistaSoft
+(*Configuration → Importer un package d'implant*). Un package ajoute les modèles du fabricant
+(diamètres, longueurs, formes 3D) ou met à jour ceux déjà présents.
+
+**Relevé du 2026-12-13 : 67 fabricants.** La date indiquée est celle de la dernière version
+du package publiée par Dürr Dental (centre de téléchargement des partenaires Dürr Dental).
+Un implant absent de la liste n'est pas disponible en package : se renseigner auprès du
+service Dürr Dental.
+
+<!-- compat-list:start -->
+| Fabricant | Gammes incluses (si plusieurs packages) | Dernière mise à jour du package |
+|---|---|---|
+| ADVAN | — | 2023-10-19 |
+| Alpha Bio | ARRC, ARRP, ATID, DFI, ICE, NEO, NEO CS, NICE, SPI | 2018-07-20 |
+| Alphatech | — | 2022-01-12 |
+| Anthogyr | — | 2023-05-08 |
+| AON Implants | — | 2025-12-09 |
+| B&B Dental | — | 2024-02-26 |
+| BEGO | — | 2025-03-19 |
+| Bicon | — | 2019-07-09 |
+| BioHorizons | — | 2025-03-19 |
+| Biotech | — | 2024-07-26 |
+| Bredent | — | 2024-03-27 |
+| BTI | — | 2024-06-14 |
+| BTK | BT Klassic, BT Nano, BT Safe Bone, Isy Kone BL, Pterigo | 2018-10-23 |
+| Camlog | — | 2024-01-30 |
+| Champions | — | 2020-02-05 |
+| Cowellmedi | — | 2024-11-26 |
+| Dental Tech | — | 2025-03-19 |
+| Dentaurum | — | 2024-06-12 |
+| Dentsply | Astra Tech (OsseoSpeed, EV, TX, Profile), Ankylos (CX, Plus), FRIALIT, XiVE S | 2017-07-20 |
+| DIO Implants | — | 2019-10-28 |
+| Ditron Dental | — | 2024-09-30 |
+| GlobalD | — | 2022-03-03 |
+| GMI | — | 2023-12-22 |
+| Hiossen | — | 2020-09-03 |
+| IDI | — | 2020-03-18 |
+| IDI Evolution | — | 2022-12-15 |
+| IESS | — | 2022-07-18 |
+| IML | — | 2022-07-05 |
+| Implant Direct | — | 2026-11-09 |
+| Intralock | — | 2023-05-08 |
+| JDental | — | 2026-11-13 |
+| Kalodon | Alphabet Newton | 2022-09-08 |
+| Klockner | — | 2023-01-31 |
+| Leone | — | 2023-05-08 |
+| LOGON | — | 2025-03-19 |
+| MCI-Implants | — | 2025-05-20 |
+| Medentika | — | 2021-09-30 |
+| Medentis | — | 2020-12-04 |
+| Medical Instinct | — | 2021-11-23 |
+| Megagen | — | 2020-09-03 |
+| MIS | C1, MF4, MF7, V3 | 2018-05-08 |
+| Multysystem | — | 2020-08-10 |
+| Myplant | — | 2023-02-13 |
+| Neodent | — | 2025-07-04 |
+| Neoss | ProActive (Straight, Tapered) | 2025-07-10 |
+| Nobel Biocare | — | 2021-03-26 |
+| OCO Biomedical | — | 2025-12-09 |
+| Oktagon | — | 2020-01-17 |
+| Oxy Implant | — | 2024-07-10 |
+| PHIBO | — | 2022-10-11 |
+| Prodent Italia | — | 2026-12-04 |
+| SDS | — | 2022-08-03 |
+| SGS Dental | — | 2024-09-17 |
+| SIC | SICace, SICmax, SICmax onepiece, SICtapered, SICvantage | 2019-07-04 |
+| Southern Implants | — | 2025-07-03 |
+| Sterngold | — | 2024-04-30 |
+| Straumann | — | 2025-07-14 |
+| Sweden & Martina | — | 2023-05-23 |
+| Tag Dental | — | 2022-08-24 |
+| Tatum | Integrity Line | 2024-08-14 |
+| TBR | Baby8, BabyM, Connect, M, Slim 2.5, Z1 Connect, Z1-M, Z1-infinity, infinity | 2018-08-08 |
+| TFI System | — | 2026-01-23 |
+| Thommen Medical | — | 2024-11-26 |
+| Ticare | — | 2022-07-19 |
+| TRI Dental Implants | — | 2024-01-30 |
+| Zeramex | XT | 2022-09-07 |
+| Zimmer Biomet | 3i T3, Advent, CP4 Tapered, Eztetic, FOSS, NanoTite, Osseotite, One Piece, Screw Vent, Spline, Swiss Plus, Tapered Screw Vent, Trabecular Metal | 2018-05-08 |
+<!-- compat-list:end -->
+
+> Liste de **compatibilité factuelle** (packages disponibles), sans comparaison ni
+> recommandation de fabricant. Elle évolue au fil des publications : vérifier la date du
+> relevé.
+
 ## Questions fréquentes
+
+### Quels implants sont disponibles dans la bibliothèque VistaSoft ?
+
+Les implants sont ajoutés par des packages de bibliothèque (fichiers .ddi) publiés par Dürr Dental pour chaque fabricant et importés dans VistaSoft (Configuration, Importer un package d'implant). Au relevé du 2026-12-13, 67 fabricants sont disponibles ; la liste complète avec la date de dernière mise à jour de chaque package figure sur cette fiche.
 
 ### Quelle est la différence entre VistaSoft Implant et VistaSoft Guide ?
 
@@ -243,4 +343,4 @@ planification implantaire compatible CEREC à partir d'appareils Dürr Dental).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*

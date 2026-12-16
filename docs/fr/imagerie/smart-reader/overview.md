@@ -33,7 +33,7 @@ source_documents:
     url: "https://dentistry.co.uk/2023/09/05/plug-into-the-future-vistascan-mini-view-2-0-x-ray-device/"
     type: "presse spécialisée"
     language: "en"
-last_factual_review: 2026-07-19
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -87,6 +87,7 @@ images étant automatiquement rangées dans le bon dossier patient.
 | Plaques compatibles | [VistaScan IQ](/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-iq-ecrans/overview/) (avec puce RFID) |
 | Logiciel cible | [VistaSoft](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/) (toute version supportant le RFID IQ) |
 | Logiciel minimal | **VistaSoft ≥ 3.0.13** |
+| Pilote | **Aucun pilote Dürr Dental à installer** — reconnu par Windows (périphérique USB standard) |
 
 ## Statut réglementaire
 
@@ -159,6 +160,14 @@ la langue souhaitée).
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Faut-il installer un pilote pour le VistaScan Smart Reader ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : aucun pilote spécifique n'est à installer. Le Smart Reader est reconnu par Windows comme périphérique USB standard (pilote intégré au système) ; il suffit de le brancher, puis de l'utiliser depuis VistaSoft (version 3.0.13 ou ultérieure)."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "À quoi sert le VistaScan Smart Reader ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -203,6 +212,10 @@ C'est un lecteur RFID USB qui associe une plaque VistaScan IQ à un patient dans
 
 Lecteur RFID USB, alimentation 5 V DC (max 200 mA, < 1 W), dimensions 90 × 13 × 90 mm, câble USB de 2 m fourni.
 
+### Faut-il installer un pilote pour le VistaScan Smart Reader ?
+
+Non : aucun pilote spécifique n'est à installer. Le Smart Reader est reconnu par Windows comme périphérique USB standard (pilote intégré au système) ; il suffit de le brancher, puis de l'utiliser depuis VistaSoft (version 3.0.13 ou ultérieure).
+
 ### Quelles plaques sont compatibles avec le Smart Reader ?
 
 Uniquement les écrans VistaScan IQ équipés de la puce RFID. Les écrans VistaScan Plus de l'ancienne génération (sans RFID) ne fonctionnent pas avec le Smart Reader.
@@ -246,4 +259,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*

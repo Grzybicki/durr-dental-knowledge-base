@@ -245,10 +245,21 @@ def get_line_number(content: str, offset: int) -> int:
 # Règles de validation
 # ------------------------------------------------------------------
 
+# Bloc de compatibilité factuelle (liste des fabricants d'implants de la
+# bibliothèque VistaSoft) : les noms de fabricants y figurent comme simples
+# packages disponibles, sans comparaison. Décision du mainteneur 2026-12-16.
+COMPAT_BLOCK_RE = re.compile(
+    r"<!-- compat-list:start -->.*?<!-- compat-list:end -->", re.DOTALL
+)
+
+
 def check_competitor_names(report: Report, path: Path, body: str) -> None:
     """Règle d'or Dürr : aucun nom de concurrent."""
+    exempt = [(b.start(), b.end()) for b in COMPAT_BLOCK_RE.finditer(body)]
     for pattern in BANNED_COMPETITOR_NAMES:
         for m in re.finditer(pattern, body, re.IGNORECASE):
+            if any(a <= m.start() < b for a, b in exempt):
+                continue
             # Tolérance : si le match apparaît dans une ligne qui contient
             # un contexte technique whitelisté, on rétrograde en WARN.
             line_start = body.rfind("\n", 0, m.start()) + 1
