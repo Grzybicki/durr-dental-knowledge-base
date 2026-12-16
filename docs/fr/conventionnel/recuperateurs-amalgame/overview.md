@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Récupérateurs d'amalgame Dürr Dental — CA 1, CA 2, CA 4, Sepamatic CS 1"
-description: "Récupérateurs d'amalgame Dürr Dental conformes aux exigences environnementales européennes. Modèles CA 1, CA 2, CA 4 et Combi-Sepamatic CS 1 / CAS 1. Pour intégration avec systèmes d'aspiration humide."
+description: "Récupérateurs d'amalgame Dürr Dental conformes aux exigences environnementales européennes. Modèles CA 1, CA 2, CA 4, CS 1 Combi-Sepamatic et CAS 1 Combi-séparateur. Aspiration humide ou sèche selon le modèle (CS 1 et CAS 1 : aspiration sèche, au fauteuil). Dispositifs médicaux de classe I."
 keywords: ["récupérateur amalgame", "Dürr Dental", "CA 1", "CA 2", "CA 4", "Sepamatic", "CAS 1", "séparateur amalgame", "directive EU récupération mercure dentaire"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/recuperateurs-amalgame/overview/
@@ -34,7 +34,7 @@ source_documents:
     type: "factsheet officielle Dürr Dental France"
     language: "fr"
     note: "Source des caractéristiques techniques complètes (dimensions, dB(A), taux de récupération, agrément DIBT)"
-last_factual_review: 2026-07-22
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -79,14 +79,16 @@ réglementaires.
 
 ## Modèles de la gamme
 
-> **Décodage des noms Dürr Dental (aspiration / séparation)** — les lettres
-> composent la fonction de l'appareil : **V** = *Vacuum* (génération de vide /
-> aspiration) · **S** = *Séparation* air/eau · **A** = récupération
-> d'**Amalgame** · **C** = *Centrifugation*. Ainsi : **VS** = vide + séparation
-> (ex. VS 300 S) ; **VSA** = vide + séparation + amalgame (ex. VSA 300 S) ;
-> **CS** = centrifugation + séparation, **sans amalgame** (CS 1) ; **CAS** =
-> centrifugation + amalgame + séparation (CAS 1) ; **CA** = centrifugation +
-> amalgame (CA 1 / CA 2 / CA 4).
+> **Lecture des noms Dürr Dental (aspiration / séparation)** — dans les noms
+> d'aspirations, **V** = *Vacuum* (génération de vide / aspiration) ·
+> **S** = *Séparation* air/eau · **A** = récupération d'**Amalgame** : **VS** =
+> vide + séparation (ex. VS 300 S) ; **VSA** = vide + séparation + amalgame
+> (ex. VSA 300 S). Les appareils montés au fauteuil portent les noms officiels
+> **CS 1 Combi-Sepamatic** (séparation air/eau seule par **rotor de séparation**
+> centrifuge, **sans amalgame**) et **CAS 1 Combi-séparateur** (séparation
+> air/eau + récupération d'amalgame par **centrifugeuse**). Dürr Dental ne
+> publie pas de décodage lettre par lettre du **C** (CS 1, CAS 1, CA 1 / CA 2 /
+> CA 4).
 
 > **Appairage aspiration sèche / humide** : les aspirations **sèches** (« V » :
 > V 300, V 600, Tyscor V…) s'associent à un **CS 1**, un **CAS 1** ou un
@@ -246,6 +248,16 @@ selon le règlement **MDR EU 2017/745**, conformes au
 règlement (UE) 2017/852 sur le mercure. Ils bénéficient par ailleurs de
 l'agrément technique allemand **DIBt Z-64.1**.
 
+Le **CS 1 Combi-Sepamatic** figure lui aussi en **classe I** dans la déclaration
+de conformité UE « Separators » de Dürr Dental SE (D.No 5063610, rév. D,
+2026-09-29, catégorie MDA 0311).
+
+> **Récupérateur seul ou système VSA ?** Un récupérateur d'amalgame installé
+> seul (CA 1, CA 2, CA 4, CAS 1) ou un CS 1 est un dispositif de **classe I**.
+> Les **systèmes VSA** (aspiration + séparation + récupération d'amalgame en un
+> seul ensemble) sont, eux, des dispositifs de **classe IIa** (CE 0297) — voir
+> la [fiche Systèmes VSA](/durr-dental-knowledge-base/docs/fr/conventionnel/vsa/overview/).
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -358,6 +370,9 @@ Dürr Dental France 2026, tarifs non repris).
 | Page composants d'intégration | <https://www.duerrdental.com/en/products/suction/system-integration/components/> |
 | Page hub aspiration | <https://www.duerrdental.com/en/products/suction/> |
 | Règlement (UE) 2017/852 sur le mercure | <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852> |
+| Notice de montage et d'utilisation CS 1 Combi-Sepamatic (FR) `7117100094L03` | <https://qr.duerrdental.com/7117100094> |
+| Notice de montage et d'utilisation CAS 1 Combi-séparateur (FR) | `7117100018L30` (centre de téléchargement Dürr Dental) |
+| Déclaration de conformité UE « Separators » (CS 1, classe I) | D.No 5063610 rév. D, Dürr Dental SE, 2026-09-29 |
 
 ## Pour aller plus loin
 
@@ -372,4 +387,4 @@ Dürr Dental France 2026, tarifs non repris).
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental et la réglementation européenne. Mainteneur : salarié de Dürr Dental
 France (CDI déclaré) — initiative personnelle, non officielle. Dernière revue
-factuelle : 2026-07-22. Licence : CC-BY 4.0.*
+factuelle : 2026-12-16. Licence : CC-BY 4.0.*

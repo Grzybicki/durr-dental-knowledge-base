@@ -31,7 +31,7 @@ source_documents:
     url: "https://www.duerrdental.com/en/products/suction/"
     type: "page produit"
     language: "en"
-last_factual_review: 2026-11-02
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -67,14 +67,15 @@ l'installation en nouvelle pose comme en modernisation, et **augmentent la
 rentabilité** de l'aspiration centralisée par rapport aux séparateurs
 intégrés aux fauteuils.
 
-## Décodage du nom (V·S·A·C)
+## Décodage du nom (V·S·A)
 
-> Les noms Dürr Dental composent la **fonction** de l'appareil : **V** =
-> *Vacuum* (vide / aspiration) · **S** = *Séparation* air/eau · **A** =
-> récupération d'**Amalgame** · **C** = *Centrifugation*.
-> Donc **VS** = vide + séparation ; **VSA** = vide + séparation + amalgame ;
-> **CA** = centrifugation + amalgame (récupérateur) ; **CAS** = centrifugation
-> + amalgame + séparation ; **CS** = centrifugation + séparation (sans amalgame).
+> Les noms d'aspirations Dürr Dental composent la **fonction** de l'appareil :
+> **V** = *Vacuum* (vide / aspiration) · **S** = *Séparation* air/eau ·
+> **A** = récupération d'**Amalgame**. Donc **VS** = vide + séparation ;
+> **VSA** = vide + séparation + amalgame. Les appareils de fauteuil portent les
+> noms officiels **CS 1 Combi-Sepamatic** et **CAS 1 Combi-séparateur** ; Dürr
+> Dental ne publie pas de décodage lettre par lettre du **C** — voir la
+> [fiche récupérateurs d'amalgame](/durr-dental-knowledge-base/docs/fr/conventionnel/recuperateurs-amalgame/overview/).
 
 ## Monobloc intégré ou configuration packagée
 
@@ -165,6 +166,10 @@ Les systèmes VSA sont des **dispositifs médicaux de classe IIa** selon le
 règlement **MDR EU 2017/745** — marquage **CE 0297**. Le module de
 récupération d'amalgame satisfait à la norme **ISO 11143:2008** et au
 **Règlement (UE) 2017/852** sur le mercure.
+
+À ne pas confondre avec un **récupérateur d'amalgame installé seul** (CA 1,
+CA 2, CA 4, CAS 1) ou un **CS 1**, qui sont des dispositifs de **classe I**
+(auto-déclaration MDR) : la classe **IIa** s'applique à l'ensemble VSA.
 
 <script type="application/ld+json">
 {
@@ -301,4 +306,4 @@ anti-retour**, une solution de **120 ml d'Orotol Expert cleaner**, la **fiche pr
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*

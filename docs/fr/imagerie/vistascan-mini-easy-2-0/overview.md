@@ -26,7 +26,7 @@ source_documents:
     type: "notice d'utilisation"
     language: "fr"
     note: "Version 2410V006. Chapitre 11 « Nettoyage et désinfection » (p. 34-36). Récupérable via le Centre de téléchargements Dürr Dental France."
-last_factual_review: 2026-11-26
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -57,6 +57,16 @@ Dürr Dental, successeur du Mini Easy. Il scanne **tous les formats intraoraux**
 (tailles 0 à 4) et intègre la **technologie PCS** (Plate Carrier Scanning) pour
 une détection fiable des lésions carieuses **D1** et des structures osseuses
 fines.
+
+## Statut réglementaire
+
+Le **VistaScan Mini Easy 2.0** est, en tant que **scanner** (lecteur de
+plaques au phosphore sans fonction de mesure), un **dispositif médical de
+classe I** — **auto-déclaration** MDR EU 2017/745, **sans** organisme notifié.
+Les **écrans à mémoire VistaScan IQ** utilisés sont, eux, des dispositifs de
+classe **IIa** (NB DQS 0297) — voir la
+[fiche écrans VistaScan IQ](/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-iq-ecrans/overview/)
+et la [matrice des certificats](/durr-dental-knowledge-base/sources/certificates/).
 
 ## Caractéristiques principales
 
@@ -127,6 +137,14 @@ D'après la page produit officielle Dürr Dental :
     },
     {
       "@type": "Question",
+      "name": "Quelle est la classe réglementaire du VistaScan Mini Easy 2.0 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié) ; les écrans à mémoire IQ associés sont de classe IIa."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Comment nettoyer et désinfecter le VistaScan Mini Easy 2.0 ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -183,6 +201,10 @@ Les plaques VistaScan Image Plates IQ (avec RFID et code QR).
 ### Pour quel cabinet le Mini Easy 2.0 est-il adapté ?
 
 Pour une utilisation chairside (au fauteuil), tout en couvrant l'ensemble des formats intra-oraux 0 à 4.
+
+### Quelle est la classe réglementaire du VistaScan Mini Easy 2.0 ?
+
+En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié) ; les écrans à mémoire IQ associés sont de classe IIa.
 
 ### Comment nettoyer et désinfecter le VistaScan Mini Easy 2.0 ?
 
@@ -253,4 +275,4 @@ repositionnement reproductible.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*

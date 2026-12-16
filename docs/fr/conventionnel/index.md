@@ -4,7 +4,7 @@ title: "Conventionnel Dürr Dental — Index"
 description: "Catalogue de la ligne conventionnel Dürr Dental : compresseurs dentaires Tyscor et systèmes d'aspiration centralisés Tyscor."
 lang: fr
 permalink: /docs/fr/conventionnel/
-last_factual_review: 2026-07-22
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -47,7 +47,7 @@ Documentation publique de la ligne **conventionnel** Dürr Dental :
 | Gamme | Description | Fiche |
 |---|---|---|
 | **[Tyscor — aspiration centralisée](/durr-dental-knowledge-base/docs/fr/conventionnel/tyscor-aspiration/overview/)** | Gamme premium aspiration humide (VS/VSA) et sèche (V), à poste unique ou centralisée (1/2/4 praticiens). Technologie radiale, jusqu'à 75 % d'économies d'énergie. | DM IIa MDR |
-| **[Récupérateurs d'amalgame](/durr-dental-knowledge-base/docs/fr/conventionnel/recuperateurs-amalgame/overview/)** | CA 1 / CA 2 / CA 4 (récupération par centrifugation) + CS 1 (séparation seule) / CAS 1 (séparation + amalgame). Décodeur V/S/A/C. Conformité Règlement UE 2017/852 mercure. | DM IIa MDR |
+| **[Récupérateurs d'amalgame](/durr-dental-knowledge-base/docs/fr/conventionnel/recuperateurs-amalgame/overview/)** | CA 1 / CA 2 / CA 4 + CS 1 Combi-Sepamatic (séparation seule) / CAS 1 Combi-séparateur (séparation + amalgame). Décodeur V/S/A. Conformité Règlement UE 2017/852 mercure. | DM I MDR (système VSA complet : IIa) |
 | **[Systèmes VSA](/durr-dental-knowledge-base/docs/fr/conventionnel/vsa/overview/)** | Aspiration + séparation + amalgame : VSA 300 S (monobloc intégré) et VSA 600/900/1200 + Tyscor VSA (packages VS + récupérateur CA + support Plug & Play). Jusqu'à 6 fauteuils. | DM IIa MDR |
 | **[Aspiration chirurgicale VC 65](/durr-dental-knowledge-base/docs/fr/conventionnel/aspiration-chirurgicale/overview/)** | Unité dédiée aux interventions chirurgicales (chirurgie buccale, implantologie) — pompe à pistons silencieuse. Salle de chirurgie uniquement. | DM IIa MDR |
 | **[Aspiration chirurgicale VC 45](/durr-dental-knowledge-base/docs/fr/conventionnel/aspiration-chirurgicale-vc-45/overview/)** | Unité chirurgicale (implantologie), pompe à membrane — modèle précédant le VC 65. Consommables usage unique (pas d'Orotol). | DM |

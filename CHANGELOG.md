@@ -4,6 +4,48 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.29.0] — 2026-12-16
+
+### Corrigé — Lettre « C » des CS 1 / CAS 1 : plus de décodage non sourcé
+
+**Revient sur la décision d'octobre** (« Lettre C = Centrifugation confirmée par le
+mainteneur », section *Faux positifs écartés* plus bas) après vérification des documents
+officiels consultés : notice CS 1 `7117100094L03` (« CS 1 Combi-Sepamatic »), notice CAS 1
+`7117100018L30` (« Combi-séparateur CAS 1 »), plan de maintenance CS 1 et brochure
+Systèmes de séparation FR. Aucun de ces documents ne décode la lettre C ; les noms
+officiels sont « Combi-… ». Le décodage « C = Centrifugation » est donc retiré.
+
+- Fiches `recuperateurs-amalgame` et `vsa` : décodeur ramené à V·S·A ; CS 1 et CAS 1
+  présentés sous leurs noms officiels, avec mention explicite qu'aucun décodage du C n'est
+  publié. Les principes physiques restent décrits d'après les notices : rotor de séparation
+  centrifuge (CS 1), centrifugeuse de récupération d'amalgame (CAS 1).
+- `recuperateurs-amalgame` : description corrigée (le CAS 1 n'est pas un « Combi-Sepamatic » ;
+  CS 1 / CAS 1 = aspiration **sèche**, pas humide) ; notices CS 1 / CAS 1 ajoutées aux sources.
+
+### Corrigé — Classe DM : récupérateur seul (I) ≠ système VSA (IIa)
+
+- `conventionnel/index` : la ligne récupérateurs d'amalgame affichait « DM IIa » alors que la
+  fiche (et `sources/certificates.md`) indiquent **classe I** → « DM I MDR (système VSA
+  complet : IIa) ».
+- Fiches `recuperateurs-amalgame` et `vsa` : encadré explicite « récupérateur seul / CS 1 =
+  classe I, système VSA = IIa ». CS 1 en classe I confirmé par la DoC UE « Separators »
+  (D.No 5063610 rév. D, 2026-09-29, MDA 0311).
+
+### Ajouté
+
+- Fiche `vistascan-mini-easy-2-0` : section *Statut réglementaire* (scanner = classe I,
+  auto-déclaration ; écrans IQ = IIa) + question FAQ (texte et FAQPage), comme Mini View 2.0.
+- Pied de page : liens vers `llms.txt` et `llms-full.txt`.
+
+- Accueil : une seule date (l'en-tête indiquait 2026-11-02, le bas de page 2026-11-26) →
+  2026-12-16 aux deux endroits.
+- `sources/certificates.md` : DoC « Separators » (CS 1) ajoutée à la ligne récupérateurs.
+
+### Faux positifs écartés du test IA de décembre
+
+YAML brut sur l'accueil et JSON-LD WebSite/Person absent : déjà présents et valides dans le
+HTML servi (voir 0.21.x).
+
 ## [0.28.0] — 2026-11-26
 
 ### Ajouté — Guide « Arrêt prolongé du cabinet » (hygiène-chimie)

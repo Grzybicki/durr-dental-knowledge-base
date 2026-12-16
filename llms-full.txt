@@ -3174,14 +3174,16 @@ réglementaires.
 
 ## Modèles de la gamme
 
-> **Décodage des noms Dürr Dental (aspiration / séparation)** — les lettres
-> composent la fonction de l'appareil : **V** = *Vacuum* (génération de vide /
-> aspiration) · **S** = *Séparation* air/eau · **A** = récupération
-> d'**Amalgame** · **C** = *Centrifugation*. Ainsi : **VS** = vide + séparation
-> (ex. VS 300 S) ; **VSA** = vide + séparation + amalgame (ex. VSA 300 S) ;
-> **CS** = centrifugation + séparation, **sans amalgame** (CS 1) ; **CAS** =
-> centrifugation + amalgame + séparation (CAS 1) ; **CA** = centrifugation +
-> amalgame (CA 1 / CA 2 / CA 4).
+> **Lecture des noms Dürr Dental (aspiration / séparation)** — dans les noms
+> d'aspirations, **V** = *Vacuum* (génération de vide / aspiration) ·
+> **S** = *Séparation* air/eau · **A** = récupération d'**Amalgame** : **VS** =
+> vide + séparation (ex. VS 300 S) ; **VSA** = vide + séparation + amalgame
+> (ex. VSA 300 S). Les appareils montés au fauteuil portent les noms officiels
+> **CS 1 Combi-Sepamatic** (séparation air/eau seule par **rotor de séparation**
+> centrifuge, **sans amalgame**) et **CAS 1 Combi-séparateur** (séparation
+> air/eau + récupération d'amalgame par **centrifugeuse**). Dürr Dental ne
+> publie pas de décodage lettre par lettre du **C** (CS 1, CAS 1, CA 1 / CA 2 /
+> CA 4).
 
 > **Appairage aspiration sèche / humide** : les aspirations **sèches** (« V » :
 > V 300, V 600, Tyscor V…) s'associent à un **CS 1**, un **CAS 1** ou un
@@ -3341,6 +3343,16 @@ selon le règlement **MDR EU 2017/745**, conformes au
 règlement (UE) 2017/852 sur le mercure. Ils bénéficient par ailleurs de
 l'agrément technique allemand **DIBt Z-64.1**.
 
+Le **CS 1 Combi-Sepamatic** figure lui aussi en **classe I** dans la déclaration
+de conformité UE « Separators » de Dürr Dental SE (D.No 5063610, rév. D,
+2026-09-29, catégorie MDA 0311).
+
+> **Récupérateur seul ou système VSA ?** Un récupérateur d'amalgame installé
+> seul (CA 1, CA 2, CA 4, CAS 1) ou un CS 1 est un dispositif de **classe I**.
+> Les **systèmes VSA** (aspiration + séparation + récupération d'amalgame en un
+> seul ensemble) sont, eux, des dispositifs de **classe IIa** (CE 0297) — voir
+> la [fiche Systèmes VSA](../vsa/overview/).
+
 ## Firmware
 
 Dernières versions connues (référence mai 2026) : CA 4 **V2.13.1** (janvier 2025), CAS 1 **V2.3.7** (2021), VSA 300 S **V2.13.1** (2024).
@@ -3404,6 +3416,9 @@ Dürr Dental France 2026, tarifs non repris).
 | Page composants d'intégration | <https://www.duerrdental.com/en/products/suction/system-integration/components/> |
 | Page hub aspiration | <https://www.duerrdental.com/en/products/suction/> |
 | Règlement (UE) 2017/852 sur le mercure | <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852> |
+| Notice de montage et d'utilisation CS 1 Combi-Sepamatic (FR) `7117100094L03` | <https://qr.duerrdental.com/7117100094> |
+| Notice de montage et d'utilisation CAS 1 Combi-séparateur (FR) | `7117100018L30` (centre de téléchargement Dürr Dental) |
+| Déclaration de conformité UE « Separators » (CS 1, classe I) | D.No 5063610 rév. D, Dürr Dental SE, 2026-09-29 |
 
 ## Pour aller plus loin
 
@@ -3418,7 +3433,7 @@ Dürr Dental France 2026, tarifs non repris).
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental et la réglementation européenne. Mainteneur : salarié de Dürr Dental
 France (CDI déclaré) — initiative personnelle, non officielle. Dernière revue
-factuelle : 2026-07-22. Licence : CC-BY 4.0.*
+factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 ================================================================================
 # Silver Airline — Compresseurs dentaires Dürr Dental (Primo, Duo, Trio, Quattro, Tandem)
@@ -5556,14 +5571,15 @@ l'installation en nouvelle pose comme en modernisation, et **augmentent la
 rentabilité** de l'aspiration centralisée par rapport aux séparateurs
 intégrés aux fauteuils.
 
-## Décodage du nom (V·S·A·C)
+## Décodage du nom (V·S·A)
 
-> Les noms Dürr Dental composent la **fonction** de l'appareil : **V** =
-> *Vacuum* (vide / aspiration) · **S** = *Séparation* air/eau · **A** =
-> récupération d'**Amalgame** · **C** = *Centrifugation*.
-> Donc **VS** = vide + séparation ; **VSA** = vide + séparation + amalgame ;
-> **CA** = centrifugation + amalgame (récupérateur) ; **CAS** = centrifugation
-> + amalgame + séparation ; **CS** = centrifugation + séparation (sans amalgame).
+> Les noms d'aspirations Dürr Dental composent la **fonction** de l'appareil :
+> **V** = *Vacuum* (vide / aspiration) · **S** = *Séparation* air/eau ·
+> **A** = récupération d'**Amalgame**. Donc **VS** = vide + séparation ;
+> **VSA** = vide + séparation + amalgame. Les appareils de fauteuil portent les
+> noms officiels **CS 1 Combi-Sepamatic** et **CAS 1 Combi-séparateur** ; Dürr
+> Dental ne publie pas de décodage lettre par lettre du **C** — voir la
+> [fiche récupérateurs d'amalgame](../recuperateurs-amalgame/overview/).
 
 ## Monobloc intégré ou configuration packagée
 
@@ -5655,6 +5671,10 @@ règlement **MDR EU 2017/745** — marquage **CE 0297**. Le module de
 récupération d'amalgame satisfait à la norme **ISO 11143:2008** et au
 **Règlement (UE) 2017/852** sur le mercure.
 
+À ne pas confondre avec un **récupérateur d'amalgame installé seul** (CA 1,
+CA 2, CA 4, CAS 1) ou un **CS 1**, qui sont des dispositifs de **classe I**
+(auto-déclaration MDR) : la classe **IIa** s'applique à l'ensemble VSA.
+
 ## Questions fréquentes
 
 ### Que signifie VSA chez Dürr Dental ?
@@ -5741,7 +5761,7 @@ anti-retour**, une solution de **120 ml d'Orotol Expert cleaner**, la **fiche pr
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 ================================================================================
 # Dürr Dental SE — Présentation de l'entreprise et histoire
@@ -13789,6 +13809,16 @@ Dürr Dental, successeur du Mini Easy. Il scanne **tous les formats intraoraux**
 une détection fiable des lésions carieuses **D1** et des structures osseuses
 fines.
 
+## Statut réglementaire
+
+Le **VistaScan Mini Easy 2.0** est, en tant que **scanner** (lecteur de
+plaques au phosphore sans fonction de mesure), un **dispositif médical de
+classe I** — **auto-déclaration** MDR EU 2017/745, **sans** organisme notifié.
+Les **écrans à mémoire VistaScan IQ** utilisés sont, eux, des dispositifs de
+classe **IIa** (NB DQS 0297) — voir la
+[fiche écrans VistaScan IQ](../vistascan-iq-ecrans/overview/)
+et la [matrice des certificats](../../../../sources/certificates/).
+
 ## Caractéristiques principales
 
 | Paramètre | Valeur |
@@ -13866,6 +13896,10 @@ Les plaques VistaScan Image Plates IQ (avec RFID et code QR).
 
 Pour une utilisation chairside (au fauteuil), tout en couvrant l'ensemble des formats intra-oraux 0 à 4.
 
+### Quelle est la classe réglementaire du VistaScan Mini Easy 2.0 ?
+
+En tant que scanner, il est dispositif médical de classe I (auto-déclaration MDR, sans organisme notifié) ; les écrans à mémoire IQ associés sont de classe IIa.
+
 ### Comment nettoyer et désinfecter le VistaScan Mini Easy 2.0 ?
 
 Selon la notice (2144100118L03, chapitre 11) : surface avec FD 322, FD 333, FD 350 ou FD 366 sensitive, sans pulvériser sur l'appareil ; insert d'introduction par essuyage ou immersion dans ID 212 ou ID 213, jamais en désinfecteur thermique ni en stérilisateur ; sachet de protection contre la lumière à usage unique, désinfecté avant la mise en bouche et avant de retirer l'écran ; écrans à mémoire nettoyés à sec ou avec la lingette dédiée, jamais désinfectés ni stérilisés.
@@ -13935,7 +13969,7 @@ repositionnement reproductible.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan Mini View 2.0 — Scanner de plaques au phosphore avec écran (chairside)

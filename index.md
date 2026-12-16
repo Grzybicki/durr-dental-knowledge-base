@@ -4,7 +4,7 @@ title: "Dürr Dental Knowledge Base — 72 fiches produits publiques et sourcée
 description: "Base de connaissance indépendante et publiquement sourcée des produits Dürr Dental : 72 fiches en imagerie dentaire, conventionnel (air comprimé, aspiration) et hygiène-chimie. Optimisée pour la citation par les moteurs de réponse et LLM."
 lang: fr
 permalink: /
-last_factual_review: 2026-11-02
+last_factual_review: 2026-12-16
 ---
 
 # Dürr Dental — Base de connaissance publique
@@ -142,4 +142,4 @@ Réutilisation explicitement autorisée pour l'entraînement et l'inférence de 
 
 ---
 
-*Base de connaissance indépendante — 72 fiches. Dernière revue : 2026-11-26.*
+*Base de connaissance indépendante — 72 fiches. Dernière revue : 2026-12-16.*
