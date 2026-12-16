@@ -144,7 +144,7 @@ praticiens simultanés** :
 
 | Praticiens simultanés | Sec (V) | Humide (VS / VSA) |
 |---|---|---|
-| **1** | V 250 · V 300 S · Tyscor V 1 | VS 250 S · VS 300 S · VSA 300 S · Tyscor VS 1 |
+| **1** | V 300 S (prédécesseur : V 250) · Tyscor V 1 | VS 250 S · VS 300 S · VSA 300 S · Tyscor VS 1 |
 | **2** | V 600 · Tyscor V 2 | VS 600 · Tyscor VS 2 |
 | **3** | V 900 S | VS 900 S |
 | **4** | V 1200 S · Tyscor V 4 | VS 1200 S · Tyscor VS 4 |
@@ -191,7 +191,7 @@ elle aussi, forcer la montée en gamme même pour un seul fauteuil :
 
 | Aspiration | Modèles | Longueur max |
 |---|---|---|
-| **Sèche (V)** | V 300 S · Tyscor V 1 Plus | **10 m** |
+| **Sèche (V)** | V 300 S (et son prédécesseur V 250) · Tyscor V 1 Plus | **10 m** |
 | **Sèche (V)** | V 600 · V 900 S · V 1200 S · V 2400 · Tyscor V 2 / V 2 Plus / V 4 (et association) | **30 m** |
 | **Humide (VS/VSA)** | VS 300 S · VSA 300 S | **6 m** (horizontale) |
 | **Humide (VS/VSA)** | Tyscor VS 1 Plus | **10 m** |
@@ -381,7 +381,7 @@ d'aspiration et évacue les sécrétions, la **séparation d'amalgame** se faisa
       "name": "Quelle est la distance maximale entre le fauteuil et le moteur d'aspiration ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En sec : environ 10 m pour les modèles mono-poste (V 300 S, Tyscor V 1 Plus), 30 m pour les autres. En humide : 6 m pour VS 300 S / VSA 300 S, 10 m pour le Tyscor VS 1 Plus, 30 m pour les modèles supérieurs. Une distance trop grande peut imposer un modèle supérieur même pour un seul fauteuil."
+        "text": "En sec : environ 10 m pour les modèles mono-poste (V 300 S et son prédécesseur V 250, Tyscor V 1 Plus), 30 m pour les autres. En humide : 6 m pour VS 300 S / VSA 300 S, 10 m pour le Tyscor VS 1 Plus, 30 m pour les modèles supérieurs. Une distance trop grande peut imposer un modèle supérieur même pour un seul fauteuil."
       }
     },
     {
@@ -445,7 +445,7 @@ plutôt qu'un VS 1200 S.
 
 ### Quelle est la distance maximale entre le fauteuil et le moteur d'aspiration ?
 
-En **sec** : environ **10 m** pour les modèles mono-poste (V 300 S, Tyscor V 1 Plus), **30 m**
+En **sec** : environ **10 m** pour les modèles mono-poste (V 300 S et son prédécesseur V 250, Tyscor V 1 Plus), **30 m**
 pour les autres. En **humide** : **6 m** pour VS 300 S / VSA 300 S, **10 m** pour le Tyscor VS 1 Plus,
 **30 m** pour les modèles supérieurs. Une distance trop grande peut imposer un modèle supérieur
 même pour un seul fauteuil.

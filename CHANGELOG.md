@@ -4,6 +4,15 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.30.3] — 2026-12-16
+
+### Corrigé — V 250 = prédécesseur du V 300 S
+
+Le V 250 était présenté comme modèle d'entrée de gamme actuel : c'est le **prédécesseur du
+V 300 S** (information du mainteneur). Fiches `tyscor-aspiration`, `guide-choix-aspiration`,
+index conventionnel ; tableau des longueurs de conduite (`vsa`, `power-tower`, `durrconnect`,
+`accessoires-aspiration`, guide) : V 250 rattaché à la ligne V 300 S (10 m).
+
 ## [0.30.2] — 2026-12-16
 
 ### Corrigé — Longueurs maximales de conduite d'aspiration, harmonisées sur toutes les fiches

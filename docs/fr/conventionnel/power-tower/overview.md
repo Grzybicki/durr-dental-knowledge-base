@@ -147,7 +147,7 @@ Pour la tuyauterie, une Power Tower suit les **mêmes règles que le moteur d'as
 
 | Aspiration | Modèles | Longueur max |
 |---|---|---|
-| **Sèche (V)** | V 300 S · Tyscor V 1 Plus | **10 m** |
+| **Sèche (V)** | V 300 S (et son prédécesseur V 250) · Tyscor V 1 Plus | **10 m** |
 | **Sèche (V)** | V 600 · V 900 S · V 1200 S · V 2400 · Tyscor V 2 / V 2 Plus / V 4 (et association) | **30 m** |
 | **Humide (VS/VSA)** | VS 300 S · VSA 300 S | **6 m** (horizontale) |
 | **Humide (VS/VSA)** | Tyscor VS 1 Plus | **10 m** |

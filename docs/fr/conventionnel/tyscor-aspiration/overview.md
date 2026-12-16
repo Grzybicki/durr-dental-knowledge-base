@@ -165,8 +165,8 @@ Selon la page produit officielle :
 | **Tyscor VS 1 Plus** | Aspiration humide premium | Technologie radiale, 230 V (1~), Plug & Play, économies jusqu'à 75 % |
 | **Tyscor VSA 1 Plus** | Aspiration humide + amalgame | Idem avec amalgame intégré |
 | **Tyscor V 1 Plus** | Aspiration sèche premium | Pour cabinets en aspiration sèche, 230 V, **mise à niveau possible à Tyscor V 2 via clé de licence** (ref `7182100012`) |
-| **V 250** | Aspiration sèche | Modèle d'entrée de gamme à poste unique (1 praticien) |
-| **V 300 S** | Aspiration sèche | Modèle suivant, jusqu'à 700 l/min en passage libre, 1 praticien |
+| **V 300 S** | Aspiration sèche | Modèle d'entrée de gamme à poste unique, jusqu'à 700 l/min en passage libre, 1 praticien |
+| **V 250** | Aspiration sèche | **Prédécesseur du V 300 S** (ancienne génération), poste unique (1 praticien) |
 
 ## Modèles mobiles (Variosuc)
 
@@ -350,7 +350,7 @@ Bénéfices clés :
 
 | Modèle | Type | Capacité (postes / praticiens) | Tension |
 |---|---|---|---|
-| **V 250** | Sèche poste unique | 1 poste / 1 praticien | 230 V (1~) |
+| **V 250** | Sèche poste unique — **prédécesseur du V 300 S** | 1 poste / 1 praticien | 230 V (1~) |
 | **V 300 S** | Sèche poste unique | 1 praticien, 700 l/min passage libre | 230 V (1~) |
 | **Tyscor V 1 Plus** | Sèche centralisée premium | Jusqu'à 2 postes / 1 praticien simultané, **mise à niveau V 2 via licence** | 230 V (1~) |
 | **V 600** | Sèche centralisée | Jusqu'à 3 postes / 2 praticiens simultanés, 1500 l/min | 230 V ou 400 V (3~) |
