@@ -42,7 +42,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "Support de tuyaux Comfort",
   "description": "Le support de tuyaux Comfort de Dürr Dental est un support modulaire et personnalisable d'aspiration au fauteuil. Conçu pour accueillir 5 à 6 composants (grand/petit tuyau, seringue air-eau, caméra intra-orale, entonnoir, filtre). Commande sélective à vide, raccords pivotants, fixation murale ou sous plan de travail.",
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/support-tuyaux-comfort/overview/",

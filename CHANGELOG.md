@@ -4,6 +4,20 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.2] — 2026-12-16
+
+### Corrigé — Données structurées bloquant les résultats enrichis Google
+
+Google exige un prix, des avis ou une note pour tout élément `Product` (erreur « Extraits de
+produits » dans Search Console) ; la base ne publie ni prix ni note et n'en inventera pas.
+- `Product` retiré des types composés : 36 fiches `MedicalDevice`, 11 `SoftwareApplication`,
+  1 `MobileApplication`.
+- 8 fiches en `Product` seul (accessoires, DürrConnect, filtres HEPA/ULPA, support de tuyaux,
+  désinfection des mains, Connect Box, Smart Reader) : `@type: Thing` +
+  `additionalType: https://schema.org/Product` (nature de produit conservée pour les LLM).
+- VistaPano S 2.0 et VistaVox S : le renvoi `isRelatedTo` vers VistaSoft n'est plus un
+  `SoftwareApplication` incomplet mais un lien vers la fiche VistaSoft 4.0.
+
 ## [0.31.1] — 2026-12-16
 
 ### Corrigé — Données structurées vidéo (VistaPano S 2.0)

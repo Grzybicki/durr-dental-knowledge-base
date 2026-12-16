@@ -49,7 +49,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "Filtres HEPA H14 et ULPA U16 — Compresseurs Dürr Dental",
   "category": "Bacteriological filter for dental compressed air",
   "description": "Filtres bactériologiques ULPA U16 (selon EN 1822-1:2019-10) et ISO 65U (selon ISO 29463-3:2018) pour les compresseurs dentaires Dürr Dental — niveau de filtration supérieur aux HEPA H14 standards, conforme aux exigences d'air médical dentaire (ISO 22052).",

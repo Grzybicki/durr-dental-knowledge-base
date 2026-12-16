@@ -45,7 +45,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "Accessoires d'aspiration Dürr Dental",
   "description": "Accessoires complémentaires aux systèmes d'aspiration Dürr Dental : canule universelle III, supports de tuyaux, composants gros et petit tuyau, vannes de sélection crachoir/poste, kits d'installation aspiration à sec.",
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/accessoires-aspiration/overview/",

@@ -40,7 +40,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "DürrConnect",
   "description": "DürrConnect est le système Dürr Dental d'intégration et de raccordement des composants d'aspiration dentaire. Plus de 120 éléments de raccordement (version standard) ou 160 (spéciale). Compatible avec toute la gamme aspiration.",
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/durrconnect/overview/",

@@ -114,9 +114,8 @@ license: CC-BY-4.0
     { "@type": "PropertyValue", "name": "Ceph version available", "value": "VistaVox S Ceph" }
   ],
   "isRelatedTo": {
-    "@type": "SoftwareApplication",
     "name": "Dürr Dental VistaSoft (3D / CBCT)",
-    "applicationCategory": "MedicalImagingSoftware"
+    "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/"
   }
 }
 </script>

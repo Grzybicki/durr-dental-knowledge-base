@@ -44,7 +44,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "Connect Box",
   "alternateName": ["Dürr Dental Connect Box", "VistaSoft Monitor Connect Box"],
   "category": "IoT gateway for retrofitting dental equipment to VistaSoft Monitor",

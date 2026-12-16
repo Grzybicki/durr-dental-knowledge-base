@@ -48,7 +48,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "Accessoires imagerie Dürr Dental",
   "description": "Accessoires pour la gamme imagerie Dürr Dental : écrans à mémoire VistaScan IQ + Plus, sachets de protection lumière, écrans extra-oraux, cassettes, porte-modèles, mordus comfort, têtes interchangeables VistaCam, systèmes de bras pour moniteurs.",
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/accessoires-imagerie/overview/",

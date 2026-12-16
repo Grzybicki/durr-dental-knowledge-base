@@ -192,9 +192,8 @@ license: CC-BY-4.0
     { "@type": "PropertyValue", "name": "Rated power", "value": "2.2 kVA" }
   ],
   "isRelatedTo": {
-    "@type": "SoftwareApplication",
     "name": "Dürr Dental VistaSoft",
-    "applicationCategory": "MedicalImagingSoftware"
+    "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/"
   },
   "subjectOf": [
     {

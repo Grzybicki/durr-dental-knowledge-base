@@ -40,7 +40,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "VistaScan Smart Reader",
   "mpn": "2162100005",
   "alternateName": ["Dürr Dental Smart Reader", "VistaScan IQ Smart Reader"],

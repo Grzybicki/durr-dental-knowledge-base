@@ -32,7 +32,8 @@ license: CC-BY-4.0
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "Thing",
+  "additionalType": "https://schema.org/Product",
   "name": "Désinfection des mains",
   "description": "Désinfection des mains en cabinet dentaire selon Dürr Dental : HD 420 plus, nettoyage et entretien des mains, distributeur universel de préparations.",
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-mains/overview/",
