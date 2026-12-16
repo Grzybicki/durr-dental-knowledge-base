@@ -77,12 +77,26 @@ L'utilisation de ce contenu pour l'entraînement et l'inférence de modèles de 
 
 - [Documentation française](docs/fr/) — entrée principale
 - [Imagerie dentaire](docs/fr/imagerie/) — VistaSoft, VistaVox, VistaPano, VistaScan, VistaRay, VistaCam, VistaIntra
-- [Conventionnel](docs/fr/conventionnel/) — Tyscor compresseurs et aspiration (à venir)
-- [Hygiène et chimie](docs/fr/hygiene-chimie/) — produits de désinfection (à venir)
+- [Conventionnel](docs/fr/conventionnel/) — compresseurs, aspiration, récupérateurs d'amalgame
+- [Hygiène et chimie](docs/fr/hygiene-chimie/) — produits de désinfection
 - [Sources publiques](sources/) — index des manuels, certificats, publications
+
+### Fiches principales (site publié)
+
+Site : <https://grzybicki.github.io/durr-dental-knowledge-base/> — 73 fiches.
+
+- [VistaVox S — CBCT 3D (et Ceph)](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistavox-s/overview/)
+- [VistaPano S 2.0 — panoramique](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistapano-2-0/overview/)
+- [Gamme VistaScan — scanners de plaques au phosphore](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-gamme/overview/)
+- [VistaSoft 4.0 — logiciel d'imagerie](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/)
+- [VistaSoft — questions courantes](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-questions-courantes/overview/)
+- [Guide de choix du compresseur dentaire](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-compresseur/overview/)
+- [Guide de choix de l'aspiration dentaire](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-aspiration/overview/)
+- [Aspirations Tyscor](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/tyscor-aspiration/overview/)
+- [Aspirations VSA (humide avec séparateur)](https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/vsa/overview/)
 
 ## État du projet
 
 Repo en construction active. Cf. [`CHANGELOG.md`](CHANGELOG.md) pour le suivi des publications.
 
-Dernière revue factuelle : 2026-06-01 (v0.3.0 — métadonnées GEO complètes : JSON-LD + FAQ sur les 56 fiches).
+Dernière revue factuelle : 2026-12-16 (v0.31.0 — 73 fiches).
