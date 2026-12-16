@@ -61,7 +61,7 @@ source_documents:
     type: "catalogue produit Dürr Dental France"
     language: "fr"
     note: "Confirmation des désignations et capacités par modèle clinique (Tyscor V 20–V 60 ; V 6000–V 18000 ; cuves CS 20 / CS 60). Disponible via le service commercial Dürr Dental France ; prix exclus de la présente fiche."
-last_factual_review: 2026-11-02
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -189,13 +189,15 @@ L'alimentation disponible peut **imposer le modèle**, indépendamment du nombre
 La longueur de tuyauterie entre le fauteuil et le moteur d'aspiration est **plafonnée** — et peut,
 elle aussi, forcer la montée en gamme même pour un seul fauteuil :
 
-| Type | Modèles | Distance max |
+| Aspiration | Modèles | Longueur max |
 |---|---|---|
-| **Sèche (V)** | V 250 · V 300 S · Tyscor V 1 *(1 poste)* | **≈ 10 m** |
-| **Sèche (V)** | V 600 · Tyscor V 2 / V 4 · V 900 S · V 1200 S · V 2400 | **≈ 30 m** |
-| **Humide (VS/VSA)** | VS 250 S · VS 300 S · VSA 300 S | **6 m** (horizontale) |
-| **Humide (VS/VSA)** | Tyscor VS 1 | **10 m** |
-| **Humide (VS/VSA)** | VS 600 · Tyscor VS 2 / VS 4 · VS 900 S · VS 1200 S · VS 2400 | **30 m** |
+| **Sèche (V)** | V 300 S · Tyscor V 1 Plus | **10 m** |
+| **Sèche (V)** | V 600 · V 900 S · V 1200 S · V 2400 · Tyscor V 2 / V 2 Plus / V 4 (et association) | **30 m** |
+| **Humide (VS/VSA)** | VS 300 S · VSA 300 S | **6 m** (horizontale) |
+| **Humide (VS/VSA)** | Tyscor VS 1 Plus | **10 m** |
+| **Humide (VS/VSA)** | VS 600 · VS 900 S · VS 1200 S (et VSA 600 / 900 / 1200) · Tyscor VS 2 / VS 2 Plus / VS 4 (et association) | **30 m** |
+
+Source : document de planification Dürr Dental « Informations sur la planification — Aspiration » `9000-617-03/03` (version 2512V004, chapitres 17 et 19).
 
 Les modèles **d'entrée mono-poste** classiques sont donc les plus contraints (**10 m** en sec,
 **6 m** en humide). Au-delà de ces distances, il faut passer au modèle supérieur (qui autorise
@@ -379,7 +381,7 @@ d'aspiration et évacue les sécrétions, la **séparation d'amalgame** se faisa
       "name": "Quelle est la distance maximale entre le fauteuil et le moteur d'aspiration ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En sec : environ 10 m pour les modèles mono-poste (V 250, V 300 S, Tyscor V 1), 30 m pour les autres. En humide : 6 m pour VS 300 S / VSA 300 S, 10 m pour le Tyscor VS 1, 30 m pour les modèles supérieurs. Une distance trop grande peut imposer un modèle supérieur même pour un seul fauteuil."
+        "text": "En sec : environ 10 m pour les modèles mono-poste (V 300 S, Tyscor V 1 Plus), 30 m pour les autres. En humide : 6 m pour VS 300 S / VSA 300 S, 10 m pour le Tyscor VS 1 Plus, 30 m pour les modèles supérieurs. Une distance trop grande peut imposer un modèle supérieur même pour un seul fauteuil."
       }
     },
     {
@@ -443,8 +445,8 @@ plutôt qu'un VS 1200 S.
 
 ### Quelle est la distance maximale entre le fauteuil et le moteur d'aspiration ?
 
-En **sec** : environ **10 m** pour les modèles mono-poste (V 250, V 300 S, Tyscor V 1), **30 m**
-pour les autres. En **humide** : **6 m** pour VS 300 S / VSA 300 S, **10 m** pour le Tyscor VS 1,
+En **sec** : environ **10 m** pour les modèles mono-poste (V 300 S, Tyscor V 1 Plus), **30 m**
+pour les autres. En **humide** : **6 m** pour VS 300 S / VSA 300 S, **10 m** pour le Tyscor VS 1 Plus,
 **30 m** pour les modèles supérieurs. Une distance trop grande peut imposer un modèle supérieur
 même pour un seul fauteuil.
 
@@ -507,5 +509,5 @@ Si l'odeur persiste malgré ce protocole, faire contrôler l'aspiration par le t
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles Dürr Dental
 et sur les fiches produit du présent dépôt. Mainteneur : salarié de Dürr Dental France (CDI
-déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-11-02.
+déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-12-16.
 Licence : CC-BY 4.0.*

@@ -44,7 +44,7 @@ source_documents:
     type: "notice de planification officielle"
     language: "en"
     note: "Source des REF de la gamme radiale clinique complète : Tyscor V 20 (1802100510, jusqu'à 30 postes), V 30 (1803100510, 50 postes), V 40 (1808000040), V 50 (1808000050), V 60 (1808000060, 100 postes) ; mise à niveau par ajout d'étage RV 10 ; combinaisons avec séparateur de condensat intégré ou cuves CS 20 / CS 60 ; conditions ambiantes +10/+40 °C, conduites d'aspiration dimensionnées pour ≥ −250 mbar, cuve de séparation centrale au point le plus bas."
-last_factual_review: 2026-11-02
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -450,13 +450,13 @@ aspiration à canal latéral équivalente).
 
 ### Distances maximales fauteuil ↔ moteur (Tyscor)
 
-Source : notice de planification Dürr Dental `9000-617-03/03`.
+Source : document de planification Dürr Dental `9000-617-03/03` (version 2512V004, § 17.3-17.6 et 19.4-19.7).
 
 | Modèle Tyscor | Distance max fauteuil ↔ moteur |
 |---|---|
-| **Tyscor V 1** (sec) | **10 m** |
-| **Tyscor VS 1** (humide) | **10 m** |
-| **Tyscor V/VS 2**, **V/VS 4** (+ association) | **30 m** |
+| **Tyscor V 1 Plus** (sec) | **10 m** |
+| **Tyscor VS 1 Plus** (humide) | **10 m** |
+| **Tyscor V/VS 2**, **V/VS 2 Plus**, **V/VS 4** (+ association) | **30 m** |
 
 Au-delà de la distance admise, il faut passer au modèle supérieur (qui
 autorise 30 m). Le détail de la logique de dimensionnement figure dans le
@@ -666,4 +666,4 @@ le **Kit Finder** officiel Dürr.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*

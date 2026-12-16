@@ -38,7 +38,7 @@ source_documents:
     type: "factsheet officielle Dürr Dental France"
     language: "fr"
     note: "Source des caractéristiques techniques (208×64×61 cm, 265-275 kg, 56 dB(A) à 35 °C, débits 115/230 l/min)"
-last_factual_review: 2026-11-02
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -140,6 +140,21 @@ simples **2014/29/UE** et équipements sous pression **2014/68/UE** (Art. 4 §3)
 
 **Basic UDI-DI** (identifiants EUDAMED) : **Power Tower Silence 120** =
 `++E2471056YF` ; **Power Tower View** = `++E2471057YH`.
+
+## Longueur maximale de conduite fauteuil ↔ moteur
+
+Pour la tuyauterie, une Power Tower suit les **mêmes règles que le moteur d'aspiration qu'elle intègre** (document de planification, chapitre « Systèmes Power Tower ») : par exemple **30 m** avec un moteur VS 600 / VS 900 S / VS 1200 S. Rappel des limites par moteur :
+
+| Aspiration | Modèles | Longueur max |
+|---|---|---|
+| **Sèche (V)** | V 300 S · Tyscor V 1 Plus | **10 m** |
+| **Sèche (V)** | V 600 · V 900 S · V 1200 S · V 2400 · Tyscor V 2 / V 2 Plus / V 4 (et association) | **30 m** |
+| **Humide (VS/VSA)** | VS 300 S · VSA 300 S | **6 m** (horizontale) |
+| **Humide (VS/VSA)** | Tyscor VS 1 Plus | **10 m** |
+| **Humide (VS/VSA)** | VS 600 · VS 900 S · VS 1200 S (et VSA 600 / 900 / 1200) · Tyscor VS 2 / VS 2 Plus / VS 4 (et association) | **30 m** |
+
+Source : document de planification Dürr Dental « Informations sur la planification — Aspiration » `9000-617-03/03` (version 2512V004, chapitres 17 et 19). Au-delà, il faut passer au modèle supérieur — voir le
+[guide « Comment choisir une aspiration »](/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-aspiration/overview/).
 
 ## Bénéfices clés
 
@@ -380,4 +395,4 @@ groupe **Duo** (2ᵉ groupe en option pour doubler la capacité).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*

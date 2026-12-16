@@ -149,6 +149,21 @@ La **fonction VSA (V+S+A)** est réalisée de **deux manières** selon le modèl
   de cassette, intervalles de maintenance). Une **commande intelligente**
   permet le fonctionnement de **deux systèmes sur une seule conduite**.
 
+## Longueur maximale de conduite fauteuil ↔ moteur
+
+La conduite d'aspiration entre le fauteuil et le système est plafonnée : **6 m horizontaux** pour le **VSA 300 S** (installation en cave à 1,5 m maximum sous le plancher), **30 m** pour les **VSA 600 / 900 / 1200** (moteurs VS 600 / VS 900 S / VS 1200 S) ; pour le **Tyscor VSA**, la limite est celle du moteur Tyscor VS (10 m en 1 poste, 30 m au-delà). Tableau complet de la gamme :
+
+| Aspiration | Modèles | Longueur max |
+|---|---|---|
+| **Sèche (V)** | V 300 S · Tyscor V 1 Plus | **10 m** |
+| **Sèche (V)** | V 600 · V 900 S · V 1200 S · V 2400 · Tyscor V 2 / V 2 Plus / V 4 (et association) | **30 m** |
+| **Humide (VS/VSA)** | VS 300 S · VSA 300 S | **6 m** (horizontale) |
+| **Humide (VS/VSA)** | Tyscor VS 1 Plus | **10 m** |
+| **Humide (VS/VSA)** | VS 600 · VS 900 S · VS 1200 S (et VSA 600 / 900 / 1200) · Tyscor VS 2 / VS 2 Plus / VS 4 (et association) | **30 m** |
+
+Source : document de planification Dürr Dental « Informations sur la planification — Aspiration » `9000-617-03/03` (version 2512V004, chapitres 17 et 19). Au-delà, il faut passer au modèle supérieur — voir le
+[guide « Comment choisir une aspiration »](/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-aspiration/overview/).
+
 ## Entretien
 
 Comme toute aspiration de soin, les systèmes VSA se **désinfectent et se

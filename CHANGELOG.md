@@ -4,6 +4,22 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.30.2] — 2026-12-16
+
+### Corrigé — Longueurs maximales de conduite d'aspiration, harmonisées sur toutes les fiches
+
+Relevé complet du document de planification `9000-617-03/03` (2512V004, chapitres 17 et 19) :
+sec V 300 S / Tyscor V 1 Plus = 10 m, autres = 30 m ; humide VS 300 S / VSA 300 S = 6 m
+(horizontale), Tyscor VS 1 Plus = 10 m, autres = 30 m. Power Tower = règles du moteur intégré.
+
+- `guide-choix-aspiration` : retrait de modèles absents du document (« VS 250 S », « VS 2400 »,
+  V 250 sans longueur documentée) ; source précisée.
+- `tyscor-aspiration` : noms Plus et paragraphes du document précisés.
+- `vsa`, `power-tower`, `durrconnect`, `accessoires-aspiration` : section *Longueur maximale de
+  conduite fauteuil ↔ moteur* ajoutée (tableau commun + renvoi au guide).
+- Hors périmètre : systèmes cliniques (autre document de planification), Variosuc et VC 65
+  (unités mobiles, sans conduite fixe).
+
 ## [0.30.1] — 2026-12-16
 
 ### Ajouté — Vidéos officielles de positionnement du patient

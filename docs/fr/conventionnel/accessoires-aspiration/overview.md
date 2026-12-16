@@ -38,7 +38,7 @@ source_documents:
     type: "catalogue"
     language: "fr"
     note: "Codes article disponibles en France (tarifs non repris)."
-last_factual_review: 2026-11-20
+last_factual_review: 2026-12-16
 license: CC-BY-4.0
 ---
 
@@ -266,6 +266,21 @@ du fauteuil.
 }
 </script>
 
+## Longueur maximale de conduite fauteuil ↔ moteur
+
+La conduite d'aspiration entre le fauteuil et le moteur est plafonnée selon le moteur (au-delà de **3 m**, l'accélérateur de flux `7560-992-00` aide au nettoyage automatique de la tuyauterie) :
+
+| Aspiration | Modèles | Longueur max |
+|---|---|---|
+| **Sèche (V)** | V 300 S · Tyscor V 1 Plus | **10 m** |
+| **Sèche (V)** | V 600 · V 900 S · V 1200 S · V 2400 · Tyscor V 2 / V 2 Plus / V 4 (et association) | **30 m** |
+| **Humide (VS/VSA)** | VS 300 S · VSA 300 S | **6 m** (horizontale) |
+| **Humide (VS/VSA)** | Tyscor VS 1 Plus | **10 m** |
+| **Humide (VS/VSA)** | VS 600 · VS 900 S · VS 1200 S (et VSA 600 / 900 / 1200) · Tyscor VS 2 / VS 2 Plus / VS 4 (et association) | **30 m** |
+
+Source : document de planification Dürr Dental « Informations sur la planification — Aspiration » `9000-617-03/03` (version 2512V004, chapitres 17 et 19). Au-delà, il faut passer au modèle supérieur — voir le
+[guide « Comment choisir une aspiration »](/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-aspiration/overview/).
+
 ## Questions fréquentes
 
 ### Que regroupe la catégorie des accessoires d'aspiration Dürr Dental ?
@@ -339,4 +354,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-20. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
