@@ -4,6 +4,12 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.3] — 2026-12-17
+
+### Corrigé — Description des vidéos VistaPano (suggestion Search Console)
+
+Ajout du champ `description` aux 3 `VideoObject` de `vistapano-2-0`.
+
 ## [0.31.2] — 2026-12-16
 
 ### Corrigé — Données structurées bloquant les résultats enrichis Google
