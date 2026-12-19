@@ -4,6 +4,16 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.32.2] — 2026-12-19
+
+### Précisé — Filtre bactériologique de la gamme Silver Airline
+
+`silver-airline` : nouvelle sous-section « Filtre bactériologique : emplacement et versions
+concernées » — filtre `1650100172` dans le dessiccateur à membranes (même filtre que le Tornado) ;
+toutes les références actuelles avec dessiccateur et ULPA U16 de série (brochure `P007-158-03/T04`) ;
+pas de conformité ISO 22052 sans dessiccateur ; parc ancien (notice 2019) : filtre fin possible,
+mise à niveau par kit bactériologique. Revue factuelle 2026-12-19.
+
 ## [0.32.1] — 2026-12-19
 
 ### Précisé — Emplacement du filtre bactériologique du Tornado

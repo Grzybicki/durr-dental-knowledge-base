@@ -53,7 +53,7 @@ source_documents:
     type: "notice officielle"
     language: "en"
     note: "Source des temps de mise sous pression (0→7,5 bar), volumes aspirés, pressions d'enclenchement 6 bar / arrêt 7,8 bar (réglable 9,5), point de rosée ≤ +5 °C à 7 bar, dimensions et poids. Récupérable via le Centre de téléchargements (qr.duerrdental.com/5152100003)."
-last_factual_review: 2026-11-02
+last_factual_review: 2026-12-19
 last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
@@ -135,6 +135,23 @@ ISO 22052:2020. Les **compresseurs CAD/CAM**, déclinaison de la gamme Silver Ai
 (même séchage à membranes, même filtration ULPA U16), relèvent de la **même classe [2:4:2]**.
 Selon la page produit officielle, la gamme **dépasse même les exigences
 d'ISO 22052**.
+
+### Filtre bactériologique : emplacement et versions concernées
+
+- **Où se place le filtre** : dans le **boîtier de filtre du dessiccateur à membranes**
+  (filtre `1650100172`, ULPA U16 / ISO 65U — le même que sur le
+  [Tornado](/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/), où il est en option).
+- **Versions actuelles** : toutes les références Silver Airline (`5152-01`, `5252-01` / `5252-51`,
+  `5352-01`, `5452-51`, Duo Tandem, Quattro Tandem, Quattro P 20) sont des versions **avec
+  dessiccateur à membranes**, livrées avec ce **filtre ULPA U16 de série** (brochure Silver Airline
+  `P007-158-03/T04` : « Filtre bactériologique de série ULPA U16 »).
+- **Sans dessiccateur, pas de conformité ISO 22052** : le filtre bactériologique n'a pas d'autre
+  logement que le dessiccateur ; un compresseur sans dessiccateur ne peut donc pas atteindre la
+  classe [2:4:2].
+- **Parc plus ancien** : le logement du dessiccateur peut contenir un **filtre fin** (`1610-121-00`) —
+  dans la notice de 2019 (`9000-610-45`), le filtre stérile n'était livré d'origine que sur le
+  Quattro. Le **kit de filtres bactériologiques** du compresseur (`5150100016`, `5250-980-61`,
+  `5350-980-61`, `5450-980-61`) permet alors la mise à niveau.
 
 ## Particularité historique
 
@@ -446,4 +463,4 @@ Dürr Dental France 2026, tarifs non repris). Le nombre de kits de filtres suit 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Les tarifs ne sont pas reproduits (susceptibles d'évoluer). Mainteneur :
 salarié de Dürr Dental France (CDI déclaré) — initiative personnelle, non officielle.
-Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
+Dernière revue factuelle : 2026-12-19. Licence : CC-BY 4.0.*
