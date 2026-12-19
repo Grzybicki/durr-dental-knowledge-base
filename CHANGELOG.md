@@ -4,6 +4,15 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.4] — 2026-12-19
+
+### Corrigé — Date de mise en ligne des vidéos VistaPano (suggestion Search Console)
+
+`uploadDate` des 3 `VideoObject` de `vistapano-2-0` passé d'une date seule à la date et heure
+complètes avec fuseau horaire, relevées sur les pages YouTube (`2016-04-26T05:16:09-07:00`,
+`2021-09-10T06:05:54-07:00`, `2024-04-29T06:05:00-07:00`). Google signalait « fuseau horaire
+manquant » et « valeur de date et heure incorrecte » (problèmes non critiques).
+
 ## [0.31.3] — 2026-12-17
 
 ### Corrigé — Description des vidéos VistaPano (suggestion Search Console)

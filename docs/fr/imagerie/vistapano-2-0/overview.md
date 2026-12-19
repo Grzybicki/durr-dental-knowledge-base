@@ -203,7 +203,7 @@ license: CC-BY-4.0
       "description": "Vidéo officielle Dürr Dental (YouTube, français) présentant la radiographie panoramique 2D avec le VistaPano S.",
       "embedUrl": "https://www.youtube.com/embed/UJsXEaJcLmQ",
       "thumbnailUrl": "https://i.ytimg.com/vi/UJsXEaJcLmQ/hqdefault.jpg",
-      "uploadDate": "2016-04-26",
+      "uploadDate": "2016-04-26T05:16:09-07:00",
       "inLanguage": "fr",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
     },
@@ -214,7 +214,7 @@ license: CC-BY-4.0
       "description": "Vidéo officielle Dürr Dental (YouTube, anglais) présentant l'appareil panoramique numérique VistaPano S et sa technologie S-Pan.",
       "embedUrl": "https://www.youtube.com/embed/IvYWC3ayR9Y",
       "thumbnailUrl": "https://i.ytimg.com/vi/IvYWC3ayR9Y/hqdefault.jpg",
-      "uploadDate": "2021-09-10",
+      "uploadDate": "2021-09-10T06:05:54-07:00",
       "inLanguage": "en",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
     },
@@ -225,7 +225,7 @@ license: CC-BY-4.0
       "description": "Vidéo officielle Dürr Dental (YouTube, allemand) présentant la nouvelle génération VistaPano S 2.0.",
       "embedUrl": "https://www.youtube.com/embed/ckAyrOls-uA",
       "thumbnailUrl": "https://i.ytimg.com/vi/ckAyrOls-uA/hqdefault.jpg",
-      "uploadDate": "2024-04-29",
+      "uploadDate": "2024-04-29T06:05:00-07:00",
       "inLanguage": "de",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
     }
