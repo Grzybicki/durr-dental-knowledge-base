@@ -107,7 +107,7 @@ source_documents:
     language: "en"
     note: "Source primaire confirmant le filtre UHD VistaSoft 4.0 — présenté IDS 2025"
 last_factual_review: 2026-09-14
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

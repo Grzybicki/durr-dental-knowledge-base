@@ -5,7 +5,7 @@ description: "Base de connaissance indépendante et publiquement sourcée des pr
 lang: fr
 permalink: /
 last_factual_review: 2026-12-16
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Dürr Dental — Base de connaissance publique

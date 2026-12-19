@@ -26,7 +26,7 @@ source_documents:
     type: "page produit"
     language: "en"
 last_factual_review: 2026-07-20
-last_modified_at: 2026-07-20
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

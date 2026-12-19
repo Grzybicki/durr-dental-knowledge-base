@@ -43,7 +43,7 @@ source_documents:
     language: "fr"
     note: "Vue d'ensemble des filtres compresseurs (admission 0832-982-00 / Tornado 5180-982-00, conique 1650-101-00, fin 1610-121-00, viro-bactérien ULPA U16 1650100172) et filtres de refoulement aspiration HEPA H14 (7120100000 / 0705-991-50)."
 last_factual_review: 2026-07-22
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

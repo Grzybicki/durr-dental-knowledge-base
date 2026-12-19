@@ -5,7 +5,7 @@ description: "Index des sources publiques de la base de connaissance Dürr Denta
 lang: fr
 permalink: /sources/
 last_factual_review: 2026-07-19
-last_modified_at: 2026-07-19
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

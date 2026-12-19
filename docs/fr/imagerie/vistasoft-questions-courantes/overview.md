@@ -34,7 +34,7 @@ source_documents:
     language: "fr"
     note: "Chaque réponse reprend des informations déjà sourcées sur la fiche détaillée liée ; se reporter à ses sources publiques."
 last_factual_review: 2026-12-16
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

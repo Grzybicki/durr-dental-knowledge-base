@@ -11,9 +11,8 @@ author:
   name: "Jozef Grzybicki"
   role: "Salarié Dürr Dental France (rôle technico commercial) — initiative personnelle indépendante, non officielle"
 
-# Twitter / OG par défaut (jekyll-seo-tag)
-twitter:
-  card: summary
+# Pas de bloc `twitter:` : sans compte X, jekyll-seo-tag émettait twitter:site « @ » vide ;
+# X et LinkedIn lisent les balises Open Graph (og:image en grand format).
 
 logo: ""
 social:
@@ -45,6 +44,12 @@ defaults:
     values:
       layout: "default"
       lang: "fr"
+      # Image d'aperçu des partages (LinkedIn, réseaux) : neutre, sans logo ni charte Dürr
+      image:
+        path: /assets/og-default.png
+        width: 1200
+        height: 630
+        alt: "Dürr Dental Knowledge Base — fiches produits publiques et sourcées (initiative indépendante)"
 
 # Exclude
 exclude:

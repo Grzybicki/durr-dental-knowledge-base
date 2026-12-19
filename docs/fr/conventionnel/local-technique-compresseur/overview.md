@@ -27,7 +27,7 @@ source_documents:
     language: "fr/en"
     note: "Source des plages ambiantes : fonctionnement +10 à +40 °C (idéale +10/+25), humidité relative < 95 %, altitude < 2000 m ; stockage/transport −10 à +55 °C ; ventilateur obligatoire si local > 40 °C."
 last_factual_review: 2026-07-22
-last_modified_at: 2026-07-22
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

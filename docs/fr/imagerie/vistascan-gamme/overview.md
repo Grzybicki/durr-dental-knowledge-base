@@ -42,7 +42,7 @@ source_documents:
     language: "fr"
     note: "Catalogue commercial public présentant la gamme imagerie. Source des formats de plaques de série vs en option par scanner, et de la résolution par modèle."
 last_factual_review: 2026-11-26
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

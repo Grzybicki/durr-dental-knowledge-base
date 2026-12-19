@@ -4,6 +4,21 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.6] — 2026-12-19
+
+### Amélioré — Titres et aperçus de partage (audit SEO)
+
+- **Image d'aperçu** (`og:image`, 1200 × 630) pour toutes les pages : `assets/og-default.png`,
+  visuel neutre sans logo ni charte Dürr (initiative indépendante), pour les partages LinkedIn et
+  réseaux. Carte X en grand format.
+- **Titres sans suffixe** « | Dürr Dental Knowledge Base » (29 caractères) : Google coupe vers
+  60 caractères, le suffixe était tronqué sur 82 pages sur 83. `<title>` = titre de la page.
+- Nettoyage : `twitter:site` vide (« @ ») et `og:locale` en double supprimés.
+- `last_modified_at` des 84 pages passé au 2026-12-19 (titre affiché par Google modifié).
+
+Audit du site en ligne (83 pages) : PageSpeed mobile 100/100 (performances, accessibilité,
+bonnes pratiques, SEO), aucun lien cassé, canonical, H1, langue, JSON-LD et redirections conformes.
+
 ## [0.31.5] — 2026-12-19
 
 ### Corrigé — Dates de modification périmées dans le sitemap

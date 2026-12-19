@@ -46,7 +46,7 @@ source_documents:
     date: "2001"
     language: "en"
 last_factual_review: 2026-11-10
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

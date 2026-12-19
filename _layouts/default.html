@@ -7,13 +7,15 @@
   <meta name="format-detection" content="telephone=no">
   <meta name="author" content="{{ site.author.name }}">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta property="og:locale" content="{{ site.locale | default: 'fr_FR' }}">
 
   {%- if page.keywords -%}
   <meta name="keywords" content="{{ page.keywords | join: ', ' }}">
   {%- endif -%}
 
-  {% seo %}
+  {%- comment -%} Titre sans le suffixe « | site.title » de jekyll-seo-tag : Google coupe vers
+  60 caractères et le suffixe (29 car.) était tronqué sur 82 pages sur 83. {%- endcomment %}
+  <title>{{ page.title | default: site.title | escape }}</title>
+  {% seo title=false %}
 
   <!-- Canonical émis par jekyll-seo-tag (balise seo ci-dessus), qui lit page.canonical_url du frontmatter -->
 

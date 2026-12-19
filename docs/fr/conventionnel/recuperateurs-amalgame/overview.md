@@ -35,7 +35,7 @@ source_documents:
     language: "fr"
     note: "Source des caractéristiques techniques complètes (dimensions, dB(A), taux de récupération, agrément DIBT)"
 last_factual_review: 2026-12-16
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

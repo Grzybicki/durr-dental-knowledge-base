@@ -42,7 +42,7 @@ source_documents:
     language: "de/en"
     note: "DoC officielle Dürr Dental SE (technical files CE-220-A/230-A/240-B), datée 2025-05-03, classe I (MDR 2017/745, auto-déclaration, SRN DE-MF-000006032). Disponible via le Centre de téléchargements Dürr Dental France (pas d'URL directe publique stable)."
 last_factual_review: 2026-09-15
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

@@ -41,7 +41,7 @@ source_documents:
     language: "en"
     note: "Source publique des références des modules pris séparément (Tank Module, Compressor Module, Air Receiver Tank) et de la classification DM IIa individuelle du réservoir 500 l, absentes de la page produit. Amendement communiqué en interne en août 2026 : le réservoir est désormais décliné séparément dans la DoC pour les besoins d'enregistrement/dédouanement, suite à la modularisation en 3 articles distincts (tank / compresseur / réservoir) depuis mars 2026."
 last_factual_review: 2026-09-01
-last_modified_at: 2026-09-01
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

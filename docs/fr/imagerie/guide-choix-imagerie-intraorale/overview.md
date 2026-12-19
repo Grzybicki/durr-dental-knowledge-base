@@ -48,7 +48,7 @@ source_documents:
     language: "fr"
     note: "Catalogue commercial public présentant la gamme imagerie Dürr Dental France. Source des formats de plaques de série vs en option par scanner et des résolutions effectives par modèle. Données déjà consignées et sourcées dans les fiches produit du présent dépôt."
 last_factual_review: 2026-09-14
-last_modified_at: 2026-09-14
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

@@ -62,7 +62,7 @@ source_documents:
     language: "fr"
     note: "Confirmation des désignations et capacités par modèle clinique (Tyscor V 20–V 60 ; V 6000–V 18000 ; cuves CS 20 / CS 60). Disponible via le service commercial Dürr Dental France ; prix exclus de la présente fiche."
 last_factual_review: 2026-12-16
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

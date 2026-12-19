@@ -15,7 +15,7 @@ breadcrumbs:
   - name: "Glossaire"
     url: /docs/fr/glossaire/
 last_factual_review: 2026-05-28
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

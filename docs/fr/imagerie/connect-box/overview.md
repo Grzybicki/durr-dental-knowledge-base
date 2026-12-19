@@ -38,7 +38,7 @@ source_documents:
     type: "application mobile officielle"
     language: "en"
 last_factual_review: 2026-07-19
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

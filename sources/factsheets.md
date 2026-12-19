@@ -5,7 +5,7 @@ description: "Index des factsheets et brochures techniques Dürr Dental publique
 lang: fr
 permalink: /sources/factsheets/
 last_factual_review: 2026-05-29
-last_modified_at: 2026-09-14
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 

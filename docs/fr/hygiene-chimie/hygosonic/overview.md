@@ -41,7 +41,7 @@ source_documents:
     language: "en"
     note: "Depuis mars 2021 (MDR 2017/745), Sonoswiss AG (Ramsen, Suisse) est le fabricant légal ; Dürr Dental SE est distributeur. La référence et la marque restent identiques."
 last_factual_review: 2026-09-14
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
 
