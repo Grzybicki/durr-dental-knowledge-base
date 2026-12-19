@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft Cloud Exchange — Échange d'images dentaires anonymisées"
+title: "VistaSoft Cloud Exchange"
+subtitle: "Échange d'images dentaires anonymisées"
 description: "VistaSoft Cloud Exchange est le module Dürr Dental d'échange d'images dentaires entre confrères, laboratoires, cliniques et patients. Anonymisation systématique avant upload, conforme RGPD. Conservation 30 jours."
 keywords: ["VistaSoft Cloud Exchange", "Dürr Dental", "échange images dentaires", "anonymisation RGPD", "partage de cas", "Cloud Exchange"]
 lang: fr
@@ -59,7 +60,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft Cloud Exchange — Échange d'images dentaires anonymisées
+# VistaSoft Cloud Exchange
+
+*Échange d'images dentaires anonymisées*
 
 ## Description courte
 

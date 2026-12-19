@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaRay 7 — Capteur intraoral CMOS filaire (tailles 1 et 2)"
+title: "VistaRay 7"
+subtitle: "Capteur intraoral CMOS filaire (tailles 1 et 2)"
 description: "VistaRay 7 est le capteur intraoral filaire Dürr Dental. Technologie CMOS, pixel 19 µm, 16 bits, USB 2.0/3.0. Deux tailles (1 et 2). Résolution effective 20 LP/mm. Stabilité > 400 000 images. Dispositif médical."
 keywords: ["VistaRay 7", "Dürr Dental", "capteur intraoral", "CMOS", "USB intraoral sensor", "imagerie intraorale numérique", "détection caries D1"]
 lang: fr
@@ -82,7 +83,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaRay 7 — Capteur intraoral CMOS filaire
+# VistaRay 7
+
+*Capteur intraoral CMOS filaire*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VC 65 — Unité d'aspiration chirurgicale Dürr Dental (910 mbar, 65 l/min, 44 dB(A))"
+title: "VC 65"
+subtitle: "Unité d'aspiration chirurgicale Dürr Dental (910 mbar, 65 l/min, 44 dB(A))"
 description: "VC 65 est l'unité d'aspiration chirurgicale dentaire Dürr Dental dédiée aux interventions de chirurgie buccale et implantologie. Pompe à pistons silencieuse 44 dB(A), débit 65/75 l/min, dépression 910 mbar, bocal 2 L usage unique avec gélifiant. Dispositif médical IIa MDR."
 keywords: ["VC 65", "Dürr Dental", "aspiration chirurgicale", "chirurgie buccale", "implantologie", "910 mbar", "44 dB(A)", "bocal 2L"]
 lang: fr
@@ -53,7 +54,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VC 65 — Unité d'aspiration chirurgicale Dürr Dental
+# VC 65
+
+*Unité d'aspiration chirurgicale Dürr Dental*
 
 ## Description courte
 

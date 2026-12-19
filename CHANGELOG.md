@@ -4,6 +4,20 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.7] — 2026-12-19
+
+### Modifié — Titre = nom de l'appareil ou de la gamme, description en sous-titre
+
+Décision du mainteneur : ce qui suit le « — » dans le titre des fiches passe en sous-titre.
+- 71 fiches : `title` = nom de l'appareil, de la gamme ou du guide ; nouveau champ `subtitle` =
+  le reste. Le titre de la page (H1) suit le même découpage, sous-titre affiché en italique
+  dessous (texte inchangé). Aucune information retirée.
+- `<title>` (résultats Google) = « nom — sous-titre » quand il tient en 65 caractères (16 fiches),
+  sinon le nom seul (57 fiches) ; plus aucun titre coupé par Google sauf `integration-pms` (72).
+- JSON-LD `WebPage.name`, `llms.txt` et `llms-full.txt` gardent le titre complet « nom — sous-titre ».
+- Gabarit de fiche et `CONTRIBUTING.md` alignés sur la convention.
+- Non concernées (pas de « — ») : `systemes-cliniques`, `integration-pms`.
+
 ## [0.31.6] — 2026-12-19
 
 ### Amélioré — Titres et aperçus de partage (audit SEO)

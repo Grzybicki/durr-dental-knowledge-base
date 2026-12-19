@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Arrêt prolongé du cabinet dentaire — check-list Dürr Dental (aspiration, compresseur, hygiène, imagerie)"
+title: "Arrêt prolongé du cabinet dentaire"
+subtitle: "Check-list Dürr Dental (aspiration, compresseur, hygiène, imagerie)"
 description: "Que faire sur les appareils Dürr Dental avant une fermeture prolongée du cabinet dentaire : nettoyage MD 555 et désinfection Orotol plus de l'aspiration, séchage 30 min, purge du compresseur, Hygoclave, Hygowater, imagerie et Dental Care. D'après la check-list officielle Dürr Dental « Practice break » (2020)."
 keywords: ["arrêt cabinet dentaire", "fermeture cabinet", "mise au repos aspiration", "MD 555", "Orotol plus", "purge compresseur", "Hygoclave", "Hygowater", "VistaScan", "Dürr Dental check-list"]
 lang: fr
@@ -55,7 +56,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Arrêt prolongé du cabinet dentaire — check-list Dürr Dental
+# Arrêt prolongé du cabinet dentaire
+
+*Check-list Dürr Dental*
 
 ## Description courte
 

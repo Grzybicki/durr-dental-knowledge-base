@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Local technique compresseur dentaire — température, ventilation et conditions d'installation"
+title: "Local technique compresseur dentaire"
+subtitle: "Température, ventilation et conditions d'installation"
 description: "Conditions d'installation d'un compresseur dentaire Dürr Dental : local sec, ventilé et sans poussière, température ambiante idéale +10 à +25 °C. En dessous de +10 °C, risque de condensation ; au-dessus de +40 °C, ventilateur additionnel nécessaire. ~70 % de l'énergie électrique dissipée en chaleur."
 keywords: ["local technique compresseur", "température local compresseur", "ventilation compresseur dentaire", "installation compresseur", "Dürr Dental", "condensation", "refroidissement compresseur"]
 lang: fr
@@ -46,7 +47,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Local technique compresseur — température et ventilation
+# Local technique compresseur
+
+*Température et ventilation*
 
 Un compresseur dentaire dissipe **environ 70 % de l'énergie électrique absorbée sous forme de
 chaleur**. Son local d'installation doit donc être **sec, ventilé et sans poussière**, et

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Image Bridge — Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers"
+title: "Image Bridge"
+subtitle: "Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers"
 description: "Image Bridge est le module Dürr Dental qui permet de piloter les appareils d'imagerie Dürr (scanners de plaques, capteurs intraoraux, panoramiques, CBCT) depuis un logiciel d'imagerie tiers, sans installation complète de VistaSoft."
 keywords: ["Image Bridge", "VistaSoft", "Dürr Dental", "interopérabilité logiciel imagerie", "cohabitation logiciel d'imagerie", "TWAIN"]
 lang: fr
@@ -54,7 +55,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Image Bridge — Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers
+# Image Bridge
+
+*Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers*
 
 ## Description courte
 

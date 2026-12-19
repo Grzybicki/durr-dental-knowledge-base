@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Familles chimie hygiène Dürr Dental — Orotol, ID, MD, HD, FD"
+title: "Familles chimie hygiène Dürr Dental"
+subtitle: "Orotol, ID, MD, HD, FD"
 description: "Vue d'ensemble des familles de produits chimiques d'hygiène Dürr Dental : Orotol (aspiration), ID (instruments), MD (matériel/aspiration spéciale), HD (mains), FD (surfaces). Codes produits et indications principales."
 keywords: ["Orotol Plus", "ID 213", "MD 555", "MD 520", "MD 550", "HD 410", "HD 420 plus", "FD 322", "FD 350", "Dürr Dental hygiène chimie"]
 lang: fr
@@ -72,7 +73,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Familles chimie hygiène Dürr Dental — Orotol, ID, MD, HD, FD
+# Familles chimie hygiène Dürr Dental
+
+*Orotol, ID, MD, HD, FD*
 
 ## Codification par préfixe
 

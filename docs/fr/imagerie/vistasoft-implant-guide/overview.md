@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft Implant & VistaSoft Guide — Planification implantaire et guides chirurgicaux"
+title: "VistaSoft Implant & VistaSoft Guide"
+subtitle: "Planification implantaire et guides chirurgicaux"
 description: "VistaSoft Implant est le module Dürr Dental de planification implantaire pré-chirurgicale (backward planning). VistaSoft Guide permet la planification des guides de forage. Export STL ouvert. Compatible exocad et SICAT."
 keywords: ["VistaSoft Implant", "VistaSoft Guide", "Dürr Dental", "planification implantaire", "backward planning", "guide chirurgical implantologie", "STL", "exocad", "SICAT"]
 lang: fr
@@ -71,7 +72,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft Implant & VistaSoft Guide — Planification implantaire et guides chirurgicaux
+# VistaSoft Implant & VistaSoft Guide
+
+*Planification implantaire et guides chirurgicaux*
 
 ## Description courte
 

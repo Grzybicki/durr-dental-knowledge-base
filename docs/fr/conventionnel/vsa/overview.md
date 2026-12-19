@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Systèmes VSA Dürr Dental — Aspiration + séparation + récupération d'amalgame"
+title: "Systèmes VSA Dürr Dental"
+subtitle: "Aspiration + séparation + récupération d'amalgame"
 description: "Les systèmes VSA de Dürr Dental combinent génération de vide (V), séparation air/eau (S) et récupération d'amalgame (A). VSA 300 S est un monobloc intégré ; VSA 600/900/1200 et Tyscor VSA sont des configurations packagées (aspiration VS + récupérateur d'amalgame CA + support Plug & Play). Jusqu'à 6 fauteuils. Dispositif médical IIa CE0297."
 keywords: ["VSA", "Dürr Dental", "VSA 300 S", "VSA 600", "VSA 900", "VSA 1200", "Tyscor VSA", "aspiration séparation amalgame", "Plug and Play", "réservoir d'équilibrage"]
 lang: fr
@@ -55,7 +56,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Systèmes VSA Dürr Dental — aspiration + séparation + amalgame
+# Systèmes VSA Dürr Dental
+
+*Aspiration + séparation + amalgame*
 
 ## Description courte
 

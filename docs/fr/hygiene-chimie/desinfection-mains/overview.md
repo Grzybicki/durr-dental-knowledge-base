@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Désinfection des mains — HD 420 plus et gamme Dürr Dental"
+title: "Désinfection des mains"
+subtitle: "HD 420 plus et gamme Dürr Dental"
 description: "Désinfection des mains en cabinet dentaire selon Dürr Dental : HD 420 plus, nettoyage et entretien des mains, distributeur universel de préparations."
 keywords: ["désinfection mains", "Dürr Dental", "HD 420 plus", "distributeur désinfectant", "hygiène mains cabinet dentaire"]
 lang: fr
@@ -48,7 +49,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Désinfection des mains — Gamme Dürr Dental
+# Désinfection des mains
+
+*Gamme Dürr Dental*
 
 ## Description courte
 

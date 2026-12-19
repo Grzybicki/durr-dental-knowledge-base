@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Accessoires imagerie Dürr Dental — Plaques mémoire, mordus, sachets, têtes interchangeables"
+title: "Accessoires imagerie Dürr Dental"
+subtitle: "Plaques mémoire, mordus, sachets, têtes interchangeables"
 description: "Accessoires pour la gamme imagerie Dürr Dental : écrans à mémoire VistaScan IQ + Plus, sachets de protection lumière, écrans extra-oraux, cassettes, porte-modèles, mordus comfort, têtes interchangeables VistaCam, systèmes de bras pour moniteurs."
 keywords: ["accessoires imagerie Dürr Dental", "VistaScan IQ", "écrans à mémoire", "sachets protection", "porte-modèle VistaVox", "mordus comfort", "têtes interchangeables VistaCam"]
 lang: fr
@@ -65,6 +66,8 @@ license: CC-BY-4.0
 
 
 # Accessoires imagerie Dürr Dental
+
+*Plaques mémoire, mordus, sachets, têtes interchangeables*
 
 ## Description courte
 

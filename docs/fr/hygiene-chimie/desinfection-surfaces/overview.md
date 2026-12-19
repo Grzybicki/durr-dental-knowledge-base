@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Désinfection des surfaces — Concentrés, lingettes et gamme Dürr Dental"
+title: "Désinfection des surfaces"
+subtitle: "Concentrés, lingettes et gamme Dürr Dental"
 description: "Gamme Dürr Dental pour la désinfection des surfaces en cabinet dentaire : concentrés, désinfection rapide, soin du fauteuil, lingettes (alcool, sans alcool, sèches), FD 350 green wipes éco. Système d'hygiène 4 couleurs."
 keywords: ["désinfection surfaces", "Dürr Dental", "FD 350", "lingettes désinfection", "désinfection rapide", "soin fauteuil dentaire", "système 4 couleurs"]
 lang: fr
@@ -71,7 +72,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Désinfection des surfaces — Gamme Dürr Dental
+# Désinfection des surfaces
+
+*Gamme Dürr Dental*
 
 ## Description courte
 

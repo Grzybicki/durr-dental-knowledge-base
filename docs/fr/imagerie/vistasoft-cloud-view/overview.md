@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft Cloud View — Visualisation d'images dentaires en navigateur"
+title: "VistaSoft Cloud View"
+subtitle: "Visualisation d'images dentaires en navigateur"
 description: "VistaSoft Cloud View est le module Dürr Dental de visualisation d'images dentaires 2D, 3D et CBCT en navigateur (en ligne ou hors ligne). Ce module n'est PAS un dispositif médical. Manuel public qr.duerrdental.com/2110100051."
 keywords: ["VistaSoft Cloud View", "Dürr Dental", "visualisation cloud", "imagerie dentaire en navigateur", "view.vistasoft.com", "non-DM", "Cloud View"]
 lang: fr
@@ -65,7 +66,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft Cloud View — Visualisation d'images dentaires en navigateur
+# VistaSoft Cloud View
+
+*Visualisation d'images dentaires en navigateur*
 
 ## Description courte
 

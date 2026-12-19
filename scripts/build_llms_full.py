@@ -129,6 +129,8 @@ def build_full_section(fm, body):
     permalink = fm["permalink"]
     url = BASE_URL + permalink
     title = fm["title"]
+    if fm.get("subtitle"):
+        title = "%s — %s" % (title, fm["subtitle"])
     rewritten = rewrite_links(body, permalink)
     rewritten = strip_scripts(rewritten)
     rewritten = clean_body(rewritten)
@@ -187,7 +189,10 @@ def build_llms_txt(fiches):
         for fm in entries:
             url = BASE_URL + fm["permalink"]
             desc = truncate_desc(fm.get("description", ""))
-            lines.append("- [%s](%s): %s" % (fm["title"], url, desc))
+            label = fm["title"]
+            if fm.get("subtitle"):
+                label = "%s — %s" % (label, fm["subtitle"])
+            lines.append("- [%s](%s): %s" % (label, url, desc))
         lines.append("")
 
     lines.append("## Références transverses")

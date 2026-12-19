@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Canules universelles Dürr Dental — Protect, Petito, Universelle III"
+title: "Canules universelles Dürr Dental"
+subtitle: "Protect, Petito, Universelle III"
 description: "Gamme de canules d'aspiration dentaire Dürr Dental : Canule Universelle Protect, Canule Universelle Petito, Canule Universelle III. Entrées d'air secondaires anti-reflux pour aspiration optimale des aérosols. Silencieuses, ergonomiques, codes couleur."
 keywords: ["canule universelle", "Canule Protect", "Canule Petito", "Canule Universelle III", "Dürr Dental", "anti-reflux", "aspiration aérosols", "HVE dentaire"]
 lang: fr
@@ -53,7 +54,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Canules universelles Dürr Dental — Protect, Petito, Universelle III
+# Canules universelles Dürr Dental
+
+*Protect, Petito, Universelle III*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaCam Proxi — Détection des caries approximales par lumière proche infrarouge"
+title: "VistaCam Proxi"
+subtitle: "Détection des caries approximales par lumière proche infrarouge"
 description: "VistaCam Proxi est la tête interchangeable VistaCam iX HD dédiée à la détection des caries approximales par lumière proche infrarouge (NIRR) à 850 nm. Études cliniques BDJ Open / PMC documentent ses performances."
 keywords: ["VistaCam Proxi", "Dürr Dental", "détection caries approximales", "NIR 850 nm", "near-infrared reflection", "BDJ Open", "NIRR", "caries proximales"]
 lang: fr
@@ -68,7 +69,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaCam Proxi — Détection des caries approximales par lumière proche infrarouge
+# VistaCam Proxi
+
+*Détection des caries approximales par lumière proche infrarouge*
 
 ## Description courte
 

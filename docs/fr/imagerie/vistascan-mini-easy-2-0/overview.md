@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaScan Mini Easy 2.0 — Scanner de plaques au phosphore (chairside)"
+title: "VistaScan Mini Easy 2.0"
+subtitle: "Scanner de plaques au phosphore (chairside)"
 description: "VistaScan Mini Easy 2.0 est le scanner de plaques au phosphore compact Dürr Dental successeur du Mini Easy. Technologie PCS pour détection fiable des lésions D1. Installable au fauteuil. Compatible plaques VistaScan Image Plates IQ tailles 0 à 4."
 keywords: ["VistaScan Mini Easy 2.0", "Dürr Dental", "scanner plaque phosphore", "PCS technology", "chairside scanner", "image plate scanner"]
 lang: fr
@@ -49,7 +50,9 @@ license: CC-BY-4.0
 </script>
 
 
-# VistaScan Mini Easy 2.0 — Scanner de plaques au phosphore (chairside)
+# VistaScan Mini Easy 2.0
+
+*Scanner de plaques au phosphore (chairside)*
 
 ## Description courte
 

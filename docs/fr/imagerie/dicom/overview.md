@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "DICOM dans VistaSoft 4.0 — Conformance Statement, Modality Worklist, Storage, Print"
+title: "DICOM dans VistaSoft 4.0"
+subtitle: "Conformance Statement, Modality Worklist, Storage, Print"
 description: "Vue d'ensemble des services DICOM supportés par VistaSoft 4.0 de Dürr Dental : DICOM Conformance Statement, Modality Worklist (MWL), DICOM Storage, DICOM Print. Stockage interne systématique au format DICOM, quelle que soit la modalité. Conforme au standard DICOM PS3."
 keywords: ["DICOM Conformance Statement", "VistaSoft 4.0", "Dürr Dental", "DICOM Modality Worklist", "DICOM Storage", "DICOM Print", "imagerie médicale standard", "SOP Class"]
 lang: fr
@@ -60,6 +61,8 @@ license: CC-BY-4.0
 </script>
 
 # DICOM dans VistaSoft 4.0
+
+*Conformance Statement, Modality Worklist, Storage, Print*
 
 ## Description courte
 

@@ -14,7 +14,14 @@
 
   {%- comment -%} Titre sans le suffixe « | site.title » de jekyll-seo-tag : Google coupe vers
   60 caractères et le suffixe (29 car.) était tronqué sur 82 pages sur 83. {%- endcomment %}
-  <title>{{ page.title | default: site.title | escape }}</title>
+  {%- comment -%} Fiches : title = nom de l'appareil ou de la gamme, subtitle = description.
+  <title> = « nom — sous-titre » s'il tient en 65 caractères, sinon le nom seul. {%- endcomment %}
+  {%- assign html_title = page.title | default: site.title %}
+  {%- if page.subtitle %}
+    {%- assign full_title = page.title | append: " — " | append: page.subtitle %}
+    {%- if full_title.size <= 65 %}{% assign html_title = full_title %}{% endif %}
+  {%- endif %}
+  <title>{{ html_title | escape }}</title>
   {% seo title=false %}
 
   <!-- Canonical émis par jekyll-seo-tag (balise seo ci-dessus), qui lit page.canonical_url du frontmatter -->
@@ -75,7 +82,7 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": "{{ page.url | absolute_url }}#webpage",
-    "name": {{ page.title | jsonify }},
+    "name": {% if page.subtitle %}{{ page.title | append: " — " | append: page.subtitle | jsonify }}{% else %}{{ page.title | jsonify }}{% endif %},
     "description": {{ page.description | jsonify }},
     "url": "{{ page.url | absolute_url }}",
     "inLanguage": "{{ page.lang | default: 'fr' }}",

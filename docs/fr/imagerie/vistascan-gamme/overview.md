@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Gamme VistaScan — Scanners de plaques au phosphore (vue d'ensemble)"
+title: "Gamme VistaScan"
+subtitle: "Scanners de plaques au phosphore (vue d'ensemble)"
 description: "La gamme VistaScan de Dürr Dental couvre les scanners de plaques au phosphore (Image Plate Scanners) pour radiographie intraorale et extra-orale : Mini Easy 2.0, Mini View 2.0, Nano Easy, Combi View, Ultra View. Technologie PCS."
 keywords: ["VistaScan", "Dürr Dental", "scanner plaque phosphore", "image plate scanner", "VistaScan Mini Easy 2.0", "VistaScan Nano Easy", "PCS technology"]
 lang: fr
@@ -60,7 +61,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Gamme VistaScan — Scanners de plaques au phosphore
+# Gamme VistaScan
+
+*Scanners de plaques au phosphore*
 
 ## Description courte
 

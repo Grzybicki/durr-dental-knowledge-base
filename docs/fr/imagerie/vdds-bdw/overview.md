@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VDDS-media et BDW — Standards d'interface dentaire allemands"
+title: "VDDS-media et BDW"
+subtitle: "Standards d'interface dentaire allemands"
 description: "VDDS-media et BDW (Basic Dental Workflow) sont les standards d'interface logicielle dentaire publiés par le VDDS (Verband Deutscher Dental-Software Unternehmen). Implémentés nativement dans VistaSoft (menu Interfaces), indépendamment du module Patient Bridge."
 keywords: ["VDDS", "VDDS-media", "BDW", "Basic Dental Workflow", "Verband Deutscher Dental-Software", "standard interface dentaire", "VistaSoft Patient Bridge"]
 lang: fr
@@ -70,7 +71,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VDDS-media et BDW — Standards d'interface dentaire allemands
+# VDDS-media et BDW
+
+*Standards d'interface dentaire allemands*
 
 ## Le VDDS e.V.
 

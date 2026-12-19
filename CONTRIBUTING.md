@@ -71,7 +71,8 @@ Chaque page doit contenir ce frontmatter YAML, complété :
 ```yaml
 ---
 layout: default
-title: "Titre lisible — Sous-titre"
+title: "Nom de l'appareil ou de la gamme"
+subtitle: "Description courte (affichée sous le titre de la page)"
 description: "Description SEO 150-250 caractères, factuelle, mentionnant produit + catégorie + statut."
 keywords: ["mot-clé 1", "mot-clé 2", "Dürr Dental"]
 lang: fr

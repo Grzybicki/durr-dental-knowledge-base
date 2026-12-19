@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Tornado — Compresseurs dentaires Dürr Dental (1, 2, 4)"
+title: "Tornado"
+subtitle: "Compresseurs dentaires Dürr Dental (1, 2, 4)"
 description: "La gamme Tornado de Dürr Dental couvre les compresseurs dentaires Tornado 1, Tornado 2, Tornado 4. Jusqu'à 12 % d'économies d'énergie, max 8 bar, conforme ISO 22052. German Design Award 2026. Innovations-Champion Award 2025."
 keywords: ["Tornado", "Dürr Dental", "compresseur dentaire", "Tornado 1", "Tornado 2", "Tornado 4", "Super Silent", "ISO 22052", "German Design Award 2026"]
 lang: fr
@@ -79,7 +80,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Tornado — Compresseurs dentaires Dürr Dental
+# Tornado
+
+*Compresseurs dentaires Dürr Dental*
 
 ## Description courte
 

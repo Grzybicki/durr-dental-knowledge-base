@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Qualité de l'air comprimé dentaire — air sec, sans huile, hygiénique et normes (ISO 8573-1, ISO 22052)"
+title: "Qualité de l'air comprimé dentaire"
+subtitle: "Air sec, sans huile, hygiénique et normes (ISO 8573-1, ISO 22052)"
 description: "Pourquoi l'air comprimé dentaire doit être sec, sans huile et hygiénique : adhésion des collages, protection contre la corrosion des instruments, hygiène. Normes de référence : ISO 8573-1 (classes de pureté, classe [2:4:2]) et ISO 22052. Point de rosée ≤ +3 °C, huile ≤ 0,1 mg/m³."
 keywords: ["qualité air comprimé dentaire", "air sec sans huile", "ISO 8573-1", "ISO 22052", "classe 2:4:2", "point de rosée", "compresseur dentaire", "Dürr Dental", "air hygiénique", "contamination microbienne air comprimé", "huile force d'adhérence", "condensat réservoir compresseur"]
 lang: fr
@@ -65,7 +66,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Qualité de l'air comprimé dentaire — sec, sans huile, hygiénique
+# Qualité de l'air comprimé dentaire
+
+*Sec, sans huile, hygiénique*
 
 En médecine dentaire, l'air comprimé doit être **sec, exempt d'huile et hygiénique**. Ce n'est
 pas un confort mais une **exigence clinique et matérielle** : un air humide ou huileux compromet

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Tyscor — Systèmes d'aspiration dentaire centralisés Dürr Dental"
+title: "Tyscor"
+subtitle: "Systèmes d'aspiration dentaire centralisés Dürr Dental"
 description: "Tyscor est la gamme premium d'aspiration dentaire Dürr Dental. Systèmes humides (VS) et secs (V), à poste unique ou centralisés (Tyscor V/VS 1, 2, 4). Technologie radiale, économies d'énergie jusqu'à 75 %, séparation à 2 étages."
 keywords: ["Tyscor", "Dürr Dental", "aspiration dentaire centralisée", "VS 1 Plus", "Tyscor VSA", "Tyscor V", "flow accelerator", "aspiration humide", "aspiration sèche"]
 lang: fr
@@ -69,7 +70,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Tyscor — Systèmes d'aspiration dentaire centralisés
+# Tyscor
+
+*Systèmes d'aspiration dentaire centralisés*
 
 ## Description courte
 

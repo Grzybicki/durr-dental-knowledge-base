@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "NOM PRODUIT — Vue d'ensemble"
+title: "NOM PRODUIT"
+subtitle: "Vue d'ensemble"
 description: "Description SEO de 150-250 caractères, en français, factuelle, qui mentionne le nom du produit, la catégorie et le statut réglementaire (ex. classe MDR)."
 keywords: ["NomProduit", "Dürr Dental", "catégorie technique", "mot-clé métier", "termes de recherche pertinents"]
 lang: fr
@@ -84,7 +85,9 @@ license: CC-BY-4.0
 </script>
 
 
-# NOM PRODUIT — Vue d'ensemble
+# NOM PRODUIT
+
+*Vue d'ensemble*
 
 <!--
 SQUELETTE CANONIQUE (ordre des sections, aligné sur la pratique réelle du dépôt) :

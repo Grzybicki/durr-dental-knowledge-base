@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaPano S 2.0 et VistaPano S Ceph 2.0 — Vue d'ensemble"
+title: "VistaPano S 2.0 et VistaPano S Ceph 2.0"
+subtitle: "Vue d'ensemble"
 description: "Appareils Dürr Dental de radiographie panoramique numérique 2D avec capteur CsI et technologie S-Pan. Version Ceph avec module céphalométrique intégré. Dispositif médical classe IIb, Notified Body DNV 2460."
 keywords: ["VistaPano S 2.0", "VistaPano S Ceph 2.0", "Dürr Dental", "radiographie panoramique numérique", "céphalométrie", "S-Pan", "capteur CsI", "imagerie dentaire", "dispositif médical classe IIb", "OPG"]
 lang: fr
@@ -234,7 +235,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaPano S 2.0 et VistaPano S Ceph 2.0 — Vue d'ensemble
+# VistaPano S 2.0 et VistaPano S Ceph 2.0
+
+*Vue d'ensemble*
 
 ## Identification du dispositif
 

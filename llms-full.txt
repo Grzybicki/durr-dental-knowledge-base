@@ -4,6 +4,8 @@ URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionn
 
 # Accessoires d'aspiration Dürr Dental
 
+*Canules, tuyaux, vannes, supports*
+
 ## Description courte
 
 Cette fiche couvre les **accessoires** complémentaires aux systèmes
@@ -251,10 +253,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Air comprimé clinique (clinic) Dürr Dental — qualité supérieure et point de rosée abaissé
+# Air comprimé clinique (clinic) Dürr Dental — Qualité supérieure et point de rosée abaissé
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/air-clinic/overview/
 
 # Air comprimé clinique (clinic)
+
+*Qualité supérieure et point de rosée abaissé*
 
 L'**air comprimé clinique** (« clinic ») désigne les **stations d'air comprimé centralisées**
 Dürr Dental destinées aux **grandes structures** — cliniques, hôpitaux, universités, centres
@@ -467,13 +471,15 @@ Dürr Dental.
 *Cette fiche est une synthèse indépendante basée sur les pages produit publiques Dürr Dental, la
 Déclaration de Conformité MDR du produit et les principes techniques du séchage de l'air comprimé.
 Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative personnelle, non officielle.
-Dernière revue factuelle : 2026-08-31. Licence : CC-BY 4.0.*
+Dernière revue factuelle : 2026-09-01. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VC 45 — Unité d'aspiration chirurgicale Dürr Dental (910 mbar, 45 l/min, 48 dB(A))
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/aspiration-chirurgicale-vc-45/overview/
 
-# VC 45 — Unité d'aspiration chirurgicale Dürr Dental
+# VC 45
+
+*Unité d'aspiration chirurgicale Dürr Dental*
 
 ## Description courte
 
@@ -630,7 +636,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : C
 # VC 65 — Unité d'aspiration chirurgicale Dürr Dental (910 mbar, 65 l/min, 44 dB(A))
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/aspiration-chirurgicale/overview/
 
-# VC 65 — Unité d'aspiration chirurgicale Dürr Dental
+# VC 65
+
+*Unité d'aspiration chirurgicale Dürr Dental*
 
 ## Description courte
 
@@ -793,6 +801,8 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : C
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/cad-cam-compresseurs/overview/
 
 # Compresseurs CAD/CAM Dürr Dental
+
+*Air comprimé pour CFAO dentaire*
 
 ## Description courte
 
@@ -1047,7 +1057,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-22. Licence : C
 # Canules universelles Dürr Dental — Protect, Petito, Universelle III
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/canules-universelles/overview/
 
-# Canules universelles Dürr Dental — Protect, Petito, Universelle III
+# Canules universelles Dürr Dental
+
+*Protect, Petito, Universelle III*
 
 ## Description courte
 
@@ -1304,10 +1316,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Dessiccateur à membrane (colonne à fibres) — technologie et avantages vs colonne à silicate
+# Dessiccateur à membrane (colonne à fibres) — Technologie et avantages vs colonne à silicate
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/dessiccateur-membrane/overview/
 
 # Dessiccateur à membrane (colonne à fibres membranaires)
+
+*Technologie et avantages vs colonne à silicate*
 
 Le **dessiccateur à membrane** est la technologie de **séchage de l'air comprimé** montée sur
 les compresseurs Dürr Dental ([Silver Airline](../silver-airline/overview/),
@@ -1426,7 +1440,9 @@ France (CDI déclaré) — initiative personnelle, non officielle. Dernière rev
 # DürrConnect — Système d'intégration et de raccordement pour aspiration dentaire
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/durrconnect/overview/
 
-# DürrConnect — Système d'intégration et de raccordement
+# DürrConnect
+
+*Système d'intégration et de raccordement*
 
 ## Description courte
 
@@ -1555,6 +1571,8 @@ personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : C
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/filtres-hepa-ulpa-compresseurs/overview/
 
 # Filtres HEPA H14 et ULPA U16 des compresseurs Dürr Dental
+
+*Spécifications et normes*
 
 ## Description courte
 
@@ -2032,10 +2050,12 @@ Dürr Dental France (CDI déclaré) — initiative personnelle, non officielle. 
 revue factuelle : 2026-07-22. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Comment choisir une aspiration dentaire Dürr Dental — guide de dimensionnement
+# Comment choisir une aspiration dentaire Dürr Dental — Guide de dimensionnement
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-aspiration/overview/
 
 # Comment choisir une aspiration dentaire Dürr Dental
+
+*Guide de dimensionnement*
 
 Choisir une **aspiration dentaire Dürr Dental**, c'est d'abord **dimensionner le débit d'air
 à la canule** selon le nombre de praticiens travaillant **simultanément** — puis arbitrer
@@ -2394,10 +2414,12 @@ déclaré) — initiative personnelle, non officielle. Dernière revue factuelle
 Licence : CC-BY 4.0.*
 
 ================================================================================
-# Comment choisir un compresseur dentaire Dürr Dental — guide de dimensionnement
+# Comment choisir un compresseur dentaire Dürr Dental — Guide de dimensionnement
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-compresseur/overview/
 
 # Comment choisir un compresseur dentaire Dürr Dental
+
+*Guide de dimensionnement*
 
 Choisir un **compresseur dentaire Dürr Dental**, c'est d'abord **dimensionner le débit
 d'air** nécessaire au cabinet — pas comparer des tailles de cuve. Ce guide synthétise la
@@ -2628,10 +2650,12 @@ France (CDI déclaré) — initiative personnelle, non officielle. Dernière rev
 2026-07-20. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Local technique compresseur dentaire — température, ventilation et conditions d'installation
+# Local technique compresseur dentaire — Température, ventilation et conditions d'installation
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/local-technique-compresseur/overview/
 
-# Local technique compresseur — température et ventilation
+# Local technique compresseur
+
+*Température et ventilation*
 
 Un compresseur dentaire dissipe **environ 70 % de l'énergie électrique absorbée sous forme de
 chaleur**. Son local d'installation doit donc être **sec, ventilé et sans poussière**, et
@@ -2738,7 +2762,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-22. Licence : C
 # Power Tower — Air comprimé et aspiration combinés sur surface minimale
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/power-tower/overview/
 
-# Power Tower — Air comprimé et aspiration combinés sur surface minimale
+# Power Tower
+
+*Air comprimé et aspiration combinés sur surface minimale*
 
 ## Description courte
 
@@ -3017,10 +3043,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Qualité de l'air comprimé dentaire — air sec, sans huile, hygiénique et normes (ISO 8573-1, ISO 22052)
+# Qualité de l'air comprimé dentaire — Air sec, sans huile, hygiénique et normes (ISO 8573-1, ISO 22052)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/qualite-air-comprime-dentaire/overview/
 
-# Qualité de l'air comprimé dentaire — sec, sans huile, hygiénique
+# Qualité de l'air comprimé dentaire
+
+*Sec, sans huile, hygiénique*
 
 En médecine dentaire, l'air comprimé doit être **sec, exempt d'huile et hygiénique**. Ce n'est
 pas un confort mais une **exigence clinique et matérielle** : un air humide ou huileux compromet
@@ -3196,6 +3224,8 @@ officielle. Dernière revue factuelle : 2026-11-10. Licence : CC-BY 4.0.*
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/recuperateurs-amalgame/overview/
 
 # Récupérateurs d'amalgame Dürr Dental
+
+*CA 1, CA 2, CA 4, Sepamatic CS 1*
 
 ## Description courte
 
@@ -3486,7 +3516,9 @@ factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 # Silver Airline — Compresseurs dentaires Dürr Dental (Primo, Duo, Trio, Quattro, Tandem)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/silver-airline/overview/
 
-# Silver Airline — Compresseurs dentaires Dürr Dental
+# Silver Airline
+
+*Compresseurs dentaires Dürr Dental*
 
 ## Description courte
 
@@ -3808,7 +3840,9 @@ Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
 # Support de tuyaux Comfort — Support modulaire d'aspiration Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/support-tuyaux-comfort/overview/
 
-# Support de tuyaux Comfort — Une solution personnalisée
+# Support de tuyaux Comfort
+
+*Une solution personnalisée*
 
 ## Description courte
 
@@ -4454,7 +4488,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : C
 # Tornado — Compresseurs dentaires Dürr Dental (1, 2, 4)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/
 
-# Tornado — Compresseurs dentaires Dürr Dental
+# Tornado
+
+*Compresseurs dentaires Dürr Dental*
 
 ## Description courte
 
@@ -4892,7 +4928,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-23. Licence : C
 # Tyscor — Systèmes d'aspiration dentaire centralisés Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/tyscor-aspiration/overview/
 
-# Tyscor — Systèmes d'aspiration dentaire centralisés
+# Tyscor
+
+*Systèmes d'aspiration dentaire centralisés*
 
 ## Description courte
 
@@ -5431,7 +5469,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : C
 # Variosuc — Aspiration mobile de brouillard de spray Dürr Dental (300 l/min)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/variosuc/overview/
 
-# Variosuc — Aspiration mobile de brouillard de spray Dürr Dental
+# Variosuc
+
+*Aspiration mobile de brouillard de spray Dürr Dental*
 
 ## Description courte
 
@@ -5605,7 +5645,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : C
 # Systèmes VSA Dürr Dental — Aspiration + séparation + récupération d'amalgame
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/vsa/overview/
 
-# Systèmes VSA Dürr Dental — aspiration + séparation + amalgame
+# Systèmes VSA Dürr Dental
+
+*Aspiration + séparation + amalgame*
 
 ## Description courte
 
@@ -5829,7 +5871,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : C
 # Dürr Dental SE — Présentation de l'entreprise et histoire
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/durr-dental-entreprise/overview/
 
-# Dürr Dental SE — Présentation et histoire
+# Dürr Dental SE
+
+*Présentation et histoire*
 
 ## Description courte
 
@@ -6031,10 +6075,12 @@ salarié de Dürr Dental France (CDI déclaré) — initiative personnelle, non 
 Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Arrêt prolongé du cabinet dentaire — check-list Dürr Dental (aspiration, compresseur, hygiène, imagerie)
+# Arrêt prolongé du cabinet dentaire — Check-list Dürr Dental (aspiration, compresseur, hygiène, imagerie)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/arret-prolonge-cabinet/overview/
 
-# Arrêt prolongé du cabinet dentaire — check-list Dürr Dental
+# Arrêt prolongé du cabinet dentaire
+
+*Check-list Dürr Dental*
 
 ## Description courte
 
@@ -6190,7 +6236,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # Désinfection des systèmes d'aspiration — Orotol Plus et gamme Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-aspiration/overview/
 
-# Désinfection des systèmes d'aspiration — Orotol Plus
+# Désinfection des systèmes d'aspiration
+
+*Orotol Plus*
 
 ## Description courte
 
@@ -6511,7 +6559,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : C
 # Désinfection des empreintes — Hygojet et ID 213 Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-empreintes/overview/
 
-# Désinfection des empreintes — Hygojet et ID 213
+# Désinfection des empreintes
+
+*Hygojet et ID 213*
 
 ## Hygojet — Système clos automatisé pour empreintes
 
@@ -6779,7 +6829,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # Désinfection des mains — HD 420 plus et gamme Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-mains/overview/
 
-# Désinfection des mains — Gamme Dürr Dental
+# Désinfection des mains
+
+*Gamme Dürr Dental*
 
 ## Description courte
 
@@ -6909,7 +6961,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : C
 # Désinfection des surfaces — Concentrés, lingettes et gamme Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-surfaces/overview/
 
-# Désinfection des surfaces — Gamme Dürr Dental
+# Désinfection des surfaces
+
+*Gamme Dürr Dental*
 
 ## Description courte
 
@@ -7128,7 +7182,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-13. Licence : C
 # Familles chimie hygiène Dürr Dental — Orotol, ID, MD, HD, FD
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/familles-id-md-hd-fd/overview/
 
-# Familles chimie hygiène Dürr Dental — Orotol, ID, MD, HD, FD
+# Familles chimie hygiène Dürr Dental
+
+*Orotol, ID, MD, HD, FD*
 
 ## Codification par préfixe
 
@@ -7448,7 +7504,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # Hygobox, Hygopac et Hygofol — Transport, emballage et stockage stérile Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygobox-hygopac-emballage/overview/
 
-# Hygobox, Hygopac et Hygofol — Transport, emballage et stockage stérile
+# Hygobox, Hygopac et Hygofol
+
+*Transport, emballage et stockage stérile*
 
 ## Hygobox — Transport et désinfection des instruments
 
@@ -7657,7 +7715,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # Hygoclave et Hygopure — Stérilisation et traitement de l'eau Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygoclave-hygopure/overview/
 
-# Hygoclave et Hygopure — Stérilisation et traitement de l'eau
+# Hygoclave et Hygopure
+
+*Stérilisation et traitement de l'eau*
 
 ## Description courte
 
@@ -7911,7 +7971,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # Hygosonic — Bac à ultrasons Dürr Dental pour nettoyage des instruments
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygosonic/overview/
 
-# Hygosonic — Bac à ultrasons pour préparation des instruments
+# Hygosonic
+
+*Bac à ultrasons pour préparation des instruments*
 
 ## Description courte
 
@@ -8054,7 +8116,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # Hygosuc — Désinfection automatisée du circuit d'aspiration (Dürr Dental)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygosuc/overview/
 
-# Hygosuc — Désinfection automatisée du circuit d'aspiration
+# Hygosuc
+
+*Désinfection automatisée du circuit d'aspiration*
 
 ## Description courte
 
@@ -8173,7 +8237,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-23. Licence : C
 # Hygowater — Traitement de l'eau des fauteuils dentaires Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygowater-traitement-eau/overview/
 
-# Hygowater — Traitement de l'eau des fauteuils dentaires
+# Hygowater
+
+*Traitement de l'eau des fauteuils dentaires*
 
 > ⚠️ **Statut commercial — arrêté depuis le 1ᵉʳ janvier 2024**
 >
@@ -8307,7 +8373,9 @@ Dernière revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
 # Système Lunos — Prophylaxie et odontologie conservatrice Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/lunos-system/overview/
 
-# Système Lunos — Prophylaxie et odontologie conservatrice
+# Système Lunos
+
+*Prophylaxie et odontologie conservatrice*
 
 ## Description courte
 
@@ -8527,7 +8595,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # Vector Paro — Thérapie parodontale ultrasonique atraumatique Dürr Dental
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/vector-paro/overview/
 
-# Vector Paro — Thérapie parodontale ultrasonique atraumatique
+# Vector Paro
+
+*Thérapie parodontale ultrasonique atraumatique*
 
 ## Description courte
 
@@ -8983,6 +9053,8 @@ URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/ac
 
 # Accessoires imagerie Dürr Dental
 
+*Plaques mémoire, mordus, sachets, têtes interchangeables*
+
 ## Description courte
 
 Cette fiche cartographie les **accessoires** de la gamme imagerie
@@ -9272,7 +9344,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : C
 # Connect Box — Passerelle d'intégration des équipements vers VistaSoft Monitor
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/connect-box/overview/
 
-# Connect Box — Passerelle d'intégration vers VistaSoft Monitor
+# Connect Box
+
+*Passerelle d'intégration vers VistaSoft Monitor*
 
 ## Description courte
 
@@ -9428,6 +9502,8 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : C
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/dicom/overview/
 
 # DICOM dans VistaSoft 4.0
+
+*Conformance Statement, Modality Worklist, Storage, Print*
 
 ## Description courte
 
@@ -9645,10 +9721,12 @@ Dürr Dental et le standard DICOM. Mainteneur : salarié de Dürr Dental France
 2026-09-14. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Comment choisir son imagerie extra-orale Dürr Dental — panoramique seul (VistaPano) ou CBCT hybride (VistaVox)
+# Comment choisir son imagerie extra-orale Dürr Dental — Panoramique seul (VistaPano) ou CBCT hybride (VistaVox)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-extraorale/overview/
 
 # Comment choisir son imagerie extra-orale Dürr Dental
+
+*Panoramique seul (VistaPano) ou CBCT hybride (VistaVox)*
 
 Chez Dürr Dental, l'imagerie extra-orale se décline en **deux gammes d'appareils** :
 [**VistaPano S 2.0**](../vistapano-2-0/overview/), dédié au
@@ -9844,10 +9922,12 @@ Dental et sur les fiches produit du présent dépôt. Mainteneur : salarié de D
 Licence : CC-BY 4.0.*
 
 ================================================================================
-# Comment choisir son imagerie intra-orale Dürr Dental — capteur filaire ou plaque ERLM, puis quel VistaScan
+# Comment choisir son imagerie intra-orale Dürr Dental — Capteur filaire ou plaque ERLM, puis quel VistaScan
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-intraorale/overview/
 
 # Comment choisir son imagerie intra-orale Dürr Dental
+
+*Capteur filaire ou plaque ERLM, puis quel VistaScan*
 
 Chez Dürr Dental, la radiographie intra-orale numérique se fait par **deux technologies de
 récepteur** : le **capteur filaire à semi-conducteur**
@@ -10147,7 +10227,9 @@ Licence : CC-BY 4.0.*
 # Image Bridge — Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/image-bridge/overview/
 
-# Image Bridge — Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers
+# Image Bridge
+
+*Pilotage des appareils Dürr Dental depuis des logiciels d'imagerie tiers*
 
 ## Description courte
 
@@ -10290,10 +10372,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-11-02. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Intégration VistaSoft ↔ 3Shape — partenariat officiel
+# Intégration VistaSoft ↔ 3Shape — Partenariat officiel
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/integration-3shape/overview/
 
-# Intégration VistaSoft ↔ 3Shape — partenariat officiel
+# Intégration VistaSoft ↔ 3Shape
+
+*Partenariat officiel*
 
 ## Description courte
 
@@ -10574,10 +10658,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
 
 ================================================================================
-# Migration vers VistaSoft 4.0 — bases d'images existantes
+# Migration vers VistaSoft 4.0 — Bases d'images existantes
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/migration-bases-donnees/overview/
 
-# Migration vers VistaSoft 4.0 — bases d'images existantes
+# Migration vers VistaSoft 4.0
+
+*Bases d'images existantes*
 
 ## Description courte
 
@@ -10883,7 +10969,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-05-28. Licence : C
 # Patient Bridge — Interface VistaSoft vers les logiciels de gestion de cabinet
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/patient-bridge/overview/
 
-# Patient Bridge — module de reprise de données patient depuis un logiciel tiers
+# Patient Bridge
+
+*Module de reprise de données patient depuis un logiciel tiers*
 
 ## Description courte
 
@@ -11027,7 +11115,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # VistaScan Smart Reader — Lecteur RFID USB pour attribution patient/plaque
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/smart-reader/overview/
 
-# VistaScan Smart Reader — Lecteur RFID USB
+# VistaScan Smart Reader
+
+*Lecteur RFID USB*
 
 ## Description courte
 
@@ -11185,7 +11275,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : C
 # VDDS-media et BDW — Standards d'interface dentaire allemands
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vdds-bdw/overview/
 
-# VDDS-media et BDW — Standards d'interface dentaire allemands
+# VDDS-media et BDW
+
+*Standards d'interface dentaire allemands*
 
 ## Le VDDS e.V.
 
@@ -11334,7 +11426,9 @@ du VDDS e.V. et de Dürr Dental. Mainteneur : salarié de Dürr Dental France
 # VistaCam iX HD Smart — Caméra intraorale HD avec têtes interchangeables
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistacam-ix-hd-smart/overview/
 
-# VistaCam iX HD Smart — Caméra intraorale HD avec têtes interchangeables
+# VistaCam iX HD Smart
+
+*Caméra intraorale HD avec têtes interchangeables*
 
 ## Description courte
 
@@ -11564,7 +11658,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : C
 # VistaCam Proxi — Détection des caries approximales par lumière proche infrarouge
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistacam-proxi/overview/
 
-# VistaCam Proxi — Détection des caries approximales par lumière proche infrarouge
+# VistaCam Proxi
+
+*Détection des caries approximales par lumière proche infrarouge*
 
 ## Description courte
 
@@ -11713,7 +11809,9 @@ revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
 # VistaIntra DC — Générateur de rayons X intraoral à courant continu
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistaintra-dc/overview/
 
-# VistaIntra DC — Générateur de rayons X intraoral à courant continu
+# VistaIntra DC
+
+*Générateur de rayons X intraoral à courant continu*
 
 ## Description courte
 
@@ -11958,7 +12056,9 @@ URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vi
 
 <!-- JSON-LD : MedicalDevice (dispositif spécifique de cette fiche) -->
 
-# VistaPano S 2.0 et VistaPano S Ceph 2.0 — Vue d'ensemble
+# VistaPano S 2.0 et VistaPano S Ceph 2.0
+
+*Vue d'ensemble*
 
 ## Identification du dispositif
 
@@ -12511,7 +12611,9 @@ non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 # VistaPosition PSP — Angulateurs colorés (technique des plans parallèles) pour plaques ERLM et capteurs
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistaposition/overview/
 
-# VistaPosition PSP — Angulateurs colorés (technique des plans parallèles) pour plaques ERLM et capteurs
+# VistaPosition PSP
+
+*Angulateurs colorés (technique des plans parallèles) pour plaques ERLM et capteurs*
 
 ## Description courte
 
@@ -12907,7 +13009,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-30. Licence : C
 # VistaRay 7 — Capteur intraoral CMOS filaire (tailles 1 et 2)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistaray-7/overview/
 
-# VistaRay 7 — Capteur intraoral CMOS filaire
+# VistaRay 7
+
+*Capteur intraoral CMOS filaire*
 
 ## Description courte
 
@@ -13123,7 +13227,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # VistaScan Combi View — Scanner de plaques intra-oral et extra-oral (pano/céphalo)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-combi-view/overview/
 
-# VistaScan Combi View — Scanner de plaques intra-oral et extra-oral
+# VistaScan Combi View
+
+*Scanner de plaques intra-oral et extra-oral*
 
 ## Description courte
 
@@ -13263,7 +13369,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # Gamme VistaScan — Scanners de plaques au phosphore (vue d'ensemble)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-gamme/overview/
 
-# Gamme VistaScan — Scanners de plaques au phosphore
+# Gamme VistaScan
+
+*Scanners de plaques au phosphore*
 
 ## Description courte
 
@@ -13581,7 +13689,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # VistaScan IQ — Écrans à mémoire (ERLM) avec RFID et compatibilité étendue
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-iq-ecrans/overview/
 
-# VistaScan IQ — Écrans à mémoire (ERLM) avec RFID
+# VistaScan IQ
+
+*Écrans à mémoire (ERLM) avec RFID*
 
 ## Description courte
 
@@ -13878,7 +13988,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # VistaScan Mini Easy 2.0 — Scanner de plaques au phosphore (chairside)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-mini-easy-2-0/overview/
 
-# VistaScan Mini Easy 2.0 — Scanner de plaques au phosphore (chairside)
+# VistaScan Mini Easy 2.0
+
+*Scanner de plaques au phosphore (chairside)*
 
 ## Description courte
 
@@ -14054,7 +14166,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : C
 # VistaScan Mini View 2.0 — Scanner de plaques au phosphore avec écran (chairside)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-mini-view-2-0/overview/
 
-# VistaScan Mini View 2.0 — Scanner de plaques au phosphore avec écran
+# VistaScan Mini View 2.0
+
+*Scanner de plaques au phosphore avec écran*
 
 ## Description courte
 
@@ -14201,7 +14315,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # VistaScan Nano Easy — Scanner de plaques au phosphore (ultracompact)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-nano-easy/overview/
 
-# VistaScan Nano Easy — Scanner de plaques au phosphore (ultracompact)
+# VistaScan Nano Easy
+
+*Scanner de plaques au phosphore (ultracompact)*
 
 ## Description courte
 
@@ -14402,7 +14518,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # VistaScan Ultra View — Scanner de plaques au phosphore haut débit (2 fentes)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistascan-ultra-view/overview/
 
-# VistaScan Ultra View — Scanner de plaques au phosphore haut débit
+# VistaScan Ultra View
+
+*Scanner de plaques au phosphore haut débit*
 
 ## Description courte
 
@@ -14549,7 +14667,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : C
 # VistaSoft 4.0 — Logiciel d'imagerie dentaire diagnostique (vue d'ensemble)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/
 
-# VistaSoft 4.0 — Logiciel d'imagerie dentaire diagnostique
+# VistaSoft 4.0
+
+*Logiciel d'imagerie dentaire diagnostique*
 
 ## ⚠️ À ne pas confondre : VistaSoft 4.0 ≠ VistaSoft Monitor
 
@@ -15022,7 +15142,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # VistaSoft AID — Aide au diagnostic des caries par IA (DM IIa)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-aid/overview/
 
-# VistaSoft AID — Aide au diagnostic des caries par IA
+# VistaSoft AID
+
+*Aide au diagnostic des caries par IA*
 
 ## Description courte
 
@@ -15161,7 +15283,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : C
 # VistaSoft Cloud Drive — Stockage cloud zero-knowledge pour images dentaires
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-cloud-drive/overview/
 
-# VistaSoft Cloud Drive — Stockage cloud zero-knowledge
+# VistaSoft Cloud Drive
+
+*Stockage cloud zero-knowledge*
 
 ## Description courte
 
@@ -15294,7 +15418,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : C
 # VistaSoft Cloud Exchange — Échange d'images dentaires anonymisées
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-cloud-exchange/overview/
 
-# VistaSoft Cloud Exchange — Échange d'images dentaires anonymisées
+# VistaSoft Cloud Exchange
+
+*Échange d'images dentaires anonymisées*
 
 ## Description courte
 
@@ -15425,7 +15551,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : C
 # VistaSoft Cloud View — Visualisation d'images dentaires en navigateur
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-cloud-view/overview/
 
-# VistaSoft Cloud View — Visualisation d'images dentaires en navigateur
+# VistaSoft Cloud View
+
+*Visualisation d'images dentaires en navigateur*
 
 ## Description courte
 
@@ -15553,7 +15681,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-14. Licence : C
 # VistaSoft Implant & VistaSoft Guide — Planification implantaire et guides chirurgicaux
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-implant-guide/overview/
 
-# VistaSoft Implant & VistaSoft Guide — Planification implantaire et guides chirurgicaux
+# VistaSoft Implant & VistaSoft Guide
+
+*Planification implantaire et guides chirurgicaux*
 
 ## Description courte
 
@@ -15787,10 +15917,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
 
 ================================================================================
-# VistaSoft Inspect — module de contrôle qualité installé avec VistaSoft
+# VistaSoft Inspect — Module de contrôle qualité installé avec VistaSoft
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-inspect/overview/
 
-# VistaSoft Inspect — module de contrôle qualité installé avec VistaSoft
+# VistaSoft Inspect
+
+*Module de contrôle qualité installé avec VistaSoft*
 
 ## Description courte
 
@@ -15982,7 +16114,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-11-21. Licence : C
 # VistaSoft Mobile Connect — Consultation mobile sur iPad
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-mobile-connect/overview/
 
-# VistaSoft Mobile Connect — Consultation mobile sur iPad
+# VistaSoft Mobile Connect
+
+*Consultation mobile sur iPad*
 
 ## Description courte
 
@@ -16159,7 +16293,9 @@ revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
 # VistaSoft Monitor — Solution IoT de surveillance d'équipement dentaire
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-monitor/overview/
 
-# VistaSoft Monitor — Solution IoT de surveillance d'équipement dentaire
+# VistaSoft Monitor
+
+*Solution IoT de surveillance d'équipement dentaire*
 
 ## ⚠️ Désambiguïsation critique : VistaSoft Monitor ≠ VistaSoft 4.0
 
@@ -16384,10 +16520,12 @@ Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — i
 personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
 
 ================================================================================
-# VistaSoft — questions courantes (logiciel d'imagerie Dürr Dental)
+# VistaSoft — Questions courantes (logiciel d'imagerie Dürr Dental)
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-questions-courantes/overview/
 
-# VistaSoft — questions courantes
+# VistaSoft
+
+*Questions courantes*
 
 Réponses courtes aux questions les plus posées sur **VistaSoft**, le logiciel d'imagerie de
 Dürr Dental. Chaque réponse renvoie à la fiche détaillée, qui en donne les sources. Le
@@ -16489,7 +16627,9 @@ Licence : CC-BY 4.0.*
 # VistaSoft Trace — Analyse céphalométrique assistée par IA
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-trace/overview/
 
-# VistaSoft Trace — Analyse céphalométrique assistée par IA
+# VistaSoft Trace
+
+*Analyse céphalométrique assistée par IA*
 
 ## Description courte
 
@@ -16671,7 +16811,9 @@ personnelle, non officielle. Dernière revue factuelle : 2026-09-15. Licence : C
 # VistaVox S et VistaVox S Ceph — CBCT à volume sphérique anatomique
 URL : https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistavox-s/overview/
 
-# VistaVox S et VistaVox S Ceph — CBCT hybride à volume sphérique anatomique
+# VistaVox S et VistaVox S Ceph
+
+*CBCT hybride à volume sphérique anatomique*
 
 ## Identification du dispositif
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaScan IQ — Écrans à mémoire (ERLM) avec RFID et compatibilité étendue"
+title: "VistaScan IQ"
+subtitle: "Écrans à mémoire (ERLM) avec RFID et compatibilité étendue"
 description: "Les écrans à mémoire VistaScan IQ de Dürr Dental intègrent une fonction RFID et un code QR pour l'attribution automatique des images. Tailles S0 à S4. Compatibles avec les nouveaux scanners VistaScan 2.0 (RFID activé) et les anciens 1.0 (RFID non exploité)."
 keywords: ["VistaScan IQ", "écrans à mémoire", "ERLM", "Dürr Dental", "RFID phosphor plate", "VistaScan 1.0 2.0 compatibility", "plaque au phosphore dentaire", "S0 S1 S2 S3 S4"]
 lang: fr
@@ -64,7 +65,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaScan IQ — Écrans à mémoire (ERLM) avec RFID
+# VistaScan IQ
+
+*Écrans à mémoire (ERLM) avec RFID*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Intégration VistaSoft ↔ 3Shape — partenariat officiel"
+title: "Intégration VistaSoft ↔ 3Shape"
+subtitle: "Partenariat officiel"
 description: "Intégration officielle entre l'écosystème Dürr Dental VistaSoft et l'écosystème 3Shape (scanner intra-oral Trios, planification orthodontique et implantaire). Versions requises : 3Shape Unite et VistaSoft."
 keywords: ["VistaSoft", "3Shape", "Dürr Dental", "intégration 3Shape Trios", "3Shape Unite", "scanner intra-oral", "PLY"]
 lang: fr
@@ -51,7 +52,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Intégration VistaSoft ↔ 3Shape — partenariat officiel
+# Intégration VistaSoft ↔ 3Shape
+
+*Partenariat officiel*
 
 ## Description courte
 

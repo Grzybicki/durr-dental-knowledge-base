@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Hygosonic — Bac à ultrasons Dürr Dental pour nettoyage des instruments"
+title: "Hygosonic"
+subtitle: "Bac à ultrasons Dürr Dental pour nettoyage des instruments"
 description: "Hygosonic est le bac à ultrasons Dürr Dental dédié à la préparation manuelle des instruments dentaires. Champ sonore optimisé, fonction Boost, dégazage. Combiné aux produits ID/MD pour une désinfection sécurisée."
 keywords: ["Hygosonic", "Dürr Dental", "bac ultrasons", "nettoyage instruments dentaires", "ID 213", "MD 555", "préparation manuelle instruments"]
 lang: fr
@@ -62,7 +63,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Hygosonic — Bac à ultrasons pour préparation des instruments
+# Hygosonic
+
+*Bac à ultrasons pour préparation des instruments*
 
 ## Description courte
 

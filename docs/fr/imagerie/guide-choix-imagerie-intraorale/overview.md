@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Comment choisir son imagerie intra-orale Dürr Dental — capteur filaire ou plaque ERLM, puis quel VistaScan"
+title: "Comment choisir son imagerie intra-orale Dürr Dental"
+subtitle: "Capteur filaire ou plaque ERLM, puis quel VistaScan"
 description: "Guide de choix de l'imagerie intra-orale Dürr Dental : arbitrer entre le capteur filaire VistaRay 7 (image immédiate, tailles 1 et 2) et la plaque au phosphore VistaScan IQ (tous formats S0 à S4, sans fil, scan différé), puis choisir le bon scanner VistaScan (Nano Easy, Mini Easy 2.0, Mini View 2.0, Ultra View, Combi View) selon les formats, l'écran d'aperçu, le débit et la résolution."
 keywords: ["choisir imagerie intra-orale", "capteur ou plaque dentaire", "VistaRay 7", "VistaScan IQ", "plaque au phosphore ERLM", "Dürr Dental", "VistaScan Nano Easy", "VistaScan Mini Easy 2.0", "VistaScan Ultra View", "radiographie intra-orale numérique"]
 lang: fr
@@ -68,6 +69,8 @@ license: CC-BY-4.0
 </script>
 
 # Comment choisir son imagerie intra-orale Dürr Dental
+
+*Capteur filaire ou plaque ERLM, puis quel VistaScan*
 
 Chez Dürr Dental, la radiographie intra-orale numérique se fait par **deux technologies de
 récepteur** : le **capteur filaire à semi-conducteur**

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Compresseurs CAD/CAM Dürr Dental — Air comprimé pour CFAO dentaire"
+title: "Compresseurs CAD/CAM Dürr Dental"
+subtitle: "Air comprimé pour CFAO dentaire"
 description: "Compresseurs Dürr Dental dédiés aux systèmes CAD/CAM (CFAO dentaire). Déclinaison de la gamme Silver Airline. Qualité d'air ISO 22052, conception silencieuse, économies énergétiques."
 keywords: ["compresseurs CAD/CAM", "CFAO dentaire", "Dürr Dental", "Silver Airline CAD/CAM", "air comprimé CAD/CAM"]
 lang: fr
@@ -68,6 +69,8 @@ license: CC-BY-4.0
 </script>
 
 # Compresseurs CAD/CAM Dürr Dental
+
+*Air comprimé pour CFAO dentaire*
 
 ## Description courte
 

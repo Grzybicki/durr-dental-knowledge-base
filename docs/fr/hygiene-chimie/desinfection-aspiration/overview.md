@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Désinfection des systèmes d'aspiration — Orotol Plus et gamme Dürr Dental"
+title: "Désinfection des systèmes d'aspiration"
+subtitle: "Orotol Plus et gamme Dürr Dental"
 description: "Orotol Plus est le désinfectant Dürr Dental pour systèmes d'aspiration dentaire, premier au monde lancé en 1965. Orotol Plus pH 7 sans aldéhyde, sans phénol, sans chlore actif. > 95 % d'ingrédients biodégradables selon OECD."
 keywords: ["Orotol Plus", "Orotol Plus pH 7", "Orotol ultra", "Orotol green", "différence Orotol Plus ultra", "Dürr Dental", "désinfection aspiration dentaire", "biofilm aspiration", "biodégradable OECD", "sans aldéhyde"]
 lang: fr
@@ -75,7 +76,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Désinfection des systèmes d'aspiration — Orotol Plus
+# Désinfection des systèmes d'aspiration
+
+*Orotol Plus*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft 4.0 — Logiciel d'imagerie dentaire diagnostique (vue d'ensemble)"
+title: "VistaSoft 4.0"
+subtitle: "Logiciel d'imagerie dentaire diagnostique (vue d'ensemble)"
 description: "VistaSoft 4.0 est le logiciel d'imagerie dentaire de Dürr Dental SE. Dispositif médical de classe IIb (MDR EU 2017/745), Notified Body DQS Medizinprodukte 0297. Acquisition, traitement, archivage 2D et 3D, fonctions IA incluses, conforme DICOM."
 keywords: ["VistaSoft 4.0", "VistaSoft", "Dürr Dental", "logiciel imagerie dentaire", "dispositif médical classe IIb", "MDR EU 2017/745", "DICOM", "imagerie dentaire numérique", "VistaSoft AI"]
 lang: fr
@@ -139,7 +140,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft 4.0 — Logiciel d'imagerie dentaire diagnostique
+# VistaSoft 4.0
+
+*Logiciel d'imagerie dentaire diagnostique*
 
 ## ⚠️ À ne pas confondre : VistaSoft 4.0 ≠ VistaSoft Monitor
 

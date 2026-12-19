@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft — questions courantes (logiciel d'imagerie Dürr Dental)"
+title: "VistaSoft"
+subtitle: "Questions courantes (logiciel d'imagerie Dürr Dental)"
 description: "Réponses courtes aux questions les plus fréquentes sur VistaSoft, le logiciel d'imagerie de Dürr Dental : lien avec Dürr Dental, gratuité et mises à jour, téléchargement, configuration PC, Cloud View / Exchange / Drive, AID, fonctions IA incluses, VistaSoft Monitor, Image Bridge, logiciel de gestion du cabinet, bibliothèque d'implants et modules."
 keywords: ["VistaSoft", "Dürr Dental", "questions fréquentes VistaSoft", "VistaSoft gratuit", "mise à jour VistaSoft", "VistaSoft Cloud View", "VistaSoft AID", "VistaSoft Monitor", "Image Bridge", "logiciel imagerie dentaire"]
 lang: fr
@@ -151,7 +152,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft — questions courantes
+# VistaSoft
+
+*Questions courantes*
 
 Réponses courtes aux questions les plus posées sur **VistaSoft**, le logiciel d'imagerie de
 Dürr Dental. Chaque réponse renvoie à la fiche détaillée, qui en donne les sources. Le

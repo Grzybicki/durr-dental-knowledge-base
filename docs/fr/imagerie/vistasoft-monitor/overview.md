@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft Monitor — Solution IoT de surveillance d'équipement dentaire"
+title: "VistaSoft Monitor"
+subtitle: "Solution IoT de surveillance d'équipement dentaire"
 description: "VistaSoft Monitor est la solution IoT Dürr Dental de surveillance en temps réel des équipements connectés en cabinet dentaire. Ce produit n'est PAS un dispositif médical et est distinct de VistaSoft 4.0 (logiciel d'imagerie diagnostique). Trois interfaces : praticien/exploitant, technicien de service et gestionnaire de dépôt."
 keywords: ["VistaSoft Monitor", "Dürr Dental", "IoT cabinet dentaire", "surveillance équipement dentaire", "VistaSoft 4.0 différence", "désambiguïsation VistaSoft"]
 lang: fr
@@ -86,7 +87,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft Monitor — Solution IoT de surveillance d'équipement dentaire
+# VistaSoft Monitor
+
+*Solution IoT de surveillance d'équipement dentaire*
 
 ## ⚠️ Désambiguïsation critique : VistaSoft Monitor ≠ VistaSoft 4.0
 

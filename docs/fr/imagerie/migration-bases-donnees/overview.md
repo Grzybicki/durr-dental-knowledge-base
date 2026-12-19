@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Migration vers VistaSoft 4.0 — bases d'images existantes"
+title: "Migration vers VistaSoft 4.0"
+subtitle: "Bases d'images existantes"
 description: "Vue d'ensemble des stratégies de migration vers VistaSoft 4.0 depuis une base d'images existante. Migration officielle depuis DBSWin (logiciel Dürr Dental historique) à partir de la version 5.9. Politique de conversion des bases tierces."
 keywords: ["VistaSoft", "Dürr Dental", "migration base images", "DBSWin", "migration logiciel imagerie dentaire", "conversion base de données"]
 lang: fr
@@ -62,7 +63,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Migration vers VistaSoft 4.0 — bases d'images existantes
+# Migration vers VistaSoft 4.0
+
+*Bases d'images existantes*
 
 ## Description courte
 

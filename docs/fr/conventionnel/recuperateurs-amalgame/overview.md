@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Récupérateurs d'amalgame Dürr Dental — CA 1, CA 2, CA 4, Sepamatic CS 1"
+title: "Récupérateurs d'amalgame Dürr Dental"
+subtitle: "CA 1, CA 2, CA 4, Sepamatic CS 1"
 description: "Récupérateurs d'amalgame Dürr Dental conformes aux exigences environnementales européennes. Modèles CA 1, CA 2, CA 4, CS 1 Combi-Sepamatic et CAS 1 Combi-séparateur. Aspiration humide ou sèche selon le modèle (CS 1 et CAS 1 : aspiration sèche, au fauteuil). Dispositifs médicaux de classe I."
 keywords: ["récupérateur amalgame", "Dürr Dental", "CA 1", "CA 2", "CA 4", "Sepamatic", "CAS 1", "séparateur amalgame", "directive EU récupération mercure dentaire"]
 lang: fr
@@ -55,6 +56,8 @@ license: CC-BY-4.0
 </script>
 
 # Récupérateurs d'amalgame Dürr Dental
+
+*CA 1, CA 2, CA 4, Sepamatic CS 1*
 
 ## Description courte
 

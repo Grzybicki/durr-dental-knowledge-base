@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Désinfection des empreintes — Hygojet et ID 213 Dürr Dental"
+title: "Désinfection des empreintes"
+subtitle: "Hygojet et ID 213 Dürr Dental"
 description: "Désinfection des empreintes dentaires : Hygojet (système clos automatisé de nettoyage et désinfection des empreintes) et ID 213 (désinfectant des instruments dentaires aldéhyde-free). Dürr Dental."
 keywords: ["Hygojet", "ID 213", "Dürr Dental", "désinfection empreintes", "désinfection instruments", "aldéhyde-free", "laveur-désinfecteur dentaire"]
 lang: fr
@@ -43,7 +44,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Désinfection des empreintes — Hygojet et ID 213
+# Désinfection des empreintes
+
+*Hygojet et ID 213*
 
 ## Hygojet — Système clos automatisé pour empreintes
 

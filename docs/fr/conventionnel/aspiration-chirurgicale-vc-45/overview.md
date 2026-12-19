@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VC 45 — Unité d'aspiration chirurgicale Dürr Dental (910 mbar, 45 l/min, 48 dB(A))"
+title: "VC 45"
+subtitle: "Unité d'aspiration chirurgicale Dürr Dental (910 mbar, 45 l/min, 48 dB(A))"
 description: "VC 45 est l'unité d'aspiration chirurgicale dentaire Dürr Dental pour l'implantologie et la chirurgie buccale. Pompe à membrane, débit 45 l/min, dépression jusqu'à 910 mbar, 48 dB(A), bocaux réutilisables autoclavables 1,5/3 L ou poche jetable 2 L. Hygiène par consommables à usage unique, sans désinfection chimique."
 keywords: ["VC 45", "Dürr Dental", "aspiration chirurgicale", "implantologie", "chirurgie buccale", "910 mbar", "pompe à membrane", "bocal autoclavable", "poche usage unique"]
 lang: fr
@@ -51,7 +52,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VC 45 — Unité d'aspiration chirurgicale Dürr Dental
+# VC 45
+
+*Unité d'aspiration chirurgicale Dürr Dental*
 
 ## Description courte
 

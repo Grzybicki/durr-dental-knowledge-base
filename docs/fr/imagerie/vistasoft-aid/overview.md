@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft AID — Aide au diagnostic des caries par IA (DM IIa)"
+title: "VistaSoft AID"
+subtitle: "Aide au diagnostic des caries par IA (DM IIa)"
 description: "VistaSoft AID est le module d'aide au diagnostic radiologique des caries par intelligence artificielle de Dürr Dental. Dispositif médical de classe IIa (MDR EU 2017/745). S'intègre à VistaSoft 4.0 et plus."
 keywords: ["VistaSoft AID", "Dürr Dental", "AI diagnostic caries", "intelligence artificielle dentaire", "dispositif médical classe IIa", "MDR EU 2017/745", "aide au diagnostic radiologique"]
 lang: fr
@@ -71,7 +72,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft AID — Aide au diagnostic des caries par IA
+# VistaSoft AID
+
+*Aide au diagnostic des caries par IA*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Système Lunos — Prophylaxie et odontologie conservatrice Dürr Dental"
+title: "Système Lunos"
+subtitle: "Prophylaxie et odontologie conservatrice Dürr Dental"
 description: "Lunos est le système Dürr Dental pour la prophylaxie dentaire et l'odontologie conservatrice : pièces à main aéropolisseur MyLunos / MyLunos Duo, poudres prophylactiques Gentle Clean et Perio Combi, pâtes de polissage, fluor, accessoires."
 keywords: ["Lunos", "MyLunos", "MyLunos Duo", "Dürr Dental", "prophylaxie dentaire", "aéropolisseur", "Gentle Clean", "Perio Combi", "Supra Perio"]
 lang: fr
@@ -65,7 +66,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Système Lunos — Prophylaxie et odontologie conservatrice
+# Système Lunos
+
+*Prophylaxie et odontologie conservatrice*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Accessoires d'aspiration Dürr Dental — Canules, tuyaux, vannes, supports"
+title: "Accessoires d'aspiration Dürr Dental"
+subtitle: "Canules, tuyaux, vannes, supports"
 description: "Accessoires complémentaires aux systèmes d'aspiration Dürr Dental : canule universelle III, supports de tuyaux, composants gros et petit tuyau, vannes de sélection crachoir/poste, kits d'installation aspiration à sec."
 keywords: ["accessoires aspiration", "Dürr Dental", "canule universelle", "tuyau aspiration", "vanne sélection crachoir", "support tuyau"]
 lang: fr
@@ -62,6 +63,8 @@ license: CC-BY-4.0
 
 
 # Accessoires d'aspiration Dürr Dental
+
+*Canules, tuyaux, vannes, supports*
 
 ## Description courte
 

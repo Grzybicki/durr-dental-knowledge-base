@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaScan Combi View — Scanner de plaques intra-oral et extra-oral (pano/céphalo)"
+title: "VistaScan Combi View"
+subtitle: "Scanner de plaques intra-oral et extra-oral (pano/céphalo)"
 description: "VistaScan Combi View est le scanner de plaques au phosphore Dürr Dental intra-oral ET extra-oral (panoramique, céphalométrique 18×24). Écran tactile 4,3 pouces, fonctionnement autonome, Wi-Fi, technologie PCS, plaques VistaScan Plus. Jusqu'à 4 plaques intra-orales simultanées."
 keywords: ["VistaScan Combi View", "Dürr Dental", "scanner plaque phosphore", "extra-oral", "panoramique", "céphalométrique", "plaques Plus", "PCS technology"]
 lang: fr
@@ -53,7 +54,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaScan Combi View — Scanner de plaques intra-oral et extra-oral
+# VistaScan Combi View
+
+*Scanner de plaques intra-oral et extra-oral*
 
 ## Description courte
 

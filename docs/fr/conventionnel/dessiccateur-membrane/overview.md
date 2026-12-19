@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Dessiccateur à membrane (colonne à fibres) — technologie et avantages vs colonne à silicate"
+title: "Dessiccateur à membrane (colonne à fibres)"
+subtitle: "Technologie et avantages vs colonne à silicate"
 description: "Le dessiccateur à membrane à fibres creuses des compresseurs Dürr Dental sèche l'air comprimé en continu (cycle 100 %, sans régénération, sans entretien). Comparaison avec la colonne à silicate (dessiccant à adsorption) : régénération, usage continu, CAD/CAM, entretien, absence de poussière."
 keywords: ["dessiccateur à membrane", "colonne à fibres membranaires", "séchage air comprimé", "Dürr Dental", "colonne à silicate", "dessiccant adsorption", "gel de silice", "point de rosée", "compresseur CAD/CAM"]
 lang: fr
@@ -46,6 +47,8 @@ license: CC-BY-4.0
 </script>
 
 # Dessiccateur à membrane (colonne à fibres membranaires)
+
+*Technologie et avantages vs colonne à silicate*
 
 Le **dessiccateur à membrane** est la technologie de **séchage de l'air comprimé** montée sur
 les compresseurs Dürr Dental ([Silver Airline](/durr-dental-knowledge-base/docs/fr/conventionnel/silver-airline/overview/),

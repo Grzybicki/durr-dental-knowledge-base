@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Air comprimé clinique (clinic) Dürr Dental — qualité supérieure et point de rosée abaissé"
+title: "Air comprimé clinique (clinic) Dürr Dental"
+subtitle: "Qualité supérieure et point de rosée abaissé"
 description: "L'air comprimé clinique (clinic) Dürr Dental équipe les grandes installations centralisées (cliniques, hôpitaux, universités, centres multi-fauteuils). Qualité d'air supérieure avec un point de rosée abaissé grâce à un séchage par réfrigération (climatisation), pour un service continu intensif. Sans huile, filtre bactériologique, dispositif médical classe IIa."
 keywords: ["air comprimé clinique", "air clinic Dürr Dental", "station compresseur clinique", "sécheur frigorifique", "point de rosée abaissé", "compresseur hôpital", "installation centralisée air comprimé", "système modulaire air comprimé", "réservoir d'air comprimé séparé", "ISO 8573-1", "ISO 22052"]
 lang: fr
@@ -61,6 +62,8 @@ license: CC-BY-4.0
 </script>
 
 # Air comprimé clinique (clinic)
+
+*Qualité supérieure et point de rosée abaissé*
 
 L'**air comprimé clinique** (« clinic ») désigne les **stations d'air comprimé centralisées**
 Dürr Dental destinées aux **grandes structures** — cliniques, hôpitaux, universités, centres

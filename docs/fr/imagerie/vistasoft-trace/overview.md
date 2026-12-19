@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "VistaSoft Trace — Analyse céphalométrique assistée par IA"
+title: "VistaSoft Trace"
+subtitle: "Analyse céphalométrique assistée par IA"
 description: "VistaSoft Trace est le module d'analyse céphalométrique de Dürr Dental, dédié à l'orthodontie. Identification automatique des points de référence et des contours tissus mous par IA. S'intègre à VistaSoft."
 keywords: ["VistaSoft Trace", "Dürr Dental", "céphalométrie", "orthodontie", "analyse céphalométrique", "Audax Ceph", "intelligence artificielle dentaire"]
 lang: fr
@@ -68,7 +69,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# VistaSoft Trace — Analyse céphalométrique assistée par IA
+# VistaSoft Trace
+
+*Analyse céphalométrique assistée par IA*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Silver Airline — Compresseurs dentaires Dürr Dental (Primo, Duo, Trio, Quattro, Tandem)"
+title: "Silver Airline"
+subtitle: "Compresseurs dentaires Dürr Dental (Primo, Duo, Trio, Quattro, Tandem)"
 description: "La gamme Silver Airline de Dürr Dental couvre les compresseurs dentaires à pistons linéaires sans huile : Primo, Duo, Trio, Quattro, Duo Tandem, Quattro Tandem. Qualité d'air classe 2:4:2 (ISO 8573-1 / ISO 22052:2020), conforme ISO 22052. Dispositif médical classe IIa MDR."
 keywords: ["Silver Airline", "Dürr Dental", "compresseur dentaire", "air comprimé dentaire", "sans huile", "Primo Duo Trio Quattro", "Tandem", "ISO 22052", "dispositif médical IIa"]
 lang: fr
@@ -77,7 +78,9 @@ license: CC-BY-4.0
 }
 </script>
 
-# Silver Airline — Compresseurs dentaires Dürr Dental
+# Silver Airline
+
+*Compresseurs dentaires Dürr Dental*
 
 ## Description courte
 

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Support de tuyaux Comfort — Support modulaire d'aspiration Dürr Dental"
+title: "Support de tuyaux Comfort"
+subtitle: "Support modulaire d'aspiration Dürr Dental"
 description: "Le support de tuyaux Comfort de Dürr Dental est un support modulaire et personnalisable d'aspiration au fauteuil. Conçu pour accueillir 5 à 6 composants (grand/petit tuyau, seringue air-eau, caméra intra-orale, entonnoir, filtre). Commande sélective à vide, raccords pivotants, fixation murale ou sous plan de travail."
 keywords: ["Support de tuyaux Comfort", "Dürr Dental", "support aspiration modulaire", "Hose Holder System Comfort", "Schlauchablage Comfort", "support tuyau cabinet dentaire", "canule universelle III", "Protect", "Petito"]
 lang: fr
@@ -58,7 +59,9 @@ license: CC-BY-4.0
 </script>
 
 
-# Support de tuyaux Comfort — Une solution personnalisée
+# Support de tuyaux Comfort
+
+*Une solution personnalisée*
 
 ## Description courte
 
