@@ -3,7 +3,7 @@ layout: default
 title: "Hygosuc"
 subtitle: "Désinfection automatisée du circuit d'aspiration (Dürr Dental)"
 title_keyword: "désinfection du circuit d'aspiration"
-description: "Hygosuc de Dürr Dental dose et fournit automatiquement une solution désinfectante prête à l'emploi pour le nettoyage et la désinfection du système d'aspiration dentaire. Dispositif médical de classe IIa. Modèles basis, CDS 1 et CDS 60, journalisation logicielle."
+description: "Hygosuc de Dürr Dental dose et fournit automatiquement une solution désinfectante prête à l'emploi. Pour le nettoyage et la désinfection du système d'aspiration dentaire. Dispositif médical de classe IIa. Modèles basis, CDS 1 et CDS 60, journalisation logicielle."
 keywords: ["Hygosuc", "Dürr Dental", "désinfection aspiration automatisée", "Orotol plus", "CDS 1", "CDS 60", "circuit d'aspiration dentaire", "dispositif médical IIa"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/hygiene-chimie/hygosuc/overview/

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Intégration VistaSoft 4.0 avec les logiciels de gestion de cabinet (PMS)"
-description: "Vue d'ensemble de l'intégration de VistaSoft 4.0 avec les logiciels de gestion de cabinet (Practice Management Systems / PMS) : les interfaces natives VDDS-media, BDW et patimport.txt, les services DICOM, et le module séparé Patient Bridge. Couverture universelle visée."
+description: "Vue d'ensemble de l'intégration de VistaSoft 4.0 avec les logiciels de gestion de cabinet (Practice Management Systems / PMS). Interfaces natives VDDS-media, BDW et patimport.txt, services DICOM, et module séparé Patient Bridge. Couverture universelle visée."
 keywords: ["VistaSoft", "Dürr Dental", "intégration PMS", "logiciel gestion cabinet", "Patient Bridge", "VDDS", "BDW", "DICOM"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/integration-pms/overview/

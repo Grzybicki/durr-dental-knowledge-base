@@ -2,7 +2,7 @@
 layout: default
 title: "Intégration VistaSoft ↔ 3Shape"
 subtitle: "Partenariat officiel"
-description: "Intégration officielle entre l'écosystème Dürr Dental VistaSoft et l'écosystème 3Shape (scanner intra-oral Trios, planification orthodontique et implantaire). Versions requises : 3Shape Unite et VistaSoft."
+description: "Intégration officielle entre l'écosystème Dürr Dental VistaSoft et l'écosystème 3Shape. Scanner intra-oral Trios, planification orthodontique et implantaire. Versions requises : 3Shape Unite et VistaSoft."
 keywords: ["VistaSoft", "3Shape", "Dürr Dental", "intégration 3Shape Trios", "3Shape Unite", "scanner intra-oral", "PLY"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/integration-3shape/overview/

@@ -4,6 +4,15 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.9] — 2026-12-19
+
+### Amélioré — Première phrase des descriptions lisible dans Google
+
+Google affiche environ 155 caractères de la description. Sur 28 fiches, la première phrase était
+plus longue et se trouvait coupée en plein milieu. Elle est redécoupée pour se terminer avant
+155 caractères, sans rien retirer ni ajouter (mêmes informations, mêmes termes ; quelques mots
+de liaison changés). Descriptions de longueur inchangée pour les IA ; `llms.txt` régénéré.
+
 ## [0.31.8] — 2026-12-19
 
 ### Amélioré — Mot-clé dans le titre Google des fiches au nom court

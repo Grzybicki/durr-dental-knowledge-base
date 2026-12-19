@@ -2,7 +2,7 @@
 layout: default
 title: "Comment choisir son imagerie extra-orale Dürr Dental"
 subtitle: "Panoramique seul (VistaPano) ou CBCT hybride (VistaVox)"
-description: "Guide de choix de l'imagerie extra-orale Dürr Dental : arbitrer entre le panoramique 2D seul (VistaPano S 2.0) et le CBCT 3D hybride (VistaVox S, qui intègre aussi le panoramique 2D), puis le besoin ou non d'un module céphalométrique (Ceph) pour l'orthodontie."
+description: "Guide de choix de l'imagerie extra-orale Dürr Dental : panoramique 2D seul (VistaPano S 2.0) ou CBCT 3D hybride (VistaVox S). Le VistaVox S intègre aussi le panoramique 2D. Puis le besoin ou non d'un module céphalométrique (Ceph) pour l'orthodontie."
 keywords: ["choisir imagerie extra-orale", "panoramique ou CBCT", "VistaPano S 2.0", "VistaVox S", "CBCT dentaire", "Dürr Dental", "céphalométrie", "radiographie panoramique numérique"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/guide-choix-imagerie-extraorale/overview/

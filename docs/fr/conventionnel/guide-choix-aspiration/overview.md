@@ -2,7 +2,7 @@
 layout: default
 title: "Comment choisir une aspiration dentaire Dürr Dental"
 subtitle: "Guide de dimensionnement"
-description: "Guide de choix d'une aspiration dentaire Dürr Dental : dimensionner sur le débit à la canule (300–350 l/min par praticien travaillant simultanément), choisir humide (VS/VSA) ou sec (V), gérer la contrainte électrique mono/triphasé, la distance maximale fauteuil-moteur, la pose en étoile, l'évolutivité Tandem et la supervision réseau."
+description: "Guide de choix d'une aspiration dentaire Dürr Dental : dimensionner sur le débit à la canule (300–350 l/min par praticien travaillant simultanément). Choisir humide (VS/VSA) ou sec (V), gérer la contrainte électrique mono/triphasé, la distance maximale fauteuil-moteur, la pose en étoile, l'évolutivité Tandem et la supervision réseau."
 keywords: ["choisir aspiration dentaire", "dimensionnement aspiration", "Dürr Dental", "Tyscor", "débit canule 300 l/min", "aspiration humide sèche", "VS 300", "Tyscor VS 2", "aspiration cabinet dentaire", "pose en étoile"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-aspiration/overview/

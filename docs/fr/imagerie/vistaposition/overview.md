@@ -3,7 +3,7 @@ layout: default
 title: "VistaPosition PSP"
 subtitle: "Angulateurs colorés (technique des plans parallèles) pour plaques ERLM et capteurs"
 title_keyword: "angulateurs colorés"
-description: "VistaPosition PSP (modèle RWT01…) est le système d'angulateurs et de positionneurs Dürr Dental pour la technique des plans parallèles en radiographie intra-orale, dédié aux plaques au phosphore (PSP/ERLM) et aux capteurs. Code couleur par indication : antérieur bleu, postérieur jaune, bite-wing rouge, endo vert. Bras en titane (−40 % de poids) ou acier inoxydable. Dispositif médical de classe I, autoclavable."
+description: "VistaPosition PSP est le système d'angulateurs et de positionneurs Dürr Dental pour la technique des plans parallèles en radiographie intra-orale. Modèle RWT01…, dédié aux plaques au phosphore (PSP/ERLM) et aux capteurs. Code couleur par indication : antérieur bleu, postérieur jaune, bite-wing rouge, endo vert. Bras en titane (−40 % de poids) ou acier inoxydable. Dispositif médical de classe I, autoclavable."
 keywords: ["VistaPosition", "VistaPosition PSP", "RWT01", "Dürr Dental", "angulateur dentaire", "technique des plans parallèles", "positionneur ERLM", "PSP holder", "kit angulateurs couleurs", "bras titane", "rétro-alvéolaire", "bite-wing", "endo", "ID 212"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistaposition/overview/

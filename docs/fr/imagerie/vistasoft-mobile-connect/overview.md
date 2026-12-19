@@ -2,7 +2,7 @@
 layout: default
 title: "VistaSoft Mobile Connect"
 subtitle: "Consultation mobile sur iPad"
-description: "VistaSoft Mobile Connect est le module Dürr Dental qui permet la consultation mobile des images dentaires (radiographies et caméras) sur iPad via l'application 'DÜRR DENTAL Imaging'. Compatible VistaSoft 2.0+ et DBSWin 5.4+."
+description: "VistaSoft Mobile Connect est le module Dürr Dental de consultation mobile des images dentaires (radiographies et caméras) sur iPad. Via l'application 'DÜRR DENTAL Imaging'. Compatible VistaSoft 2.0+ et DBSWin 5.4+."
 keywords: ["VistaSoft Mobile Connect", "VistaSoft MobileConnect", "Dürr Dental Imaging App", "consultation iPad", "imagerie dentaire mobile", "iPadOS"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-mobile-connect/overview/

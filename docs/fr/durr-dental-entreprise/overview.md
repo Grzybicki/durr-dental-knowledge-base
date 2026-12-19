@@ -2,7 +2,7 @@
 layout: default
 title: "Dürr Dental SE"
 subtitle: "Présentation de l'entreprise et histoire"
-description: "Dürr Dental SE est une entreprise familiale allemande fondée en 1941 par les frères Karl et Wilhelm Dürr, spécialisée dans les solutions complètes pour le marché dentaire (imagerie, air comprimé, aspiration, hygiène). Siège à Bietigheim-Bissingen. Plus de 1 400 collaborateurs, 174 pays."
+description: "Dürr Dental SE est une entreprise familiale allemande fondée en 1941 par les frères Karl et Wilhelm Dürr. Spécialisée dans les solutions complètes pour le marché dentaire (imagerie, air comprimé, aspiration, hygiène). Siège à Bietigheim-Bissingen. Plus de 1 400 collaborateurs, 174 pays."
 keywords: ["Dürr Dental SE", "histoire entreprise dentaire", "Bietigheim-Bissingen", "1941 Karl Wilhelm Dürr", "famille Dürrstein", "Dürr Dental France Nanterre"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/durr-dental-entreprise/overview/

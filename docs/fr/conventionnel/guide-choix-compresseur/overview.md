@@ -2,7 +2,7 @@
 layout: default
 title: "Comment choisir un compresseur dentaire Dürr Dental"
 subtitle: "Guide de dimensionnement"
-description: "Guide de choix d'un compresseur dentaire Dürr Dental : dimensionner sur le débit d'air (pas sur la cuve), selon le nombre de postes et d'opérateurs travaillant simultanément. Sélection par nombre de praticiens, différence Tornado / Silver Airline, cas CAD/CAM (compresseur dédié, dessiccateur à membrane), conditions d'installation."
+description: "Guide de choix d'un compresseur dentaire Dürr Dental : dimensionner sur le débit d'air (pas sur la cuve). Selon le nombre de postes et d'opérateurs travaillant simultanément. Sélection par nombre de praticiens, différence Tornado / Silver Airline, cas CAD/CAM (compresseur dédié, dessiccateur à membrane), conditions d'installation."
 keywords: ["choisir compresseur dentaire", "dimensionnement compresseur", "Dürr Dental", "débit air comprimé", "nombre de praticiens", "Tornado", "Silver Airline", "compresseur CAD/CAM", "installation compresseur"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/guide-choix-compresseur/overview/
