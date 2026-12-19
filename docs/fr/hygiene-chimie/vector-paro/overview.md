@@ -2,6 +2,7 @@
 layout: default
 title: "Vector Paro"
 subtitle: "Thérapie parodontale ultrasonique atraumatique Dürr Dental"
+title_keyword: "thérapie parodontale ultrasonique"
 description: "Vector Paro est le système Dürr Dental de thérapie parodontale ultrasonique atraumatique. Anneau de résonance Vector unique qui redirige l'oscillation en mouvement linéaire. Traitement parodontites et péri-implantites. Plus de 25 ans d'expérience."
 keywords: ["Vector Paro", "Dürr Dental", "thérapie parodontale", "ultrasons parodontologie", "vibration deflection", "anneau de résonance Vector", "parodontite", "péri-implantite"]
 lang: fr

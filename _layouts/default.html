@@ -15,11 +15,13 @@
   {%- comment -%} Titre sans le suffixe « | site.title » de jekyll-seo-tag : Google coupe vers
   60 caractères et le suffixe (29 car.) était tronqué sur 82 pages sur 83. {%- endcomment %}
   {%- comment -%} Fiches : title = nom de l'appareil ou de la gamme, subtitle = description.
-  <title> = « nom — sous-titre » s'il tient en 65 caractères, sinon le nom seul. {%- endcomment %}
+  <title> = « nom — sous-titre » s'il tient en 65 caractères, sinon « nom — title_keyword »
+  (mot-clé court tiré du sous-titre), sinon le nom seul. {%- endcomment %}
   {%- assign html_title = page.title | default: site.title %}
   {%- if page.subtitle %}
     {%- assign full_title = page.title | append: " — " | append: page.subtitle %}
-    {%- if full_title.size <= 65 %}{% assign html_title = full_title %}{% endif %}
+    {%- if full_title.size <= 65 %}{% assign html_title = full_title %}
+    {%- elsif page.title_keyword %}{% assign html_title = page.title | append: " — " | append: page.title_keyword %}{% endif %}
   {%- endif %}
   <title>{{ html_title | escape }}</title>
   {% seo title=false %}

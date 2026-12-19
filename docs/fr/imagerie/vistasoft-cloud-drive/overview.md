@@ -2,6 +2,7 @@
 layout: default
 title: "VistaSoft Cloud Drive"
 subtitle: "Stockage cloud zero-knowledge pour images dentaires"
+title_keyword: "stockage cloud zero-knowledge"
 description: "VistaSoft Cloud Drive est le module Dürr Dental de stockage cloud des images dentaires. Architecture zero-knowledge : le fournisseur ne dispose pas des clés permettant de déchiffrer les données. S'intègre à VistaSoft."
 keywords: ["VistaSoft Cloud Drive", "Dürr Dental", "stockage cloud dentaire", "zero-knowledge", "chiffrement bout en bout", "Cloud Drive"]
 lang: fr

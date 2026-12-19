@@ -2,6 +2,7 @@
 layout: default
 title: "VistaSoft Inspect"
 subtitle: "Module de contrôle qualité installé avec VistaSoft"
+title_keyword: "module de contrôle qualité"
 description: "VistaSoft Inspect est le module Dürr Dental de contrôle qualité radiographique, installé avec VistaSoft : contrôle du moniteur, contrôles d'acceptation et de qualité (constance) des appareils de radiographie, contrôle de qualité des écrans à mémoire."
 keywords: ["VistaSoft Inspect", "Dürr Dental", "VistaSoft", "contrôle qualité radiographique", "contrôle d'acceptation", "contrôle de constance", "contrôle de qualité", "contrôle du moniteur", "contrôle de qualité du film", "DIN 6868", "IEC 61223-3-7", "VistaVox S"]
 lang: fr

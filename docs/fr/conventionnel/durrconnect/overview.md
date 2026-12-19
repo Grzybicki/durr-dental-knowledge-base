@@ -2,6 +2,7 @@
 layout: default
 title: "DürrConnect"
 subtitle: "Système d'intégration et de raccordement pour aspiration dentaire"
+title_keyword: "raccordement pour aspiration dentaire"
 description: "DürrConnect est le système Dürr Dental d'intégration et de raccordement des composants d'aspiration dentaire. Plus de 120 éléments de raccordement (version standard) ou 160 (spéciale). Compatible avec toute la gamme aspiration."
 keywords: ["DürrConnect", "Dürr Dental", "intégration aspiration", "raccords aspiration", "système de raccordement", "tuyaux dentaires", "fixations"]
 lang: fr

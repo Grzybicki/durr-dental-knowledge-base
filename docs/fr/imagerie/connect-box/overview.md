@@ -2,6 +2,7 @@
 layout: default
 title: "Connect Box"
 subtitle: "Passerelle d'intégration des équipements vers VistaSoft Monitor"
+title_keyword: "passerelle vers VistaSoft Monitor"
 description: "Connect Box est l'appareil Dürr Dental qui permet d'intégrer dans VistaSoft Monitor des équipements dentaires existants (compresseurs, aspiration, autres) sans interface réseau native. Connexion LAN ou WLAN. Compatible cross-fabricant."
 keywords: ["Connect Box", "Dürr Dental", "VistaSoft Monitor IoT", "intégration équipement", "passerelle réseau", "LAN WLAN", "rétrofit IoT cabinet dentaire"]
 lang: fr

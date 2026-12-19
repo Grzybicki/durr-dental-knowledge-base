@@ -2,6 +2,7 @@
 layout: default
 title: "Hygobox, Hygopac et Hygofol"
 subtitle: "Transport, emballage et stockage stérile Dürr Dental"
+title_keyword: "emballage stérile"
 description: "Hygobox (transport et désinfection des instruments), Hygopac et Hygopac Plus / View (soudeuses pour emballage stérile DIN EN ISO 11607-2), Hygofol (emballage stérile), Hygoprint (documentation)."
 keywords: ["Hygobox", "Hygopac", "Hygopac Plus", "Hygopac View", "Hygofol", "Hygoprint", "Dürr Dental", "soudeuse emballage stérile", "DIN EN ISO 11607-2"]
 lang: fr

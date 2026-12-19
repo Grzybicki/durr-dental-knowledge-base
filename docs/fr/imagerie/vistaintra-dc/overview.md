@@ -2,6 +2,7 @@
 layout: default
 title: "VistaIntra DC"
 subtitle: "Générateur de rayons X intraoral à courant continu"
+title_keyword: "générateur de rayons X intraoral"
 description: "VistaIntra DC est le générateur de rayons X intraoral Dürr Dental à technologie DC (courant continu). Doses pré-programmées par région dentaire. Réduction de la dose patient > 25 % vs générateurs AC conventionnels."
 keywords: ["VistaIntra DC", "Dürr Dental", "générateur rayons X intraoral", "DC technology", "radiographie intraorale", "réduction dose", "AC vs DC"]
 lang: fr

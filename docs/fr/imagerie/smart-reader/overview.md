@@ -2,6 +2,7 @@
 layout: default
 title: "VistaScan Smart Reader"
 subtitle: "Lecteur RFID USB pour attribution patient/plaque"
+title_keyword: "lecteur RFID USB"
 description: "VistaScan Smart Reader est le lecteur RFID USB Dürr Dental qui associe une plaque VistaScan IQ à un patient dans VistaSoft avant l'acquisition. Workflow automatisé, scan multi-patients dans n'importe quel ordre, attribution automatique."
 keywords: ["VistaScan Smart Reader", "Dürr Dental", "lecteur RFID USB", "attribution plaque patient", "workflow VistaSoft IQ", "VistaScan IQ", "automation imagerie dentaire"]
 lang: fr

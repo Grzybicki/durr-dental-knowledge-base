@@ -2,6 +2,7 @@
 layout: default
 title: "Patient Bridge"
 subtitle: "Interface VistaSoft vers les logiciels de gestion de cabinet"
+title_keyword: "interface vers les logiciels de cabinet"
 description: "Patient Bridge est un module optionnel de VistaSoft 4.0 qui reprend les données patient d'un logiciel tiers (WinForms/WPF, ex. logiciel de facturation) par mapping de champs à l'écran. Distinct des interfaces natives VDDS-media, BDW et patimport.txt. Manuel public 2110100028."
 keywords: ["Patient Bridge", "VistaSoft 4.0", "Dürr Dental", "reprise de données patient", "logiciel de facturation", "WinForms", "WPF", "logiciel de gestion de cabinet", "intégration cabinet dentaire"]
 lang: fr

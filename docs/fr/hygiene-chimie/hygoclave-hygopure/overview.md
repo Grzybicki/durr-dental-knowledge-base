@@ -2,6 +2,7 @@
 layout: default
 title: "Hygoclave et Hygopure"
 subtitle: "Stérilisation et traitement de l'eau Dürr Dental"
+title_keyword: "stérilisation et traitement de l'eau"
 description: "Hygoclave 40, Hygoclave 50, Hygoclave 90 sont les stérilisateurs vapeur Dürr Dental classe B pour cabinets dentaires. Hygopure 90 et Hygodem 90 sont les systèmes de traitement d'eau (DI) pour l'alimentation des stérilisateurs."
 keywords: ["Hygoclave 40", "Hygoclave 50", "Hygoclave 90", "Dürr Dental", "stérilisateur dentaire", "classe B", "Hygopure 90", "Hygodem 90", "eau déminéralisée DI", "V4A inox"]
 lang: fr

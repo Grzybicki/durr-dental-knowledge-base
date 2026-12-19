@@ -2,6 +2,7 @@
 layout: default
 title: "VistaScan Ultra View"
 subtitle: "Scanner de plaques au phosphore haut débit (2 fentes)"
+title_keyword: "scanner de plaques haut débit"
 description: "VistaScan Ultra View est le scanner de plaques au phosphore haut de gamme Dürr Dental : deux fentes de numérisation pour lire deux plaques simultanément, écran tactile 7 pouces, fonctionnement autonome, technologie PCS, plaques IQ, formats S0 à S4, Wi-Fi."
 keywords: ["VistaScan Ultra View", "Dürr Dental", "scanner plaque phosphore", "PCS technology", "2 fentes", "haut débit", "écran tactile", "image plate scanner"]
 lang: fr

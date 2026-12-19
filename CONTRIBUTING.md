@@ -73,6 +73,7 @@ Chaque page doit contenir ce frontmatter YAML, complété :
 layout: default
 title: "Nom de l'appareil ou de la gamme"
 subtitle: "Description courte (affichée sous le titre de la page)"
+title_keyword: "mot-clé court tiré du sous-titre (si « titre — sous-titre » dépasse 65 caractères)"
 description: "Description SEO 150-250 caractères, factuelle, mentionnant produit + catégorie + statut."
 keywords: ["mot-clé 1", "mot-clé 2", "Dürr Dental"]
 lang: fr

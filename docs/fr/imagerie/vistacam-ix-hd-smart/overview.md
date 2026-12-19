@@ -2,6 +2,7 @@
 layout: default
 title: "VistaCam iX HD Smart"
 subtitle: "Caméra intraorale HD avec têtes interchangeables"
+title_keyword: "caméra intraorale HD"
 description: "VistaCam iX HD Smart est la caméra intraorale haute résolution Dürr Dental avec système de têtes interchangeables (Cam, Proof, Proxi). Autofocus variable, vidéo HD, intégration directe avec VistaSoft."
 keywords: ["VistaCam iX HD Smart", "Dürr Dental", "caméra intraorale", "HD intraoral camera", "têtes interchangeables", "autofocus", "Cam Proof Proxi"]
 lang: fr

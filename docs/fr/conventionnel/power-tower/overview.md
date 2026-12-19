@@ -2,6 +2,7 @@
 layout: default
 title: "Power Tower"
 subtitle: "Air comprimé et aspiration combinés sur surface minimale"
+title_keyword: "air comprimé et aspiration combinés"
 description: "Power Tower est la gamme Dürr Dental qui combine compresseur et aspiration dans un seul châssis. Power Tower Silence (120/02, 120/04, 120/12) + Power Tower View (VS/V 600, 900, 1200) en versions 230 V et 400 V. Footprint 0.3-0.4 m²."
 keywords: ["Power Tower", "Dürr Dental", "compresseur aspiration combinés", "Power Tower Silence", "Power Tower View", "Power Tower Silence 120", "PTS 105"]
 lang: fr

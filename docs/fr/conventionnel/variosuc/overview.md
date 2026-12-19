@@ -2,6 +2,7 @@
 layout: default
 title: "Variosuc"
 subtitle: "Aspiration mobile de brouillard de spray Dürr Dental (300 l/min)"
+title_keyword: "aspiration mobile de brouillard de spray"
 description: "Variosuc est l'aspiration intra-orale mobile de brouillard de spray Dürr Dental (300 l/min) pour un fauteuil, prête à l'emploi (plug & play). Basée sur la technologie VS 300 / VSA 300 sur roulettes avec support Comfort et capot d'insonorisation. Variante VS (sans amalgame) ou VSA (avec récupération d'amalgame). Filtre viro-bactérien HEPA H13 intégré. Dispositif médical IIa."
 keywords: ["Variosuc", "Dürr Dental", "aspiration mobile", "brouillard de spray", "300 l/min", "aérosol", "VS 300", "VSA 300", "support Comfort", "HEPA H13"]
 lang: fr

@@ -2,6 +2,7 @@
 layout: default
 title: "VistaVox S et VistaVox S Ceph"
 subtitle: "CBCT à volume sphérique anatomique"
+title_keyword: "CBCT à volume sphérique"
 description: "VistaVox S est l'appareil CBCT hybride Dürr Dental à volume sphérique anatomique (Ø 130 × 85 mm), capteur CsI 49,5 µm, technologie S-Pan. Couvre molaires postérieures. 17 programmes panoramiques. Version Ceph avec module céphalométrique."
 keywords: ["VistaVox S", "VistaVox S Ceph", "Dürr Dental", "CBCT", "Cone Beam CT", "tomographie volumique", "imagerie dentaire 3D", "S-Pan", "volume sphérique anatomique"]
 lang: fr

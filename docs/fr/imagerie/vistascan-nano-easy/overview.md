@@ -2,6 +2,7 @@
 layout: default
 title: "VistaScan Nano Easy"
 subtitle: "Scanner de plaques au phosphore (ultracompact)"
+title_keyword: "scanner de plaques au phosphore"
 description: "VistaScan Nano Easy est le scanner de plaques au phosphore le plus compact de la gamme Dürr Dental. Tailles intraorales 0, 1, 2. Conçu pour installation au fauteuil. Scan + effacement en une seule étape pour préparation de l'acquisition suivante."
 keywords: ["VistaScan Nano Easy", "Dürr Dental", "scanner plaque phosphore", "chairside ultracompact", "image plate scanner"]
 lang: fr

@@ -4,6 +4,16 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.8] — 2026-12-19
+
+### Amélioré — Mot-clé dans le titre Google des fiches au nom court
+
+Demande du mainteneur (« VC 65 — aspiration chirurgicale ») : 37 fiches dont le titre Google
+se réduisait au nom (« VC 65 », « Variosuc », « Hygosonic »…) reçoivent un champ `title_keyword`,
+mot-clé court **repris de leur sous-titre** (aucune information nouvelle). `<title>` =
+« nom — mot-clé » quand « nom — sous-titre » dépasse 65 caractères. Page, H1 et sous-titre
+inchangés. Les 18 fiches au nom déjà descriptif (guides, accessoires, désinfection…) gardent le nom seul.
+
 ## [0.31.7] — 2026-12-19
 
 ### Modifié — Titre = nom de l'appareil ou de la gamme, description en sous-titre

@@ -2,6 +2,7 @@
 layout: default
 title: "Hygowater"
 subtitle: "Traitement de l'eau des fauteuils dentaires Dürr Dental"
+title_keyword: "traitement de l'eau des fauteuils"
 description: "Hygowater est le système Dürr Dental de décontamination de l'eau des fauteuils dentaires. Élimine les micro-organismes par filtration et électrolyse, sans produit chimique. < 100 UFC/ml. Validé par la Faculté dentaire de Strasbourg."
 keywords: ["Hygowater", "Dürr Dental", "traitement eau fauteuil dentaire", "décontamination eau", "biofilm fauteuil", "électrolyse", "UFC", "Strasbourg validation"]
 lang: fr

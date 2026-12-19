@@ -2,6 +2,7 @@
 layout: default
 title: "VistaScan Mini View 2.0"
 subtitle: "Scanner de plaques au phosphore avec écran (chairside)"
+title_keyword: "scanner de plaques avec écran"
 description: "VistaScan Mini View 2.0 est le scanner de plaques au phosphore Dürr Dental avec écran en verre (ScanManager + infos patient) et travail sans ordinateur. Technologie PCS, plaques IQ, tous formats S0 à S4, Wi-Fi. Édition SmartScan avec 2 VistaScan Smart Reader inclus."
 keywords: ["VistaScan Mini View 2.0", "Dürr Dental", "scanner plaque phosphore", "PCS technology", "SmartScan", "Smart Reader", "chairside scanner écran"]
 lang: fr
