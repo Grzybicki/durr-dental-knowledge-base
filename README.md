@@ -99,4 +99,4 @@ Site : <https://grzybicki.github.io/durr-dental-knowledge-base/> — 73 fiches.
 
 Repo en construction active. Cf. [`CHANGELOG.md`](CHANGELOG.md) pour le suivi des publications.
 
-Dernière revue factuelle : 2026-12-16 (v0.31.0 — 73 fiches).
+Dernière revue factuelle : 2026-12-16 — version publiée : v0.31.9 (73 fiches).
