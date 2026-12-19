@@ -306,6 +306,15 @@ ISO 65U). Verbatim de la documentation officielle Dürr Dental : un Tornado
   d'usine avec un filtre bactérien**, mais **uniquement avec un filtre fin**.
   Pour la conformité ISO 22052, il doit être équipé d'un **dessiccateur à
   membranes** et d'un **filtre bactériologique installé a posteriori**.
+- **Où se place le filtre** : dans le **boîtier de filtre du dessiccateur à
+  membranes**, à la place du filtre fin (notice `5180300004L03`, § 13.5 :
+  « Filtre bactériologique, resp. filtre fin »). C'est le **même filtre
+  `1650100172`** (ULPA U16 / ISO 65U) que sur la gamme Silver Airline, où il
+  est en revanche fourni de série.
+- La conformité ISO 22052 n'est donc possible que sur les **versions avec
+  dessiccateur à membranes** (`5182300001`, `5186300001`, `5282300001`,
+  `5286300001`, `4282300001`) : les versions sans dessiccateur n'ont pas ce
+  logement de filtre.
 - Même principe sur les **générations antérieures** (Tornado 1 / 2 / 2+) :
   le **kit de filtres bactériologiques** (`5180-980-61` pour Tornado 1 et 2,
   `4280-980-61` pour Tornado 4) permet d'atteindre les exigences ISO 22052 (voir [fiche filtres HEPA / ULPA](/durr-dental-knowledge-base/docs/fr/conventionnel/filtres-hepa-ulpa-compresseurs/overview/)).

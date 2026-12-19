@@ -4,6 +4,14 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.32.1] — 2026-12-19
+
+### Précisé — Emplacement du filtre bactériologique du Tornado
+
+`tornado` : le filtre bactériologique se place dans le boîtier du dessiccateur à membranes, à la
+place du filtre fin (notice `5180300004L03` § 13.5) ; même filtre `1650100172` que la Silver Airline
+(où il est de série). Conformité ISO 22052 possible uniquement sur les versions avec dessiccateur.
+
 ## [0.32.0] — 2026-12-19
 
 ### Corrigé — Filtre bactériologique du NEW Tornado (revue factuelle)
