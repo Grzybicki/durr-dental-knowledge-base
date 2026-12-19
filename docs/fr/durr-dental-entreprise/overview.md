@@ -57,7 +57,7 @@ source_documents:
     url: "https://annuaire-entreprises.data.gouv.fr/entreprise/durr-dental-france-311995609"
     type: "registre INSEE / SIRENE"
     language: "fr"
-last_factual_review: 2026-09-14
+last_factual_review: 2026-12-19
 last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
@@ -177,7 +177,7 @@ Source officielle : <https://www.duerrdental.com/en/company/duerr-dental-se/mile
 | **2022** | **Silver Airline** récompensé par le **German Design Award 2022** ([fiche Silver Airline](/durr-dental-knowledge-base/docs/fr/conventionnel/silver-airline/overview/)). |
 | **2024** | Lancement de **VistaSoft 4.0** ([fiche VistaSoft](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-4-0/overview/)) — refonte du logiciel d'imagerie diagnostique 2D/3D, DM classe IIb. |
 | **2025** | Nouvelle génération **NEW Tornado** ([fiche Tornado](/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/)) — récompensée par l'**Innovations-Champion Award 2025** (1ʳᵉ place). **60 ans d'Orotol** et de l'aspiration sans huile. |
-| **2026** | **NEW Tornado** récompensé par le **German Design Award 2026**. Tous les compresseurs Dürr Dental livrés sont équipés **de série** d'un filtre HEPA H14 / ULPA U16 (ISO 65U). |
+| **2026** | **NEW Tornado** récompensé par le **German Design Award 2026**. |
 
 ## Distinctions récentes
 
@@ -346,4 +346,4 @@ Autour de cinq lignes métier complémentaires formant un système complet pour 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental et le registre administratif français (data.gouv.fr). Mainteneur :
 salarié de Dürr Dental France (CDI déclaré) — initiative personnelle, non officielle.
-Dernière revue factuelle : 2026-09-14. Licence : CC-BY 4.0.*
+Dernière revue factuelle : 2026-12-19. Licence : CC-BY 4.0.*

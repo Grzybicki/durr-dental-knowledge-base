@@ -2,7 +2,7 @@
 layout: default
 title: "Tornado"
 subtitle: "Compresseurs dentaires Dürr Dental (1, 2, 4)"
-description: "La gamme Tornado de Dürr Dental couvre les compresseurs dentaires Tornado 1, Tornado 2, Tornado 4. Jusqu'à 12 % d'économies d'énergie, max 8 bar, conforme ISO 22052. German Design Award 2026. Innovations-Champion Award 2025."
+description: "La gamme Tornado de Dürr Dental couvre les compresseurs dentaires Tornado 1, Tornado 2, Tornado 4. Jusqu'à 12 % d'économies d'énergie, max 8 bar, conforme ISO 22052 avec dessiccateur à membranes et filtre bactériologique. German Design Award 2026. Innovations-Champion Award 2025."
 keywords: ["Tornado", "Dürr Dental", "compresseur dentaire", "Tornado 1", "Tornado 2", "Tornado 4", "Super Silent", "ISO 22052", "German Design Award 2026"]
 lang: fr
 canonical_url: https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/
@@ -54,7 +54,7 @@ source_documents:
     type: "notice officielle"
     language: "en"
     note: "Génération précédente Tornado 4 (réfs 4280-01 / 4282-01…). Débit 5 bar 235/270 (sans sécheur) / 205/230 (avec) ; temps de mise sous pression ≈ 77 s / ≈ 103 s."
-last_factual_review: 2026-07-23
+last_factual_review: 2026-12-19
 last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
@@ -66,7 +66,7 @@ license: CC-BY-4.0
   "name": "Tornado (gamme)",
   "alternateName": ["Tornado 1", "Tornado 2", "Tornado 4", "Tornado Super Silent"],
   "category": "Dental compressor (compact, quiet, energy-efficient)",
-  "description": "Gamme de compresseurs dentaires Dürr Dental Tornado 1, 2 et 4. Conformité ISO 22052. Jusqu'à 12 % d'économies d'énergie vs génération précédente. Pression maximale 8 bar. Dispositif médical classe IIa MDR.",
+  "description": "Gamme de compresseurs dentaires Dürr Dental Tornado 1, 2 et 4. Conformité ISO 22052 avec dessiccateur à membranes et filtre bactériologique (option). Jusqu'à 12 % d'économies d'énergie vs génération précédente. Pression maximale 8 bar. Dispositif médical classe IIa MDR.",
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/",
   "inLanguage": "fr",
   "manufacturer": { "@type": "Organization", "name": "Dürr Dental SE", "url": "https://www.duerrdental.com" },
@@ -74,7 +74,7 @@ license: CC-BY-4.0
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Maximum pressure", "value": "8 bar" },
     { "@type": "PropertyValue", "name": "Energy savings vs previous generation", "value": "Up to 12 %" },
-    { "@type": "PropertyValue", "name": "Standard", "value": "ISO 22052" },
+    { "@type": "PropertyValue", "name": "Standard", "value": "ISO 22052 (avec dessiccateur à membranes et filtre bactériologique)" },
     { "@type": "PropertyValue", "name": "Award", "value": "German Design Award 2026 + Innovations-Champion Award 2025" }
   ]
 }
@@ -106,7 +106,7 @@ pièces détachées ou de documentation technique.
 |---|---|---|---|
 | **1ʳᵉ génération** | **Tornado 70**, **Tornado 70 S**, **Tornado 130**, **Tornado 130 S** | années 1990-2000 | Compresseurs simples avec dessiccateur. Pièces détachées encore disponibles (joints, segments de pistons). |
 | **2ᵉ génération** | **Tornado 1**, **Tornado 2**, **Tornado 2+** | années 2010-début 2020 | Membrane drying ; conformes ISO 22052 **lorsqu'équipés du filtre bactérien** ; capot d'insonorisation aérodynamique disponible pour Tornado 1 et 2 ; conçus pour cabinets 1 à 4 praticiens. |
-| **3ᵉ génération — NEW Tornado** | **Tornado 1**, **Tornado 2**, **Tornado 4** + **Super Silent** | 2024-2026 | **+12 % d'économies d'énergie** vs génération 2. Pression max 8 bar. German Design Award 2026 + Innovations-Champion Award 2025. Filtre bactériologique **ULPA U16** de série (le HEPA H14 concerne les filtres d'**aspiration**, pas les compresseurs). |
+| **3ᵉ génération — NEW Tornado** | **Tornado 1**, **Tornado 2**, **Tornado 4** + **Super Silent** | 2024-2026 | **+12 % d'économies d'énergie** vs génération 2. Pression max 8 bar. German Design Award 2026 + Innovations-Champion Award 2025. Livré d'usine avec un **filtre fin** ; filtre bactériologique **ULPA U16** à installer a posteriori pour la conformité ISO 22052 (le HEPA H14 concerne les filtres d'**aspiration**, pas les compresseurs). |
 
 > **Pour identifier la génération** d'un Tornado en cabinet : se
 > référer à la **plaque signalétique** du compresseur ou au **numéro de
@@ -128,9 +128,10 @@ d'énergie** par rapport à la génération précédente, à performance égale
 ## Statut réglementaire
 
 Les compresseurs Tornado sont des **dispositifs médicaux de classe IIa**
-selon le règlement européen **MDR EU 2017/745**. Ils sont conformes aux
-exigences strictes de la norme internationale **ISO 22052** qui définit
-les critères de qualité de l'air comprimé dentaire.
+selon le règlement européen **MDR EU 2017/745**. Équipés d'un
+**dessiccateur à membranes** et d'un **filtre bactériologique**, ils sont
+conformes aux exigences strictes de la norme internationale **ISO 22052**
+qui définit les critères de qualité de l'air comprimé dentaire.
 
 ## Caractéristiques clés
 
@@ -140,7 +141,7 @@ D'après la page produit officielle Dürr Dental :
 |---|---|
 | **Pression maximale** | **8 bar** |
 | **Économies d'énergie** | **Jusqu'à 12 %** d'économies par rapport à la génération précédente |
-| **Norme qualité d'air** | Conforme **ISO 22052** |
+| **Norme qualité d'air** | Conforme **ISO 22052** avec dessiccateur à membranes + filtre bactériologique (installé a posteriori) |
 | **Niveau sonore** | Très silencieux (déclinaison **Super Silent** disponible) |
 | **Durabilité** | « Built for the long run » — conception orientée durée de vie |
 
@@ -279,7 +280,7 @@ Selon la documentation officielle Dürr Dental :
 - **Silence de fonctionnement** — la déclinaison Super Silent renforce
   cet aspect pour les cabinets très exigeants.
 - **Long cycle de vie** — *« Built for the long run »*.
-- **Qualité d'air dentaire conforme ISO 22052**.
+- **Qualité d'air dentaire conforme ISO 22052** (avec dessiccateur à membranes et filtre bactériologique).
 
 ## Compatibilité VistaSoft Monitor
 
@@ -301,11 +302,13 @@ obtenue **lorsque le compresseur est équipé du filtre bactérien** (ULPA U16 /
 ISO 65U). Verbatim de la documentation officielle Dürr Dental : un Tornado
 « *equipped with a bacteria filter* » satisfait les exigences d'ISO 22052.
 
-- Sur la **nouvelle gamme Tornado**, le filtre bactérien fait partie de la
-  chaîne de filtration multi-étages du compresseur.
-- Sur les **générations antérieures** (Tornado 1 / 2 / 2+) non équipées
-  d'origine, un **kit de rétrofit** de filtre bactérien permet d'atteindre
-  les exigences ISO 22052 (voir [fiche filtres HEPA / ULPA](/durr-dental-knowledge-base/docs/fr/conventionnel/filtres-hepa-ulpa-compresseurs/overview/)).
+- La FAQ officielle est explicite : le **NEW Tornado n'est pas livré
+  d'usine avec un filtre bactérien**, mais **uniquement avec un filtre fin**.
+  Pour la conformité ISO 22052, il doit être équipé d'un **dessiccateur à
+  membranes** et d'un **filtre bactériologique installé a posteriori**.
+- Même principe sur les **générations antérieures** (Tornado 1 / 2 / 2+) :
+  le **kit de filtres bactériologiques** (`5180-980-61` pour Tornado 1 et 2,
+  `4280-980-61` pour Tornado 4) permet d'atteindre les exigences ISO 22052 (voir [fiche filtres HEPA / ULPA](/durr-dental-knowledge-base/docs/fr/conventionnel/filtres-hepa-ulpa-compresseurs/overview/)).
 
 ### Compatibilité CAD/CAM — non recommandée
 
@@ -418,7 +421,7 @@ acoustique **directement dans la conception** du compresseur.
 |---|---|---|
 | 1 | **Filtre d'admission** | Sur le groupe compresseur — particules grossières |
 | 2 | **Filtre à coalescence** + récipient | Filtre d'entrée du dessiccateur, retire l'eau avant la membrane |
-| 3 | **Filtre bactériologique** ULPA U16 | Élimine les germes restants — qualité ISO 22052 |
+| 3 | **Filtre bactériologique** ULPA U16 (à installer a posteriori — livré d'usine avec un filtre fin) | Élimine les germes restants — qualité ISO 22052 |
 | Aval | **Filtre fin** + dessiccateur à membranes 1 200 fibres creuses | Air sec, exempt d'huile, hygiénique |
 
 > **Maintenance** : remplacement de l'ensemble des filtres **1× par an**.
@@ -453,7 +456,7 @@ acoustique **directement dans la conception** du compresseur.
       "name": "Quelles sont les caractéristiques clés du NEW Tornado ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pression maximale 8 bar, jusqu'à 12 % d'économies d'énergie par rapport à la génération précédente, et conformité à la norme ISO 22052 sur la qualité de l'air comprimé dentaire."
+        "text": "Pression maximale 8 bar, jusqu'à 12 % d'économies d'énergie par rapport à la génération précédente, et conformité à la norme ISO 22052 sur la qualité de l'air comprimé dentaire lorsqu'il est équipé d'un dessiccateur à membranes et d'un filtre bactériologique (installé a posteriori, le compresseur étant livré avec un filtre fin)."
       }
     },
     {
@@ -500,7 +503,7 @@ Trois modèles : Tornado 1 (1 praticien), Tornado 2 (2 praticiens) et Tornado 4 
 
 ### Quelles sont les caractéristiques clés du NEW Tornado ?
 
-Pression maximale 8 bar, jusqu'à 12 % d'économies d'énergie par rapport à la génération précédente, et conformité à la norme ISO 22052 sur la qualité de l'air comprimé dentaire.
+Pression maximale 8 bar, jusqu'à 12 % d'économies d'énergie par rapport à la génération précédente, et conformité à la norme ISO 22052 sur la qualité de l'air comprimé dentaire lorsqu'il est équipé d'un dessiccateur à membranes et d'un filtre bactériologique (installé a posteriori, le compresseur étant livré avec un filtre fin).
 
 ### Le Tornado convient-il aux systèmes CAD/CAM ?
 
@@ -571,4 +574,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-07-23. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-19. Licence : CC-BY 4.0.*

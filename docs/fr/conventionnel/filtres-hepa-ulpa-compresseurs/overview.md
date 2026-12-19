@@ -43,7 +43,7 @@ source_documents:
     type: "flyer officiel Dürr Dental France"
     language: "fr"
     note: "Vue d'ensemble des filtres compresseurs (admission 0832-982-00 / Tornado 5180-982-00, conique 1650-101-00, fin 1610-121-00, viro-bactérien ULPA U16 1650100172) et filtres de refoulement aspiration HEPA H14 (7120100000 / 0705-991-50)."
-last_factual_review: 2026-07-22
+last_factual_review: 2026-12-19
 last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
@@ -137,8 +137,9 @@ garantit la filtration finale après tous les étages de traitement
 > 📌 La conformité **ISO 22052** requiert le **filtre bactérien ULPA U16 /
 > ISO 65U**, intégré à la chaîne de filtration multi-étages. Selon la
 > documentation Dürr Dental, la nouvelle génération de compresseurs
-> (NEW Tornado, Silver Airline, Power Tower, CAD/CAM) est livrée avec ce
-> filtre. Le **niveau d'équipement exact par modèle et configuration** doit
+> (Silver Airline, Power Tower, CAD/CAM) est livrée avec ce filtre. **Exception :
+> le NEW Tornado** est livré d'usine avec un **filtre fin** ; le filtre
+> bactériologique s'installe a posteriori (FAQ officielle Tornado). Le **niveau d'équipement exact par modèle et configuration** doit
 > être vérifié via le **Filter Finder** ou la page produit officielle.
 
 | Compresseur | Filtre ULPA U16 / ISO 65U |
@@ -147,7 +148,7 @@ garantit la filtration finale après tous les étages de traitement
 | **Silver Airline Duo / Trio / Quattro** | **De série** (livraison 2026) |
 | **Silver Airline Duo Tandem / Quattro Tandem** | **De série** |
 | **Compresseurs CAD/CAM** (déclinaisons Silver Airline) | **De série** |
-| **NEW Tornado 1 / 2 / 4** + Super Silent | **De série** (génération 2024-2026) |
+| **NEW Tornado 1 / 2 / 4** + Super Silent | **Non** — filtre fin d'usine ; kit bactériologique à installer a posteriori (`5180-980-61` / `4280-980-61`), avec dessiccateur à membranes, pour la conformité ISO 22052 |
 | **Power Tower View** (toutes versions) | **De série** (verbatim page officielle, depuis longtemps) |
 | **Power Tower Silence** | **De série** (livraison 2026) |
 
@@ -594,4 +595,4 @@ compresseur donné, **toujours saisir son REF au Filter Finder officiel**.
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental et les normes EN / ISO publiquement référencées. Mainteneur : salarié de
 Dürr Dental France (CDI déclaré) — initiative personnelle, non officielle. Dernière
-revue factuelle : 2026-07-22. Licence : CC-BY 4.0.*
+revue factuelle : 2026-12-19. Licence : CC-BY 4.0.*

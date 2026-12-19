@@ -30,7 +30,7 @@ source_documents:
     url: "https://www.duerrdental.com/en/products/compressed-air/materials-and-accessories/filter-finder/"
     type: "outil officiel"
     language: "en"
-last_factual_review: 2026-07-20
+last_factual_review: 2026-12-19
 last_modified_at: 2026-12-19
 license: CC-BY-4.0
 ---
@@ -171,14 +171,14 @@ via la **[Connect Box](/durr-dental-knowledge-base/docs/fr/imagerie/connect-box/
 
 ## Tornado ou Silver Airline ?
 
-Les deux gammes partagent l'essentiel (**sans huile**, **dessiccateur à membrane**, filtration,
+Les deux gammes partagent l'essentiel (**sans huile**, **dessiccateur à membrane** — en option sur le Tornado —, filtration,
 statut **dispositif médical MDR classe IIa**). La différence tient au positionnement et à la
 technologie de piston :
 
 | Critère | [Tornado](/durr-dental-knowledge-base/docs/fr/conventionnel/tornado/overview/) | [Silver Airline](/durr-dental-knowledge-base/docs/fr/conventionnel/silver-airline/overview/) |
 |---|---|---|
 | Piston | Piston « rocking » (fonctionnement très silencieux) | Piston linéaire **sans entretien** (hors filtre annuel) |
-| Entretien | Coupelle de piston à changer **~ tous les 5 ans** | Filtre annuel uniquement |
+| Entretien | Joint de piston (« manchette ») à changer **tous les 10 ans** (notice) + filtres annuels | Filtre annuel uniquement |
 | Positionnement | Robuste, entrée/milieu de gamme | Premium (gamme la plus haute) |
 | Insonorisation | Capot (Tornado 1/2) / local technique | Armoire d'insonorisation selon modèle |
 
@@ -250,7 +250,7 @@ local doit être **sec, ventilé et sans poussière**.
       "name": "Quelle différence entre les compresseurs Tornado et Silver Airline ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Les deux sont sans huile, à dessiccateur à membrane et dispositifs médicaux MDR classe IIa. Le Tornado (piston « rocking », très silencieux) demande un entretien de coupelle tous les 5 ans environ ; le Silver Airline est premium et sans entretien hors filtre annuel."
+        "text": "Les deux sont sans huile, à dessiccateur à membrane (en option sur le Tornado) et dispositifs médicaux MDR classe IIa. Le Tornado (piston « rocking », très silencieux) demande le remplacement du joint de piston tous les 10 ans d'après sa notice ; le Silver Airline est premium et sans entretien hors filtre annuel."
       }
     },
     {
@@ -296,8 +296,9 @@ disponible. Les cuves sont dimensionnées avec le groupe (20 / 50 / 90 L selon l
 
 ### Quelle différence entre Tornado et Silver Airline ?
 
-Les deux sont sans huile, à dessiccateur à membrane et DM MDR classe IIa. Le **Tornado** (très
-silencieux) demande un entretien de coupelle ~tous les 5 ans ; le **Silver Airline** est premium
+Les deux sont sans huile, à dessiccateur à membrane (en option sur le Tornado) et DM MDR classe IIa.
+Le **Tornado** (très silencieux) demande le remplacement du joint de piston tous les 10 ans d'après
+sa notice ; le **Silver Airline** est premium
 et sans entretien hors filtre annuel.
 
 ### Faut-il un compresseur dédié pour du CAD/CAM ?
@@ -338,4 +339,4 @@ Idéalement **+10 à +25 °C**, local sec/ventilé/sans poussière ; < +10 °C =
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental et sur les fiches produit du présent dépôt. Mainteneur : salarié de Dürr Dental
 France (CDI déclaré) — initiative personnelle, non officielle. Dernière revue factuelle :
-2026-07-20. Licence : CC-BY 4.0.*
+2026-12-19. Licence : CC-BY 4.0.*

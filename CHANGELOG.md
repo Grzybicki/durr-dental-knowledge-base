@@ -4,6 +4,23 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.32.0] — 2026-12-19
+
+### Corrigé — Filtre bactériologique du NEW Tornado (revue factuelle)
+
+La FAQ officielle Dürr Dental (pages Tornado EN et FR) précise que le NEW Tornado est livré
+d'usine avec un **filtre fin seulement** ; la conformité ISO 22052 suppose un **dessiccateur à
+membranes** et un **filtre bactériologique installé a posteriori**.
+
+- `tornado` : « ULPA U16 de série » retiré ; la conformité ISO 22052 est désormais conditionnelle
+  partout (description, JSON-LD, statut réglementaire, caractéristiques, FAQ, filtration 3 niveaux).
+- `filtres-hepa-ulpa-compresseurs` : NEW Tornado sorti de la liste « de série » (kits `5180-980-61`
+  / `4280-980-61`).
+- `durr-dental-entreprise` : phrase « tous les compresseurs livrés de série avec un filtre HEPA H14 /
+  ULPA U16 » retirée (non sourcée, contredite par la FAQ Tornado).
+- `guide-choix-compresseur` : joint de piston du Tornado tous les **10 ans** (notice `5180300004L03`),
+  et non « ~5 ans » ; dessiccateur à membrane signalé en option sur le Tornado.
+
 ## [0.31.9] — 2026-12-19
 
 ### Amélioré — Première phrase des descriptions lisible dans Google
