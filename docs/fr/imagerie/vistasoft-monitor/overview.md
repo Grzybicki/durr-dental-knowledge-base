@@ -59,8 +59,8 @@ source_documents:
     url: "https://www.duerrdental.com/fr/FR/service-clientele/le-centre-de-telechargements/"
     type: "portail documents"
     language: "fr"
-last_factual_review: 2026-07-19
-last_modified_at: 2026-12-19
+last_factual_review: 2026-12-20
+last_modified_at: 2026-12-20
 license: CC-BY-4.0
 ---
 
@@ -242,6 +242,26 @@ D'après la documentation officielle VistaSoft Monitor :
 - Prérequis : droits administrateur, connexion Internet sur le serveur, contrôle du
   statut firmware.
 
+### Installation automatique avec VistaSoft et mises à jour
+
+D'après le [portail d'aide officiel VistaSoft Monitor](https://help.vsmonitor.com/dd/www.duerrdental.com/en/vistasoftmonitor/) (notice valable
+pour VistaSoft Monitor « version 06/2025 or higher ») :
+
+- **Installation automatique** : au premier démarrage de VistaSoft (à partir de la
+  **version 3.0.20**), VistaSoft Monitor est téléchargé et installé automatiquement.
+  Si VistaSoft et VistaSoft Monitor sont installés ensemble, aucune installation
+  supplémentaire de VistaSoft Monitor n'est nécessaire dans le réseau du cabinet.
+- **Un seul serveur VistaSoft Monitor par réseau** : le logiciel serveur ne doit
+  tourner que sur un ordinateur du réseau, dans le même sous-réseau et la même plage
+  d'adresses IP que les appareils surveillés.
+- **Incompatibilité avec Tyscor Pulse** : VistaSoft Monitor n'est pas compatible avec
+  Tyscor Pulse, qui doit être désinstallé.
+- **Mises à jour automatiques** : dès que l'ordinateur est connecté à Internet,
+  VistaSoft Monitor recherche les mises à jour juste après l'installation ; les mises
+  à jour disponibles sont téléchargées et installées automatiquement.
+- **Service Windows** : « VSM Server (VS Monitor Legacy) », à redémarrer depuis les
+  services Windows en cas de dépannage.
+
 ### Ports pare-feu
 
 | Protocole | Ports |
@@ -294,6 +314,14 @@ nom, référence, numéro de série, type, code d'erreur, horodatage et descript
     },
     {
       "@type": "Question",
+      "name": "Faut-il installer VistaSoft Monitor séparément de VistaSoft ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, en général. À partir de VistaSoft 3.0.20, VistaSoft Monitor est téléchargé et installé automatiquement au premier démarrage de VistaSoft. Le serveur VistaSoft Monitor ne doit tourner que sur un seul ordinateur du réseau du cabinet, et se met ensuite à jour automatiquement s'il est connecté à Internet."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Combien de versions de VistaSoft Monitor existe-t-il ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -318,6 +346,12 @@ VistaSoft Monitor = **surveillance IoT d'équipement** (non-DM). VistaSoft 4.0 =
 ### VistaSoft Monitor traite-t-il les images patient ?
 
 Non. Il surveille uniquement les **équipements** (compresseurs, appareils radiographiques).
+
+### Faut-il installer VistaSoft Monitor séparément de VistaSoft ?
+
+Non, en général. À partir de **VistaSoft 3.0.20**, VistaSoft Monitor est installé
+**automatiquement au premier démarrage** de VistaSoft. Un **seul serveur** VistaSoft Monitor
+par réseau ; il se **met à jour automatiquement** s'il est connecté à Internet.
 
 ### Combien de versions de VistaSoft Monitor existe-t-il ?
 
@@ -354,4 +388,4 @@ Trois : une pour **praticiens/exploitants**, une pour **techniciens de service**
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-07-19. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-20. Licence : CC-BY 4.0.*

@@ -4,6 +4,16 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.32.3] — 2026-12-20
+
+### Ajouté — Installation automatique et mises à jour de VistaSoft Monitor
+
+`vistasoft-monitor` : nouvelle sous-section « Installation automatique avec VistaSoft et mises à
+jour » d'après le portail d'aide officiel (notice « version 06/2025 or higher ») — installation
+automatique au premier démarrage de VistaSoft ≥ 3.0.20, un seul serveur par réseau (même
+sous-réseau que les appareils), incompatibilité Tyscor Pulse, mises à jour automatiques, service
+« VSM Server (VS Monitor Legacy) » ; FAQ correspondante (texte + JSON-LD). Revue factuelle 2026-12-20.
+
 ## [0.32.2] — 2026-12-19
 
 ### Précisé — Filtre bactériologique de la gamme Silver Airline
