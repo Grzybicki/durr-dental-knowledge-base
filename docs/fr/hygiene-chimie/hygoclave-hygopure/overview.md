@@ -35,6 +35,7 @@ source_documents:
     language: "fr"
     note: "Source des caractéristiques techniques complètes (chambre 17L/22L, 484×493×642 mm, 57/61 kg, charges et programmes)"
 last_factual_review: 2026-09-14
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

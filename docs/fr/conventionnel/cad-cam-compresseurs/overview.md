@@ -49,6 +49,7 @@ source_documents:
     language: "fr"
     note: "Temps de mise sous pression (0 → pression d'arrêt), volume aspiré, courant à 8 bar, point de rosée, pressions d'enclenchement/arrêt (standard 5,5/7,5 bar vs CAD/CAM 7/9 bar), classe MDR IIa."
 last_factual_review: 2026-07-22
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

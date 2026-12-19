@@ -4,6 +4,21 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.31.5] — 2026-12-19
+
+### Corrigé — Dates de modification périmées dans le sitemap
+
+Le `<lastmod>` du sitemap et le `dateModified` du JSON-LD `WebPage` lisaient
+`last_factual_review` : 49 fiches modifiées en décembre (JSON-LD, mise en forme) affichaient
+encore une date de mai à novembre, ce qui retarde la réexploration par les moteurs.
+- Nouveau champ `last_modified_at` (date de dernière modification) sur les 84 pages datées,
+  renseigné d'après l'historique git ; `sitemap.xml` et `dateModified` le lisent en priorité.
+- `last_factual_review` et les pieds de page inchangés (pas de revue factuelle sur ces
+  modifications techniques), sauf `air-clinic` : 2026-08-31 → 2026-09-01 (références des
+  modules ajoutées le 2026-09-01, CHANGELOG 0.16.3).
+- `scripts/validate.py` : `last_modified_at` obligatoire et jamais antérieure à
+  `last_factual_review` (règle `modified-before-review`). Règle documentée dans `CONTRIBUTING.md`.
+
 ## [0.31.4] — 2026-12-19
 
 ### Corrigé — Date de mise en ligne des vidéos VistaPano (suggestion Search Console)

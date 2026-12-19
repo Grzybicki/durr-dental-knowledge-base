@@ -5,6 +5,7 @@ description: "Index des notices d'utilisation et notices d'installation publique
 lang: fr
 permalink: /sources/manuals/
 last_factual_review: 2026-11-26
+last_modified_at: 2026-11-26
 license: CC-BY-4.0
 ---
 

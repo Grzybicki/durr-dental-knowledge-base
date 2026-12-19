@@ -40,6 +40,7 @@ source_documents:
     language: "fr"
     note: "Version 2109V011. Chapitre 7 « Nettoyage » : chiffon sec, lingette de nettoyage CCB351B1001, ni immersion ni stérilisation vapeur. Récupérable via le Centre de téléchargements Dürr Dental France."
 last_factual_review: 2026-11-26
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

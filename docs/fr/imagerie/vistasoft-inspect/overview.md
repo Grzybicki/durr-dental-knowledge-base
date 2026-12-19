@@ -51,6 +51,7 @@ source_documents:
     type: "projet de texte réglementaire"
     language: "fr"
 last_factual_review: 2026-11-21
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

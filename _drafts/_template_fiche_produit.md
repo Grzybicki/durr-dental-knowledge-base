@@ -50,6 +50,7 @@ source_documents:
     type: "portail documents"
     language: "fr"
 last_factual_review: AAAA-MM-JJ
+last_modified_at: AAAA-MM-JJ
 license: CC-BY-4.0
 ---
 

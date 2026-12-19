@@ -5,6 +5,7 @@ description: "Index général de la documentation Dürr Dental en français : im
 lang: fr
 permalink: /docs/fr/
 last_factual_review: 2026-05-29
+last_modified_at: 2026-07-19
 license: CC-BY-4.0
 ---
 

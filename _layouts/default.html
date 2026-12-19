@@ -77,7 +77,7 @@
     "description": {{ page.description | jsonify }},
     "url": "{{ page.url | absolute_url }}",
     "inLanguage": "{{ page.lang | default: 'fr' }}",
-    "dateModified": "{{ page.last_factual_review | default: site.time | date: '%Y-%m-%d' }}",
+    "dateModified": "{{ page.last_modified_at | default: page.last_factual_review | default: site.time | date: '%Y-%m-%d' }}",
     "isPartOf": {
       "@type": "WebSite",
       "@id": "{{ '/' | absolute_url }}#website",

@@ -45,6 +45,7 @@ source_documents:
     language: "en"
     note: "Source des REF de la gamme radiale clinique complète : Tyscor V 20 (1802100510, jusqu'à 30 postes), V 30 (1803100510, 50 postes), V 40 (1808000040), V 50 (1808000050), V 60 (1808000060, 100 postes) ; mise à niveau par ajout d'étage RV 10 ; combinaisons avec séparateur de condensat intégré ou cuves CS 20 / CS 60 ; conditions ambiantes +10/+40 °C, conduites d'aspiration dimensionnées pour ≥ −250 mbar, cuve de séparation centrale au point le plus bas."
 last_factual_review: 2026-12-16
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

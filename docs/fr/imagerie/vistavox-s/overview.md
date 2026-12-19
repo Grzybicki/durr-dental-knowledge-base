@@ -82,6 +82,7 @@ source_documents:
     language: "fr"
     note: "Version 2606V010. Chapitre 9 « Préparation » : retraitement des accessoires patient selon EN ISO 17664-1 (pièce à mordre semi-critique avec stérilisation à la vapeur, autres accessoires non critiques), produits de validation FD 350 / ID 215 / ID 212, paramètres de stérilisation."
 last_factual_review: 2026-12-16
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

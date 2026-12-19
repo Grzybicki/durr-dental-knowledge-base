@@ -174,6 +174,7 @@ REQUIRED_FRONTMATTER_FIELDS_DOCS = {
     "lang",
     "permalink",
     "last_factual_review",
+    "last_modified_at",
     "license",
 }
 
@@ -655,6 +656,7 @@ def validate_file(
     check_jsonld_blocks(report, path, content)
     check_internal_links(report, root, path, body, permalink_index)
     check_footer_date(report, path, fm, body)
+    check_modified_date(report, path, fm)
 
 
 FOOTER_DATE_RE = re.compile(r"Dernière revue factuelle\s*:\s*(\d{4}-\d{2}-\d{2})")
@@ -675,6 +677,23 @@ def check_footer_date(report: Report, path: Path, fm: dict | None, body: str) ->
                 line=get_line_number(body, m.start()),
             ))
 
+
+def check_modified_date(report: Report, path: Path, fm: dict | None) -> None:
+    """`last_modified_at` (date de dernière modification, lue par sitemap.xml et le
+    JSON-LD WebPage) ne peut pas être antérieure à `last_factual_review`.
+    Règle : toute modification d'une page met à jour `last_modified_at` ; une
+    modification du contenu factuel met aussi à jour `last_factual_review` et le
+    pied de page."""
+    if not fm or not fm.get("last_factual_review") or not fm.get("last_modified_at"):
+        return
+    review, modified = str(fm["last_factual_review"]), str(fm["last_modified_at"])
+    if modified < review:
+        report.add(Issue(
+            path=path,
+            severity="ERROR",
+            rule="modified-before-review",
+            message=f"last_modified_at {modified} antérieure à last_factual_review {review}",
+        ))
 
 HOME_COUNT_RE = re.compile(r"\b(\d+) fiches\b")
 

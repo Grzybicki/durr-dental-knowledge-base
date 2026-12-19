@@ -27,6 +27,7 @@ source_documents:
     language: "fr"
     note: "Brochure Dürr Dental France — source des caractéristiques techniques (45 l/min, 910 mbar, 48 dB(A), 33×24×36 cm, 6,7 kg, bocaux 1,5/3 L autoclavables ou poche 2 L jetable, pompe à membrane)."
 last_factual_review: 2026-11-02
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

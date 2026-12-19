@@ -89,6 +89,7 @@ source_documents:
   - "Description de la source 1 (référence, éditeur)"
   - "Description de la source 2"
 last_factual_review: AAAA-MM-JJ
+last_modified_at: AAAA-MM-JJ
 license: CC-BY-4.0
 ---
 ```
@@ -217,7 +218,15 @@ Exemples :
 
 - **SemVer** pour les releases (tags `v0.X.Y`).
 - **CHANGELOG.md** mis à jour à chaque release (format Keep a Changelog).
-- **`last_factual_review`** dans le frontmatter de chaque page mis à jour à chaque revue.
+- **Dates d'une page — à mettre à jour à chaque correction** :
+  - **`last_modified_at`** : date de la dernière modification de la page, **quelle qu'elle soit**
+    (contenu, JSON-LD, mise en forme). C'est la date lue par `sitemap.xml` (`<lastmod>`) et par
+    le `dateModified` du JSON-LD : une date périmée retarde la réexploration par les moteurs.
+  - **`last_factual_review`** + pied de page « Dernière revue factuelle » : mis à jour **seulement**
+    quand le contenu factuel a été revu ou corrigé (jamais pour une modification purement
+    technique : le site n'affirme pas une relecture qui n'a pas eu lieu).
+  - `scripts/validate.py` exige `last_modified_at` et refuse une date antérieure à
+    `last_factual_review` (règle `modified-before-review`).
 
 ## Signalement de vulnérabilité
 

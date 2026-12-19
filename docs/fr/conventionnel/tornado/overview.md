@@ -54,6 +54,7 @@ source_documents:
     language: "en"
     note: "Génération précédente Tornado 4 (réfs 4280-01 / 4282-01…). Débit 5 bar 235/270 (sans sécheur) / 205/230 (avec) ; temps de mise sous pression ≈ 77 s / ≈ 103 s."
 last_factual_review: 2026-07-23
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

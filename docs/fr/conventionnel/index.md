@@ -5,6 +5,7 @@ description: "Catalogue de la ligne conventionnel Dürr Dental : compresseurs de
 lang: fr
 permalink: /docs/fr/conventionnel/
 last_factual_review: 2026-12-16
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

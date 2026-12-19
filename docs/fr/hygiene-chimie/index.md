@@ -5,6 +5,7 @@ description: "Catalogue de la ligne hygiène Dürr Dental : produits de désinfe
 lang: fr
 permalink: /docs/fr/hygiene-chimie/
 last_factual_review: 2026-11-26
+last_modified_at: 2026-11-26
 license: CC-BY-4.0
 ---
 

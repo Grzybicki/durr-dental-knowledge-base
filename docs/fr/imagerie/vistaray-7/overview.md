@@ -52,6 +52,7 @@ source_documents:
     language: "fr"
     note: "Version 2402V017. Chapitre 10 « Nettoyage et désinfection » : essuyage FD 322 / FD 333 / FD 333 forte / FD 366 sensitive / FD 350, immersion du capteur seul dans ID 212 / ID 212 forte à 2 %, pas de stérilisation vapeur ni d'ultrasons ; sachet de protection hygiénique à usage unique. Récupérable via le Centre de téléchargements Dürr Dental France."
 last_factual_review: 2026-11-26
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

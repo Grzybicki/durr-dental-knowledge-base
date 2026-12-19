@@ -36,6 +36,7 @@ source_documents:
     language: "fr"
     note: "Version 2411V008. Chapitre 12 « Nettoyage et désinfection » (p. 40-41). Récupérable via le Centre de téléchargements Dürr Dental France."
 last_factual_review: 2026-11-26
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

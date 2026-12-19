@@ -57,6 +57,7 @@ source_documents:
     type: "registre INSEE / SIRENE"
     language: "fr"
 last_factual_review: 2026-09-14
+last_modified_at: 2026-09-14
 license: CC-BY-4.0
 ---
 

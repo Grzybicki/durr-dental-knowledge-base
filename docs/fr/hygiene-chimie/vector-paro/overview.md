@@ -42,6 +42,7 @@ source_documents:
     type: "fiche de retraitement officielle"
     language: "en"
 last_factual_review: 2026-08-05
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

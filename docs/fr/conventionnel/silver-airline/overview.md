@@ -52,6 +52,7 @@ source_documents:
     language: "en"
     note: "Source des temps de mise sous pression (0→7,5 bar), volumes aspirés, pressions d'enclenchement 6 bar / arrêt 7,8 bar (réglable 9,5), point de rosée ≤ +5 °C à 7 bar, dimensions et poids. Récupérable via le Centre de téléchargements (qr.duerrdental.com/5152100003)."
 last_factual_review: 2026-11-02
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 

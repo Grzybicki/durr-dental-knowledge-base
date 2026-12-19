@@ -43,6 +43,7 @@ source_documents:
     language: "fr"
     note: "Version 2007V019. Chapitre 10 « Nettoyage et désinfection » (FD 322 / FD 333 / FD 350, pas de pulvérisation sur l'appareil) et plan de maintenance §11.1. Récupérable via le Centre de téléchargements Dürr Dental France."
 last_factual_review: 2026-11-26
+last_modified_at: 2026-12-16
 license: CC-BY-4.0
 ---
 
