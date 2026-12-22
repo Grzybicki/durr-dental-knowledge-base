@@ -130,6 +130,22 @@ limiter les rejets dans le milieu aquatique. L'installation d'un
 récupérateur d'amalgame est **obligatoire** pour les cabinets utilisant
 ou retirant des restaurations en amalgame.
 
+Textes de référence :
+
+- **Union européenne** — [règlement (UE) 2017/852 relatif au mercure](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852),
+  article 10 : depuis le 1er janvier 2019, les cabinets qui utilisent de
+  l'amalgame ou retirent des obturations en amalgame doivent être équipés d'un
+  séparateur retenant au moins 95 % des particules d'amalgame ; les déchets
+  sont remis à une entreprise ou un établissement agréé.
+- **Union européenne** — [règlement (UE) 2024/1849](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1849), qui modifie le
+  précédent : l'amalgame dentaire n'est plus utilisé depuis le 1er janvier 2025,
+  sauf nécessité médicale spécifique jugée par le praticien. Le séparateur reste
+  nécessaire, notamment pour la dépose des anciennes obturations.
+- **France** — [arrêté du 30 mars 1998 relatif à l'élimination des déchets
+  d'amalgame issus des cabinets dentaires](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005625582) (Légifrance) : séparateur
+  obligatoire (rétention d'au moins 95 % en poids), collecte par un prestataire
+  et traçabilité par bordereaux.
+
 Les récupérateurs Dürr Dental sont conçus pour répondre à ces exigences
 réglementaires.
 
@@ -485,6 +501,8 @@ Dürr Dental France 2026, tarifs non repris).
 | Page composants d'intégration | <https://www.duerrdental.com/en/products/suction/system-integration/components/> |
 | Page hub aspiration | <https://www.duerrdental.com/en/products/suction/> |
 | Règlement (UE) 2017/852 sur le mercure | <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852> |
+| Règlement (UE) 2024/1849 (modification du règlement mercure, amalgame dentaire) | <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1849> |
+| Arrêté du 30 mars 1998 relatif à l'élimination des déchets d'amalgame (Légifrance) | <https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005625582> |
 | Notice de montage et d'utilisation CS 1 Combi-Sepamatic (FR) `7117100094L03` | <https://qr.duerrdental.com/7117100094> |
 | Notice de montage et d'utilisation CAS 1 Combi-séparateur (FR) | `7117100018L30` (centre de téléchargement Dürr Dental) |
 | Déclaration de conformité UE « Separators » (CS 1, classe I) | D.No 5063610 rév. D, Dürr Dental SE, 2026-09-29 |

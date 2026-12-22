@@ -4,6 +4,23 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.33.3] — 2026-12-22
+
+### Mis à jour — Firmware VistaScan R1.8.2
+
+`vistascan-combi-view` et `vistascan-gamme` : firmware **R1.8.2** (novembre 2026) pour le
+VistaScan Combi View (remplace R1.8) et le VistaScan Mini View 1.0 (remplace R1.8.1) ; tableau
+« Firmware par modèle » daté décembre 2026. Version et date seulement, sans fichier ni lien portail.
+
+## [0.33.3] — 2026-12-22
+
+### Ajouté — Liens vers la réglementation de la récupération d'amalgame
+
+`recuperateurs-amalgame` : « Contexte réglementaire » — liens vers le règlement (UE) 2017/852
+(art. 10 : séparateur ≥ 95 % depuis 2019), le règlement (UE) 2024/1849 (fin de l'usage de
+l'amalgame au 1er janvier 2025, sauf nécessité médicale) et l'arrêté français du 30 mars 1998
+(Légifrance) ; 2 sources ajoutées.
+
 ## [0.33.2] — 2026-12-22
 
 ### Précisé — Sociétés de collecte des amalgames en France

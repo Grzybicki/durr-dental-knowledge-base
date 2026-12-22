@@ -3254,6 +3254,22 @@ limiter les rejets dans le milieu aquatique. L'installation d'un
 récupérateur d'amalgame est **obligatoire** pour les cabinets utilisant
 ou retirant des restaurations en amalgame.
 
+Textes de référence :
+
+- **Union européenne** — [règlement (UE) 2017/852 relatif au mercure](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852),
+  article 10 : depuis le 1er janvier 2019, les cabinets qui utilisent de
+  l'amalgame ou retirent des obturations en amalgame doivent être équipés d'un
+  séparateur retenant au moins 95 % des particules d'amalgame ; les déchets
+  sont remis à une entreprise ou un établissement agréé.
+- **Union européenne** — [règlement (UE) 2024/1849](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1849), qui modifie le
+  précédent : l'amalgame dentaire n'est plus utilisé depuis le 1er janvier 2025,
+  sauf nécessité médicale spécifique jugée par le praticien. Le séparateur reste
+  nécessaire, notamment pour la dépose des anciennes obturations.
+- **France** — [arrêté du 30 mars 1998 relatif à l'élimination des déchets
+  d'amalgame issus des cabinets dentaires](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005625582) (Légifrance) : séparateur
+  obligatoire (rétention d'au moins 95 % en poids), collecte par un prestataire
+  et traçabilité par bordereaux.
+
 Les récupérateurs Dürr Dental sont conçus pour répondre à ces exigences
 réglementaires.
 
@@ -3552,6 +3568,8 @@ Dürr Dental France 2026, tarifs non repris).
 | Page composants d'intégration | <https://www.duerrdental.com/en/products/suction/system-integration/components/> |
 | Page hub aspiration | <https://www.duerrdental.com/en/products/suction/> |
 | Règlement (UE) 2017/852 sur le mercure | <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852> |
+| Règlement (UE) 2024/1849 (modification du règlement mercure, amalgame dentaire) | <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1849> |
+| Arrêté du 30 mars 1998 relatif à l'élimination des déchets d'amalgame (Légifrance) | <https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005625582> |
 | Notice de montage et d'utilisation CS 1 Combi-Sepamatic (FR) `7117100094L03` | <https://qr.duerrdental.com/7117100094> |
 | Notice de montage et d'utilisation CAS 1 Combi-séparateur (FR) | `7117100018L30` (centre de téléchargement Dürr Dental) |
 | Déclaration de conformité UE « Separators » (CS 1, classe I) | D.No 5063610 rév. D, Dürr Dental SE, 2026-09-29 |
@@ -13383,7 +13401,7 @@ commandée** : intra seul, intra + panoramique, ou intra + panoramique + céphal
 
 ## Firmware
 
-**Dernière version connue** (référence avril 2026) : **R1.8** (novembre 2022).
+**Dernière version connue** (référence décembre 2026) : **R1.8.2** (novembre 2026), qui remplace la R1.8 (novembre 2022).
 
 ## Nettoyage et désinfection — VistaScan Combi View
 
@@ -13460,7 +13478,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*
 
 ================================================================================
 # Gamme VistaScan — Scanners de plaques au phosphore (vue d'ensemble)
@@ -13673,7 +13691,7 @@ valeur est transmise aux logiciels tiers via VistaSoft Connect.
 
 ## Firmware par modèle
 
-Dernières versions connues (référence avril 2026) :
+Dernières versions connues (référence décembre 2026) :
 
 | Modèle | Firmware | Date |
 |---|---|---|
@@ -13681,7 +13699,7 @@ Dernières versions connues (référence avril 2026) :
 | VistaScan Mini View 2.0 | R1.5.4 | nov. 2025 |
 | VistaScan Nano Easy | V1.5.1 | avr. 2025 |
 | VistaScan Ultra View | R1.5.3 | avr. 2026 |
-| VistaScan Combi View | R1.8 | nov. 2022 |
+| VistaScan Combi View | R1.8.2 | nov. 2026 |
 
 Mini Easy 2.0 et Mini View 2.0 partagent la **même plateforme firmware**
 (moteur de scan PCS commun), d'où une version identique.
@@ -13689,7 +13707,7 @@ Mini Easy 2.0 et Mini View 2.0 partagent la **même plateforme firmware**
 ### Génération précédente (parc installé)
 
 Toujours maintenus (mises à jour disponibles) pour les modèles **VistaScan
-1.0** encore en service : **Mini** (R2.7), **Mini View** (R1.8.1) et **Perio
+1.0** encore en service : **Mini** (R2.7), **Mini View** (R1.8.2, nov. 2026) et **Perio
 Net** (2.4.0).
 
 ## Dépannage
@@ -13780,7 +13798,7 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*
 
 ================================================================================
 # VistaScan IQ — Écrans à mémoire (ERLM) avec RFID et compatibilité étendue
