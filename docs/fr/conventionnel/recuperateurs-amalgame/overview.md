@@ -310,8 +310,12 @@ l'eau sans récupérer l'amalgame (c'est le CAS 1 qui ajoute cette fonction).
 4. **Mettre en place un récipient neuf** — Dürr Dental recommande les collecteurs **d'origine**
    (aucune garantie d'étanchéité pour les collecteurs reconditionnés).
 5. **Éliminer le récipient plein** : faire enlever le récipient par une entreprise d'élimination et
-   commander un récipient neuf. **En France**, la page officielle indique l'entreprise de collecte à
-   contacter (Alliatech Dental).
+   commander un récipient neuf. **En France**, la page officielle Dürr Dental indique l'entreprise
+   de collecte à contacter : [Alliatech Dental](https://www.alliatech-dental.fr/produit/collecte-amalgames-dentaires/).
+   D'autres sociétés de collecte agréées interviennent aussi, par exemple
+   [Service Action Santé](https://www.serviceactionsante.fr/dechets-medicaux-dechets-amalgame-w1) ;
+   les ARS publient des listes régionales indicatives (ex. [ARS Île-de-France](https://www.iledefrance.ars.sante.fr/dechets-dactivites-de-soins-produits-par-les-liberaux-de-sante)).
+   Le cabinet signe un contrat avec la société de collecte choisie.
 6. **Documenter** le remplacement dans le registre d'exploitation.
 
 Avec [VistaSoft Monitor](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-monitor/overview/),
@@ -486,6 +490,9 @@ Dürr Dental France 2026, tarifs non repris).
 | Déclaration de conformité UE « Separators » (CS 1, classe I) | D.No 5063610 rév. D, Dürr Dental SE, 2026-09-29 |
 | Élimination des récipients d'amalgame (procédure, collecte en France, vidéos) | <https://www.duerrdental.com/fr/FR/produits/aspiration/materiel-accessoires/elimination-des-cassettes-damalgame/> |
 | Vidéos officielles du changement de récipient (CAS / CA 1, CA 4, VSA 300 S) | <https://www.youtube.com/watch?v=v1BqzWhQPdY> · <https://www.youtube.com/watch?v=2pzYbanfvHY> · <https://www.youtube.com/watch?v=Enop-xIGxSs> |
+| Collecte des amalgames — Alliatech Dental (société citée par Dürr Dental France) | <https://www.alliatech-dental.fr/produit/collecte-amalgames-dentaires/> |
+| Collecte des amalgames — Service Action Santé | <https://www.serviceactionsante.fr/dechets-medicaux-dechets-amalgame-w1> |
+| Liste indicative des sociétés de collecte d'amalgames (ARS Île-de-France) | <https://www.iledefrance.ars.sante.fr/dechets-dactivites-de-soins-produits-par-les-liberaux-de-sante> |
 | Flux d'élimination semi-automatisé (VistaSoft Monitor, 95 %) | <https://www.duerrdental.com/en/news/detail/neuer-workflow-amalgamentsorgung-jetzt-noch-komfortabler/> |
 
 ## Pour aller plus loin

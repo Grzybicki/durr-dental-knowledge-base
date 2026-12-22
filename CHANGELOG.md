@@ -4,6 +4,15 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.33.2] — 2026-12-22
+
+### Précisé — Sociétés de collecte des amalgames en France
+
+`recuperateurs-amalgame` : étape « Éliminer le récipient » — lien vers la page de collecte
+d'Alliatech Dental (société citée par Dürr Dental France), autre société agréée citée en exemple
+(Service Action Santé), renvoi aux listes régionales des ARS (Île-de-France) et contrat de collecte
+à signer par le cabinet ; 3 sources ajoutées.
+
 ## [0.33.1] — 2026-12-22
 
 ### Ajouté — Données structurées des 3 vidéos
