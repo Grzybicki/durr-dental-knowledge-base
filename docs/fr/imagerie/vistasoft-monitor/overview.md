@@ -59,8 +59,8 @@ source_documents:
     url: "https://www.duerrdental.com/fr/FR/service-clientele/le-centre-de-telechargements/"
     type: "portail documents"
     language: "fr"
-last_factual_review: 2026-12-20
-last_modified_at: 2026-12-20
+last_factual_review: 2026-12-22
+last_modified_at: 2026-12-22
 license: CC-BY-4.0
 ---
 
@@ -251,6 +251,7 @@ pour VistaSoft Monitor « version 06/2025 or higher ») :
   **version 3.0.20**), VistaSoft Monitor est téléchargé et installé automatiquement.
   Si VistaSoft et VistaSoft Monitor sont installés ensemble, aucune installation
   supplémentaire de VistaSoft Monitor n'est nécessaire dans le réseau du cabinet.
+- **Dernière version connue** : **2026.11.0.940** (novembre 2026).
 - **Un seul serveur VistaSoft Monitor par réseau** : le logiciel serveur ne doit
   tourner que sur un ordinateur du réseau, dans le même sous-réseau et la même plage
   d'adresses IP que les appareils surveillés.
@@ -388,4 +389,4 @@ Trois : une pour **praticiens/exploitants**, une pour **techniciens de service**
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-12-20. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*

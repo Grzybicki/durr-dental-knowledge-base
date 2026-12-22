@@ -43,8 +43,8 @@ source_documents:
     type: "catalogue commercial public"
     language: "fr"
     note: "Catalogue commercial public présentant la gamme imagerie. Source des formats de plaques de série vs en option par scanner, et de la résolution par modèle."
-last_factual_review: 2026-11-26
-last_modified_at: 2026-12-19
+last_factual_review: 2026-12-22
+last_modified_at: 2026-12-22
 license: CC-BY-4.0
 ---
 
@@ -326,7 +326,7 @@ valeur est transmise aux logiciels tiers via VistaSoft Connect.
 
 ## Firmware par modèle
 
-Dernières versions connues (référence avril 2026) :
+Dernières versions connues (référence décembre 2026) :
 
 | Modèle | Firmware | Date |
 |---|---|---|
@@ -334,7 +334,7 @@ Dernières versions connues (référence avril 2026) :
 | VistaScan Mini View 2.0 | R1.5.4 | nov. 2025 |
 | VistaScan Nano Easy | V1.5.1 | avr. 2025 |
 | VistaScan Ultra View | R1.5.3 | avr. 2026 |
-| VistaScan Combi View | R1.8 | nov. 2022 |
+| VistaScan Combi View | R1.8.2 | nov. 2026 |
 
 Mini Easy 2.0 et Mini View 2.0 partagent la **même plateforme firmware**
 (moteur de scan PCS commun), d'où une version identique.
@@ -342,7 +342,7 @@ Mini Easy 2.0 et Mini View 2.0 partagent la **même plateforme firmware**
 ### Génération précédente (parc installé)
 
 Toujours maintenus (mises à jour disponibles) pour les modèles **VistaScan
-1.0** encore en service : **Mini** (R2.7), **Mini View** (R1.8.1) et **Perio
+1.0** encore en service : **Mini** (R2.7), **Mini View** (R1.8.2, nov. 2026) et **Perio
 Net** (2.4.0).
 
 ## Dépannage
@@ -433,4 +433,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*

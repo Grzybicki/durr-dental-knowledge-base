@@ -4,6 +4,19 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.33.5] — 2026-12-22
+
+### Mis à jour — Firmware VistaScan R1.8.2, Tyscor V 20 et VistaSoft Monitor
+
+`vistascan-combi-view` et `vistascan-gamme` : firmware **R1.8.2** (novembre 2026) pour le
+VistaScan Combi View (remplace R1.8) et le VistaScan Mini View 1.0 (remplace R1.8.1) ; tableau
+« Firmware par modèle » daté décembre 2026. (Ce paragraphe figurait par erreur sous une seconde
+section 0.33.3, alors que les fiches n'étaient pas publiées : corrigé ici.)
+
+`tyscor-aspiration` : firmware Tyscor V 20 **V2.5.1** (juin 2026, remplace V2.3.1) dans le tableau
+« Firmware par modèle ». `vistasoft-monitor` : dernière version connue **2026.11.0.940**
+(novembre 2026). Version et date seulement, sans fichier ni lien portail.
+
 ## [0.33.4] — 2026-12-22
 
 ### Ajouté — Données structurées des textes réglementaires
@@ -11,14 +24,6 @@ Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 `recuperateurs-amalgame` : `subjectOf` complété de 3 `Legislation` (règlements (UE) 2017/852 et
 2024/1849, arrêté du 30 mars 1998) — nom officiel, URL, identifiant CELEX / Légifrance, ELI,
 type, date, juridiction (EU / FR), modification 2024/1849 → 2017/852.
-
-## [0.33.3] — 2026-12-22
-
-### Mis à jour — Firmware VistaScan R1.8.2
-
-`vistascan-combi-view` et `vistascan-gamme` : firmware **R1.8.2** (novembre 2026) pour le
-VistaScan Combi View (remplace R1.8) et le VistaScan Mini View 1.0 (remplace R1.8.1) ; tableau
-« Firmware par modèle » daté décembre 2026. Version et date seulement, sans fichier ni lien portail.
 
 ## [0.33.3] — 2026-12-22
 

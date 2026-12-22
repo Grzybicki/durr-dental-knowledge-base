@@ -37,8 +37,8 @@ source_documents:
     type: "notice d'utilisation"
     language: "fr"
     note: "Version 2410V011. Chapitre 12 « Nettoyage et désinfection » (p. 49-51). Récupérable via le Centre de téléchargements Dürr Dental France."
-last_factual_review: 2026-11-26
-last_modified_at: 2026-12-19
+last_factual_review: 2026-12-22
+last_modified_at: 2026-12-22
 license: CC-BY-4.0
 ---
 
@@ -114,7 +114,7 @@ commandée** : intra seul, intra + panoramique, ou intra + panoramique + céphal
 
 ## Firmware
 
-**Dernière version connue** (référence avril 2026) : **R1.8** (novembre 2022).
+**Dernière version connue** (référence décembre 2026) : **R1.8.2** (novembre 2026), qui remplace la R1.8 (novembre 2022).
 
 <script type="application/ld+json">
 {
@@ -240,4 +240,4 @@ Dürr Dental France 2026, tarifs non repris).
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-11-26. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*
