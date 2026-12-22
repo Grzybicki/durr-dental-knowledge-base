@@ -4,6 +4,18 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.32.4] — 2026-12-22
+
+### Corrigé — Passage de 2 à 4 praticiens sur Tyscor (Tandem / Tridem)
+
+`guide-choix-aspiration` : le guide indiquait qu'« un V/VS 2 s'étend à 4 praticiens par clé de
+licence », en contradiction avec l'architecture moteurs décrite dans la fiche Tyscor (V/VS 2 = un
+seul moteur). Corrigé : seul le **VS 2 Plus** (matériel du VS 4, bridé) se débride par licence ; un
+**VS 2** simple se complète par **un second VS 2 en Tandem** (kit `7186100200`), équivalent d'un
+VS 4 — sans jamais remplacer l'appareil. Tandem de deux VS 4 = 8 praticiens, Tridem de trois VS 4 =
+12 (section Évolutivité, FAQ texte + JSON-LD). `tyscor-aspiration` : Tandem VS 2 ≈ VS 4 (4
+praticiens), Tandem VS 4 = 8, Tridem VS 4 = 12 (liste et tableau). Revue factuelle 2026-12-22.
+
 ## [0.32.3] — 2026-12-20
 
 ### Ajouté — Installation automatique et mises à jour de VistaSoft Monitor

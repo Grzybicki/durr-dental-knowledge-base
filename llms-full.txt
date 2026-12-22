@@ -2211,12 +2211,16 @@ C'est ce qui explique les **économies d'énergie** du radial :
 La gamme Tyscor est conçue pour **grandir avec le cabinet** et sécuriser la continuité de service :
 
 1. **Montée en capacité par clé de licence (logiciel)** — un **Tyscor V/VS 1 Plus** s'étend à
-   **2 praticiens** (V/VS 2), et un **V/VS 2** à **4 praticiens** (V/VS 4), **via une clé de
-   licence** : on augmente la capacité **sans remplacer la machine**. Le **VS 2 Plus** est
-   d'ailleurs le **matériel du VS 4** (deux moteurs, chacun identique à celui d'un VS 2)
-   **électroniquement bridé** à deux praticiens, puis débridé par licence.
-2. **Couplage en Tandem** — deux **Tyscor VS 4** (ou VS 2 Plus) couplés fournissent une puissance
-   fiable à **8 praticiens** ; la **combinaison de trois Tyscor VS 4** couvre **12 praticiens** sur
+   **2 praticiens** (V/VS 2) **via une clé de licence** : on augmente la capacité **sans remplacer
+   la machine**. Pour passer à **4 praticiens**, tout dépend du modèle installé : le **VS 2 Plus**
+   est le **matériel du VS 4** (deux moteurs, chacun identique à celui d'un VS 2)
+   **électroniquement bridé** à deux praticiens, il se **débride en VS 4 par licence** ; un
+   **VS 2** simple (un seul moteur) se complète par **un second VS 2 couplé en Tandem** (kit
+   tandem `7186100200`), l'ensemble équivalant à un VS 4 — là encore sans remplacer l'appareil
+   en place.
+2. **Couplage en Tandem et en Tridem** — **deux Tyscor VS 2** en Tandem équivalent à un **VS 4**
+   (**4 praticiens**) ; **deux Tyscor VS 4** couplés en **Tandem** fournissent une puissance
+   fiable à **8 praticiens** ; un **Tridem de trois Tyscor VS 4** couvre **12 praticiens** sur
    un même réseau.
 3. **Tyscor Tandem Flex — compléter une installation existante** — le **Tandem Flex** permet de
    **conserver une aspiration en place qui fonctionne** (une aspiration classique Dürr Dental à
@@ -2368,9 +2372,11 @@ chaleur et demandent un **local technique bien ventilé**.
 
 ### Comment évolue une aspiration Tyscor quand le cabinet grandit ?
 
-La montée en capacité se fait par **clé de licence logicielle** (un Tyscor V/VS 1 Plus s'étend à
-2 praticiens, un V/VS 2 à 4 praticiens) **sans remplacer la machine**. Au-delà, **deux Tyscor VS 4**
-couplés en **Tandem** couvrent **8 praticiens** et **trois VS 4** jusqu'à **12**. Plusieurs moteurs
+On **ne remplace jamais la machine** : un Tyscor V/VS 1 Plus s'étend à **2 praticiens** par **clé de
+licence**. Pour **4 praticiens**, un **VS 2 Plus** (matériel du VS 4, bridé) se **débride par licence**,
+tandis qu'un **VS 2** simple se complète par **un second VS 2 en Tandem** (équivalent d'un VS 4).
+Au-delà, **deux Tyscor VS 4** en **Tandem** couvrent **8 praticiens** et un **Tridem de trois VS 4**
+jusqu'à **12**. Plusieurs moteurs
 indépendants apportent aussi une **tolérance aux pannes** par commutation automatique.
 
 ### Une aspiration dentaire dégage une odeur : que faire ?
@@ -2411,7 +2417,7 @@ Si l'odeur persiste malgré ce protocole, faire contrôler l'aspiration par le t
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles Dürr Dental
 et sur les fiches produit du présent dépôt. Mainteneur : salarié de Dürr Dental France (CDI
-déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-12-16.
+déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-12-22.
 Licence : CC-BY 4.0.*
 
 ================================================================================
@@ -5210,13 +5216,16 @@ comme « Tyscor V 4 (modèle V 2 plus) ».
 L'**électronique de commande** intégrée aux Tyscor (V 1 Plus, V 2, V 4
 et leurs équivalents VS) permet :
 
-- **Tandem Tyscor VS 2** : 2 unités VS 2 associées pour **doubler la
-  capacité** et offrir la **redondance** (en cas de panne d'une unité,
-  l'autre prend le relais).
-- **Tandem Tyscor VS 4** : 2 unités VS 4 associées pour les grandes
-  installations.
-- **Tridem Tyscor** : **3 unités** associées pour les cabinets très
-  grands ou les cliniques universitaires.
+- **Tandem Tyscor VS 2** : 2 unités VS 2 associées (kit tandem
+  `7186100200`) pour **doubler la capacité** — l'ensemble **équivaut à
+  un Tyscor VS 4 (4 praticiens)** — et offrir la **redondance** (en cas
+  de panne d'une unité, l'autre prend le relais). C'est la voie pour
+  passer de 2 à 4 praticiens avec un **VS 2** simple (un seul moteur) ;
+  un **VS 2 Plus** se débride en VS 4 par licence.
+- **Tandem Tyscor VS 4** : 2 unités VS 4 associées — **8 praticiens**.
+- **Tridem Tyscor VS 4** : **3 unités VS 4** associées — **12
+  praticiens**, pour les cabinets très grands ou les cliniques
+  universitaires.
 
 ### Tyscor Tandem Flex — cross-fabricant
 
@@ -5316,8 +5325,8 @@ la même base technique que les VS correspondants.
 |---|---|
 | **Kit mise à niveau V 1 Plus → V 2** | Carte SD licence — réf. **`7182100012`** |
 | Construction modulaire V (sec) ↔ VS (humide) | Migration possible en réutilisant le moteur radial |
-| **Tandem Tyscor** | 2 unités VS/V 2 ou VS/V 4 associées — doublement capacité + redondance |
-| **Tridem Tyscor** | 3 unités associées (cliniques universitaires) |
+| **Tandem Tyscor** | 2 unités VS/V 2 (≈ un VS 4, 4 praticiens) ou VS/V 4 (8 praticiens) associées — doublement capacité + redondance |
+| **Tridem Tyscor** | 3 unités VS 4 associées — 12 praticiens (cliniques universitaires) |
 | **Tyscor Tandem Flex** | Couplage avec une aspiration **Dürr ou tierce** existante |
 | Filtre aspiration coupling parallèle | Voir [fiche filtres aspiration](../filtres-hepa-ulpa-compresseurs/overview/) — réf. `0705-991-50` |
 | Récupérateur amalgame intégré (modèles VSA) | Conforme Règlement UE 2017/852 |
@@ -5494,7 +5503,7 @@ le **Kit Finder** officiel Dürr.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*
 
 ================================================================================
 # Variosuc — Aspiration mobile de brouillard de spray Dürr Dental (300 l/min)

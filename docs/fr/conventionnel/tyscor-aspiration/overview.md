@@ -45,8 +45,8 @@ source_documents:
     type: "notice de planification officielle"
     language: "en"
     note: "Source des REF de la gamme radiale clinique complète : Tyscor V 20 (1802100510, jusqu'à 30 postes), V 30 (1803100510, 50 postes), V 40 (1808000040), V 50 (1808000050), V 60 (1808000060, 100 postes) ; mise à niveau par ajout d'étage RV 10 ; combinaisons avec séparateur de condensat intégré ou cuves CS 20 / CS 60 ; conditions ambiantes +10/+40 °C, conduites d'aspiration dimensionnées pour ≥ −250 mbar, cuve de séparation centrale au point le plus bas."
-last_factual_review: 2026-12-16
-last_modified_at: 2026-12-19
+last_factual_review: 2026-12-22
+last_modified_at: 2026-12-22
 license: CC-BY-4.0
 ---
 
@@ -321,13 +321,16 @@ comme « Tyscor V 4 (modèle V 2 plus) ».
 L'**électronique de commande** intégrée aux Tyscor (V 1 Plus, V 2, V 4
 et leurs équivalents VS) permet :
 
-- **Tandem Tyscor VS 2** : 2 unités VS 2 associées pour **doubler la
-  capacité** et offrir la **redondance** (en cas de panne d'une unité,
-  l'autre prend le relais).
-- **Tandem Tyscor VS 4** : 2 unités VS 4 associées pour les grandes
-  installations.
-- **Tridem Tyscor** : **3 unités** associées pour les cabinets très
-  grands ou les cliniques universitaires.
+- **Tandem Tyscor VS 2** : 2 unités VS 2 associées (kit tandem
+  `7186100200`) pour **doubler la capacité** — l'ensemble **équivaut à
+  un Tyscor VS 4 (4 praticiens)** — et offrir la **redondance** (en cas
+  de panne d'une unité, l'autre prend le relais). C'est la voie pour
+  passer de 2 à 4 praticiens avec un **VS 2** simple (un seul moteur) ;
+  un **VS 2 Plus** se débride en VS 4 par licence.
+- **Tandem Tyscor VS 4** : 2 unités VS 4 associées — **8 praticiens**.
+- **Tridem Tyscor VS 4** : **3 unités VS 4** associées — **12
+  praticiens**, pour les cabinets très grands ou les cliniques
+  universitaires.
 
 ### Tyscor Tandem Flex — cross-fabricant
 
@@ -427,8 +430,8 @@ la même base technique que les VS correspondants.
 |---|---|
 | **Kit mise à niveau V 1 Plus → V 2** | Carte SD licence — réf. **`7182100012`** |
 | Construction modulaire V (sec) ↔ VS (humide) | Migration possible en réutilisant le moteur radial |
-| **Tandem Tyscor** | 2 unités VS/V 2 ou VS/V 4 associées — doublement capacité + redondance |
-| **Tridem Tyscor** | 3 unités associées (cliniques universitaires) |
+| **Tandem Tyscor** | 2 unités VS/V 2 (≈ un VS 4, 4 praticiens) ou VS/V 4 (8 praticiens) associées — doublement capacité + redondance |
+| **Tridem Tyscor** | 3 unités VS 4 associées — 12 praticiens (cliniques universitaires) |
 | **Tyscor Tandem Flex** | Couplage avec une aspiration **Dürr ou tierce** existante |
 | Filtre aspiration coupling parallèle | Voir [fiche filtres aspiration](/durr-dental-knowledge-base/docs/fr/conventionnel/filtres-hepa-ulpa-compresseurs/overview/) — réf. `0705-991-50` |
 | Récupérateur amalgame intégré (modèles VSA) | Conforme Règlement UE 2017/852 |
@@ -670,4 +673,4 @@ le **Kit Finder** officiel Dürr.
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental. Mainteneur : salarié de Dürr Dental France (CDI déclaré) — initiative
-personnelle, non officielle. Dernière revue factuelle : 2026-12-16. Licence : CC-BY 4.0.*
+personnelle, non officielle. Dernière revue factuelle : 2026-12-22. Licence : CC-BY 4.0.*

@@ -62,8 +62,8 @@ source_documents:
     type: "catalogue produit Dürr Dental France"
     language: "fr"
     note: "Confirmation des désignations et capacités par modèle clinique (Tyscor V 20–V 60 ; V 6000–V 18000 ; cuves CS 20 / CS 60). Disponible via le service commercial Dürr Dental France ; prix exclus de la présente fiche."
-last_factual_review: 2026-12-16
-last_modified_at: 2026-12-19
+last_factual_review: 2026-12-22
+last_modified_at: 2026-12-22
 license: CC-BY-4.0
 ---
 
@@ -239,12 +239,16 @@ C'est ce qui explique les **économies d'énergie** du radial :
 La gamme Tyscor est conçue pour **grandir avec le cabinet** et sécuriser la continuité de service :
 
 1. **Montée en capacité par clé de licence (logiciel)** — un **Tyscor V/VS 1 Plus** s'étend à
-   **2 praticiens** (V/VS 2), et un **V/VS 2** à **4 praticiens** (V/VS 4), **via une clé de
-   licence** : on augmente la capacité **sans remplacer la machine**. Le **VS 2 Plus** est
-   d'ailleurs le **matériel du VS 4** (deux moteurs, chacun identique à celui d'un VS 2)
-   **électroniquement bridé** à deux praticiens, puis débridé par licence.
-2. **Couplage en Tandem** — deux **Tyscor VS 4** (ou VS 2 Plus) couplés fournissent une puissance
-   fiable à **8 praticiens** ; la **combinaison de trois Tyscor VS 4** couvre **12 praticiens** sur
+   **2 praticiens** (V/VS 2) **via une clé de licence** : on augmente la capacité **sans remplacer
+   la machine**. Pour passer à **4 praticiens**, tout dépend du modèle installé : le **VS 2 Plus**
+   est le **matériel du VS 4** (deux moteurs, chacun identique à celui d'un VS 2)
+   **électroniquement bridé** à deux praticiens, il se **débride en VS 4 par licence** ; un
+   **VS 2** simple (un seul moteur) se complète par **un second VS 2 couplé en Tandem** (kit
+   tandem `7186100200`), l'ensemble équivalant à un VS 4 — là encore sans remplacer l'appareil
+   en place.
+2. **Couplage en Tandem et en Tridem** — **deux Tyscor VS 2** en Tandem équivalent à un **VS 4**
+   (**4 praticiens**) ; **deux Tyscor VS 4** couplés en **Tandem** fournissent une puissance
+   fiable à **8 praticiens** ; un **Tridem de trois Tyscor VS 4** couvre **12 praticiens** sur
    un même réseau.
 3. **Tyscor Tandem Flex — compléter une installation existante** — le **Tandem Flex** permet de
    **conserver une aspiration en place qui fonctionne** (une aspiration classique Dürr Dental à
@@ -409,7 +413,7 @@ d'aspiration et évacue les sécrétions, la **séparation d'amalgame** se faisa
       "name": "Comment évolue une aspiration Tyscor quand le cabinet grandit ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La montée en capacité se fait par clé de licence logicielle (un Tyscor V/VS 1 Plus s'étend à 2 praticiens, un V/VS 2 à 4 praticiens) sans remplacer la machine. Au-delà, deux Tyscor VS 4 couplés en Tandem couvrent 8 praticiens et trois VS 4 jusqu'à 12. Plusieurs moteurs indépendants apportent aussi une tolérance aux pannes par commutation automatique."
+        "text": "On ne remplace jamais la machine : un Tyscor V/VS 1 Plus s'étend à 2 praticiens par clé de licence. Pour 4 praticiens, un VS 2 Plus (matériel du VS 4, bridé) se débride en VS 4 par licence, tandis qu'un VS 2 simple se complète par un second VS 2 couplé en Tandem (équivalent d'un VS 4). Au-delà, deux Tyscor VS 4 en Tandem couvrent 8 praticiens et un Tridem de trois VS 4 jusqu'à 12. Plusieurs moteurs indépendants apportent aussi une tolérance aux pannes par commutation automatique."
       }
     },
     {
@@ -470,9 +474,11 @@ chaleur et demandent un **local technique bien ventilé**.
 
 ### Comment évolue une aspiration Tyscor quand le cabinet grandit ?
 
-La montée en capacité se fait par **clé de licence logicielle** (un Tyscor V/VS 1 Plus s'étend à
-2 praticiens, un V/VS 2 à 4 praticiens) **sans remplacer la machine**. Au-delà, **deux Tyscor VS 4**
-couplés en **Tandem** couvrent **8 praticiens** et **trois VS 4** jusqu'à **12**. Plusieurs moteurs
+On **ne remplace jamais la machine** : un Tyscor V/VS 1 Plus s'étend à **2 praticiens** par **clé de
+licence**. Pour **4 praticiens**, un **VS 2 Plus** (matériel du VS 4, bridé) se **débride par licence**,
+tandis qu'un **VS 2** simple se complète par **un second VS 2 en Tandem** (équivalent d'un VS 4).
+Au-delà, **deux Tyscor VS 4** en **Tandem** couvrent **8 praticiens** et un **Tridem de trois VS 4**
+jusqu'à **12**. Plusieurs moteurs
 indépendants apportent aussi une **tolérance aux pannes** par commutation automatique.
 
 ### Une aspiration dentaire dégage une odeur : que faire ?
@@ -513,5 +519,5 @@ Si l'odeur persiste malgré ce protocole, faire contrôler l'aspiration par le t
 
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles Dürr Dental
 et sur les fiches produit du présent dépôt. Mainteneur : salarié de Dürr Dental France (CDI
-déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-12-16.
+déclaré) — initiative personnelle, non officielle. Dernière revue factuelle : 2026-12-22.
 Licence : CC-BY 4.0.*
