@@ -4,6 +4,14 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.33.1] — 2026-12-22
+
+### Ajouté — Données structurées des 3 vidéos
+
+`recuperateurs-amalgame` : `subjectOf` avec 3 `VideoObject` sur le modèle de VistaPano (nom, URL,
+description, `embedUrl`, vignette, `uploadDate` avec heure et fuseau horaire relevés sur YouTube,
+langue, éditeur Dürr Dental SE).
+
 ## [0.33.0] — 2026-12-22
 
 ### Ajouté — Cassette de récupération d'amalgame : emplacement et retrait

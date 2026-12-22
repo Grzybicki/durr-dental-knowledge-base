@@ -68,7 +68,42 @@ license: CC-BY-4.0
   "url": "https://grzybicki.github.io/durr-dental-knowledge-base/docs/fr/conventionnel/recuperateurs-amalgame/overview/",
   "inLanguage": "fr",
   "manufacturer": { "@type": "Organization", "name": "Dürr Dental SE", "url": "https://www.duerrdental.com" },
-  "legalStatus": "Class I (MDR EU 2017/745, auto-déclaration)"
+  "legalStatus": "Class I (MDR EU 2017/745, auto-déclaration)",
+  "subjectOf": [
+    {
+      "@type": "VideoObject",
+      "name": "CAS / CA 1 - Amalgam Container change",
+      "url": "https://www.youtube.com/watch?v=v1BqzWhQPdY",
+      "description": "Vidéo officielle Dürr Dental (YouTube, anglais) montrant le changement du récipient de récupération d'amalgame sur le CAS 1 et le CA 1.",
+      "embedUrl": "https://www.youtube.com/embed/v1BqzWhQPdY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/v1BqzWhQPdY/hqdefault.jpg",
+      "uploadDate": "2022-08-15T01:36:02-07:00",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "CA 4 - Amalgam Container change",
+      "url": "https://www.youtube.com/watch?v=2pzYbanfvHY",
+      "description": "Vidéo officielle Dürr Dental (YouTube, anglais) montrant le changement du récipient de récupération d'amalgame sur le CA 4.",
+      "embedUrl": "https://www.youtube.com/embed/2pzYbanfvHY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2pzYbanfvHY/hqdefault.jpg",
+      "uploadDate": "2023-12-20T05:50:56-08:00",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "VSA 300 S - Amalgam Container change",
+      "url": "https://www.youtube.com/watch?v=Enop-xIGxSs",
+      "description": "Vidéo officielle Dürr Dental (YouTube, anglais) montrant le changement du récipient de récupération d'amalgame sur le VSA 300 S.",
+      "embedUrl": "https://www.youtube.com/embed/Enop-xIGxSs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Enop-xIGxSs/hqdefault.jpg",
+      "uploadDate": "2022-08-15T01:36:20-07:00",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
+    }
+  ]
 }
 </script>
 
