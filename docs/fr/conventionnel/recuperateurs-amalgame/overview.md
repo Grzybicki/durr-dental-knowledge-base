@@ -102,6 +102,39 @@ license: CC-BY-4.0
       "uploadDate": "2022-08-15T01:36:20-07:00",
       "inLanguage": "en",
       "publisher": { "@type": "Organization", "name": "Dürr Dental SE" }
+    },
+    {
+      "@type": "Legislation",
+      "name": "Règlement (UE) 2017/852 du Parlement européen et du Conseil du 17 mai 2017 relatif au mercure",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0852",
+      "legislationIdentifier": "CELEX:32017R0852",
+      "sameAs": "http://data.europa.eu/eli/reg/2017/852/oj",
+      "legislationType": "Règlement",
+      "legislationDate": "2017-05-17",
+      "legislationJurisdiction": "EU",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "Legislation",
+      "name": "Règlement (UE) 2024/1849 du Parlement européen et du Conseil du 13 juin 2024 modifiant le règlement (UE) 2017/852 (amalgame dentaire)",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1849",
+      "legislationIdentifier": "CELEX:32024R1849",
+      "sameAs": "http://data.europa.eu/eli/reg/2024/1849/oj",
+      "legislationType": "Règlement",
+      "legislationDate": "2024-06-13",
+      "legislationJurisdiction": "EU",
+      "legislationChanges": { "@type": "Legislation", "legislationIdentifier": "CELEX:32017R0852" },
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "Legislation",
+      "name": "Arrêté du 30 mars 1998 relatif à l'élimination des déchets d'amalgame issus des cabinets dentaires",
+      "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005625582",
+      "legislationIdentifier": "LEGITEXT000005625582",
+      "legislationType": "Arrêté",
+      "legislationDate": "1998-03-30",
+      "legislationJurisdiction": "FR",
+      "inLanguage": "fr"
     }
   ]
 }
