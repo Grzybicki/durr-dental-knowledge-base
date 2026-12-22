@@ -35,8 +35,25 @@ source_documents:
     type: "factsheet officielle Dürr Dental France"
     language: "fr"
     note: "Source des caractéristiques techniques complètes (dimensions, dB(A), taux de récupération, agrément DIBT)"
-last_factual_review: 2026-12-16
-last_modified_at: 2026-12-19
+  - title: "Page Élimination des récipients d'amalgame (FR)"
+    url: "https://www.duerrdental.com/fr/FR/produits/aspiration/materiel-accessoires/elimination-des-cassettes-damalgame/"
+    type: "page officielle Dürr Dental France"
+    language: "fr"
+    note: "Procédure officielle de changement du récipient (6 étapes), entreprise de collecte en France, vidéos par appareil."
+  - title: "Vidéo officielle « CAS / CA 1 - Amalgam Container change »"
+    url: "https://www.youtube.com/watch?v=v1BqzWhQPdY"
+    type: "vidéo officielle Dürr Dental SE"
+    language: "en"
+  - title: "Vidéo officielle « CA 4 - Amalgam Container change »"
+    url: "https://www.youtube.com/watch?v=2pzYbanfvHY"
+    type: "vidéo officielle Dürr Dental SE"
+    language: "en"
+  - title: "Vidéo officielle « VSA 300 S - Amalgam Container change »"
+    url: "https://www.youtube.com/watch?v=Enop-xIGxSs"
+    type: "vidéo officielle Dürr Dental SE"
+    language: "en"
+last_factual_review: 2026-12-22
+last_modified_at: 2026-12-22
 license: CC-BY-4.0
 ---
 
@@ -224,6 +241,49 @@ pas nettoyés. »* La solution Dürr Dental est le couple
 (désinfection quotidienne) + **MD 555 cleaner** (nettoyage
 hebdomadaire) — voir fiche [désinfection aspiration](/durr-dental-knowledge-base/docs/fr/hygiene-chimie/desinfection-aspiration/overview/).
 
+## Cassette de récupération d'amalgame : emplacement et retrait
+
+L'amalgame séparé s'accumule dans une **cassette de récupération** (conteneur
+d'amalgame), le plus souvent de couleur **grise ou blanche**, placée **en bas
+de l'appareil**. Quand elle atteint **95 %** de remplissage, l'appareil le
+signale (voir ci-dessus) et la cassette est remplacée par une cassette neuve.
+Emplacement selon le modèle (**repère de terrain** du mainteneur, technicien
+Dürr Dental France) :
+
+| Appareil | Emplacement de la cassette | Retrait |
+|---|---|---|
+| **VSA 300 S** | En bas de l'appareil, **entre les pieds noirs** | Accès par le dessous de l'unité |
+| **CA 1**, **CAS 1**, **CA 2** | Sur la **base de l'appareil** | Retrait direct |
+| **CA 4** | En bas de l'appareil | **Abaisser la poignée** pour libérer puis retirer la cassette |
+
+Le **CS 1** (Combi-Sepamatic) n'a **pas de cassette** : il sépare l'air et
+l'eau sans récupérer l'amalgame (c'est le CAS 1 qui ajoute cette fonction).
+
+**Vidéos officielles Dürr Dental** du changement de récipient, par appareil :
+[CAS / CA 1](https://www.youtube.com/watch?v=v1BqzWhQPdY) ·
+[CA 4](https://www.youtube.com/watch?v=2pzYbanfvHY) ·
+[VSA 300 S](https://www.youtube.com/watch?v=Enop-xIGxSs)
+(reprises sur la [page officielle « Élimination des récipients d'amalgame »](https://www.duerrdental.com/fr/FR/produits/aspiration/materiel-accessoires/elimination-des-cassettes-damalgame/)).
+
+**Procédure officielle de changement** (page Dürr Dental France) :
+
+1. **La veille au soir** : nettoyer et désinfecter le système d'aspiration (par exemple Orotol Plus).
+2. **Se protéger** : gants imperméables aux liquides, lunettes de protection, protection bucco-nasale.
+3. **Avant de commencer le travail** : retirer le récipient plein, y ajouter **30 ml d'Orotol** et le
+   fermer hermétiquement avec son couvercle — **ne jamais transvaser** dans un autre récipient
+   (vapeurs dangereuses).
+4. **Mettre en place un récipient neuf** — Dürr Dental recommande les collecteurs **d'origine**
+   (aucune garantie d'étanchéité pour les collecteurs reconditionnés).
+5. **Éliminer le récipient plein** : faire enlever le récipient par une entreprise d'élimination et
+   commander un récipient neuf. **En France**, la page officielle indique l'entreprise de collecte à
+   contacter (Alliatech Dental).
+6. **Documenter** le remplacement dans le registre d'exploitation.
+
+Avec [VistaSoft Monitor](/durr-dental-knowledge-base/docs/fr/imagerie/vistasoft-monitor/overview/),
+un flux semi-automatisé (CA 1, CAS 1, CA 2, VSA 300 S, CA 4) prévient par e-mail l'entreprise
+d'élimination et le dépôt dentaire dès que le récipient atteint **95 %**, après accord du cabinet
+([actualité Dürr Dental du 19/01/2024](https://www.duerrdental.com/en/news/detail/neuer-workflow-amalgamentsorgung-jetzt-noch-komfortabler/)).
+
 ## Kit de contrôle
 
 Dürr Dental propose un **kit de contrôle** pour les récupérateurs
@@ -301,6 +361,14 @@ de conformité UE « Separators » de Dürr Dental SE (D.No 5063610, rév. D,
     },
     {
       "@type": "Question",
+      "name": "Où se trouve la cassette de récupération d'amalgame sur un récupérateur Dürr Dental ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Toujours en bas de l'appareil ; elle est en général grise ou blanche. Sur le VSA 300 S, elle se trouve en bas de l'unité, entre les pieds noirs. Sur les CA 1, CAS 1 et CA 2, elle est sur la base de l'appareil. Sur le CA 4, elle est aussi en bas, mais il faut abaisser la poignée pour la retirer. Le CS 1 n'a pas de cassette (pas de récupération d'amalgame). La cassette est remplacée lorsque l'appareil signale un remplissage de 95 % ; Dürr Dental publie une vidéo de changement par appareil (CAS / CA 1, CA 4, VSA 300 S) et la procédure officielle : 30 ml d'Orotol dans le récipient plein, fermeture hermétique, jamais de transvasement, enlèvement par une entreprise d'élimination, mention au registre d'exploitation."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Quelle est la référence documentaire technique ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -332,6 +400,10 @@ Le CS 1 (Combi-Sepamatic) est un pur dispositif de séparation air/eau à deux n
 ### Les récupérateurs d'amalgame sont-ils des dispositifs médicaux ?
 
 Oui, dispositifs médicaux de classe I (auto-déclaration MDR, sans organisme notifié) selon MDR EU 2017/745, conformes au règlement (UE) 2017/852 sur le mercure.
+
+### Où se trouve la cassette de récupération d'amalgame sur un récupérateur Dürr Dental ?
+
+Toujours **en bas de l'appareil** ; elle est en général **grise ou blanche**. Sur le **VSA 300 S**, elle se trouve en bas de l'unité, **entre les pieds noirs**. Sur les **CA 1, CAS 1 et CA 2**, elle est sur la **base de l'appareil**. Sur le **CA 4**, elle est aussi en bas, mais il faut **abaisser la poignée** pour la retirer. Le **CS 1** n'a pas de cassette (pas de récupération d'amalgame). La cassette est remplacée lorsque l'appareil signale un remplissage de **95 %** ; Dürr Dental publie une **vidéo de changement par appareil** (CAS / CA 1, CA 4, VSA 300 S) et la procédure officielle : **30 ml d'Orotol** dans le récipient plein, fermeture hermétique, **jamais de transvasement**, enlèvement par une entreprise d'élimination, mention au registre d'exploitation.
 
 ### Quelle est la référence documentaire technique ?
 
@@ -377,6 +449,9 @@ Dürr Dental France 2026, tarifs non repris).
 | Notice de montage et d'utilisation CS 1 Combi-Sepamatic (FR) `7117100094L03` | <https://qr.duerrdental.com/7117100094> |
 | Notice de montage et d'utilisation CAS 1 Combi-séparateur (FR) | `7117100018L30` (centre de téléchargement Dürr Dental) |
 | Déclaration de conformité UE « Separators » (CS 1, classe I) | D.No 5063610 rév. D, Dürr Dental SE, 2026-09-29 |
+| Élimination des récipients d'amalgame (procédure, collecte en France, vidéos) | <https://www.duerrdental.com/fr/FR/produits/aspiration/materiel-accessoires/elimination-des-cassettes-damalgame/> |
+| Vidéos officielles du changement de récipient (CAS / CA 1, CA 4, VSA 300 S) | <https://www.youtube.com/watch?v=v1BqzWhQPdY> · <https://www.youtube.com/watch?v=2pzYbanfvHY> · <https://www.youtube.com/watch?v=Enop-xIGxSs> |
+| Flux d'élimination semi-automatisé (VistaSoft Monitor, 95 %) | <https://www.duerrdental.com/en/news/detail/neuer-workflow-amalgamentsorgung-jetzt-noch-komfortabler/> |
 
 ## Pour aller plus loin
 
@@ -391,4 +466,4 @@ Dürr Dental France 2026, tarifs non repris).
 *Cette fiche est une synthèse indépendante basée sur des sources publiques officielles
 Dürr Dental et la réglementation européenne. Mainteneur : salarié de Dürr Dental
 France (CDI déclaré) — initiative personnelle, non officielle. Dernière revue
-factuelle : 2026-12-16. Licence : CC-BY 4.0.*
+factuelle : 2026-12-22. Licence : CC-BY 4.0.*

@@ -4,6 +4,19 @@ Toutes les modifications notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnage : [Semantic Versioning 2.0](https://semver.org/lang/fr/).
 
+## [0.33.0] — 2026-12-22
+
+### Ajouté — Cassette de récupération d'amalgame : emplacement et retrait
+
+`recuperateurs-amalgame` : nouvelle section et question-réponse (texte + JSON-LD) sur
+l'emplacement de la cassette (grise ou blanche, en bas de l'appareil) — VSA 300 S entre les pieds
+noirs, CA 1 / CAS 1 / CA 2 sur la base, CA 4 en bas avec poignée à abaisser ; CS 1 sans cassette.
+Repère de terrain du mainteneur, en réponse aux requêtes Bing « où se trouve le réservoir à
+amalgame » (relevé du 22/12), complété par la procédure officielle de changement (page Dürr Dental
+France « Élimination des récipients d'amalgame » : 6 étapes, 30 ml d'Orotol, collecte en France), les
+3 vidéos officielles par appareil (CAS / CA 1, CA 4, VSA 300 S) et le flux VistaSoft Monitor à 95 %.
+Revue factuelle 2026-12-22.
+
 ## [0.32.4] — 2026-12-22
 
 ### Corrigé — Passage de 2 à 4 praticiens sur Tyscor (Tandem / Tridem)
